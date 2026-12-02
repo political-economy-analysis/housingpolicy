@@ -1,18 +1,36 @@
 **Prof. Zhang—Individual Policy Analysis**
 
-**Last updated: September 30, 2026**
+**Last updated: December 2, 2026**
 
 **Alexander McAllister**
 
-**Providence Rental Market**
+# Providence Rental Market
 
-**Project website:** https://political-economy-analysis.github.io/housingpolicy/ presents the policy proposal (problem and audience, data with figures and an interactive neighborhood map, policy alternatives, and criteria), plus a [full-screen map of publicly owned land](https://political-economy-analysis.github.io/housingpolicy/property-map.html). The site's files are in `docs/`.
+**Project website:** https://political-economy-analysis.github.io/housingpolicy/ presents this proposal (problem and audience, data with figures and an interactive neighborhood map, policy alternatives, and criteria), plus a [full-screen map of publicly owned land](https://political-economy-analysis.github.io/housingpolicy/property-map.html) and a [list of 2026 Rhode Island housing laws](https://political-economy-analysis.github.io/housingpolicy/laws.html). The site's files are in `docs/`. The text below summarizes the website; the site has the figures, sources and page citations.
 
-**Step 1: Define the problem.** 
+**Policy question:** What should the Providence City Council do to reduce the share of renter households that spend more than 30% of their income on housing?
 
-Home prices around the country have risen a dramatic 54% (JCHS 2026) since 2020, following these increases in real estate is an increase in the costs of renting. An estimated 49.9% of renters in the Providence-Warwick RI-MA Metropolitan Statistical Area (CBSA 39300) are cost burdened, defined as paying over 30% of their monthly income on housing. Too many residents are being strained by the increasing difficulty of meeting housing payments.
+## Step 1: The problem and its audience
 
-**Step 2: Assemble some evidence.** 
+Rent in Providence takes a growing share of household income. In 2024, 53.4% of Providence renter households (about 22,200) paid 30% or more of their income on rent and utilities, up from 46.0% in 2019, and 30.0% paid half or more (ACS 1-year, table B25070). HousingWorks RI's 2026 Housing Fact Book, using the 2020–2024 5-year estimate, puts it at 48% (19,074 renter households). Either way, about half of Providence renters are cost burdened.
+
+- 59% of Providence households rent.
+- The average two-bedroom rents for $2,396 a month including utilities, which takes an income of $95,823 to afford. A household earning the county's median renter income can afford about $1,219, roughly half that rent.
+- Buying the median single-family home ($447,500) takes an income of $142,349, more than twice the city's median household income of $68,119, so many households keep renting.
+- The City Council's 2025 Housing Crisis Task Force, citing Eviction Lab, reports more than 24,000 evictions since March 2020 (not checked against Eviction Lab's data).
+
+**Audience: the Providence City Council.** The Council controls the local tools in this analysis: zoning and permitting rules, any local rent regulation, and the use of city-owned and vacant property.
+
+## Step 2: The data
+
+- **Main source:** U.S. Census Bureau, American Community Survey 1-year estimates, table B25070, for Providence city and the Providence-Warwick metro area, 2019 and 2021–2024 (`acs_rent_burden_providence.csv`). Figure 2 on the website, made by `make_figure.py`.
+- **Providence 2026 Property Tax Roll:** owner-occupancy, building type and assessed value for 44,090 parcels, summarized for the 25 neighborhoods (Figure 3, `make_neighborhood_map.py`) and used to find publicly owned land (`find_public_parcels.py`).
+- **HousingWorks RI, 2026 Housing Fact Book:** incomes needed to rent and buy, cost burden, affordable housing stock and permits (`hfb2026_providence.csv`; Figure 1, `make_affordability_figure.py`).
+- **RIHousing Annual Rent Survey:** average two-bedroom rent, $2,184 in 2020 (in 2025 dollars) to $2,396 in 2025.
+- **Providence Comprehensive Plan** (adopted November 22, 2024), housing chapter, and the **City Council's 2025 Housing Crisis Task Force Report:** used to check each option against existing city policy.
+- **RI General Assembly 2026 Public Laws:** the 32 housing laws (16 policies), coded for relevance to rentals.
+
+Background sources from the original proposal:
 
 - Home price costs per month compound with the higher sale price to lead to an 84% increase in monthly homeownership expenses. JCHS State of the Nation’s Housing 2026 [link](https://www.jchs.harvard.edu/state-nations-housing-2026)
 
@@ -34,37 +52,30 @@ Home prices around the country have risen a dramatic 54% (JCHS 2026) since 2020,
 
 - Comparative data from New York compiled by NYU’s Furman Center [link](https://www.furmancenter.org/data-tools-resources/)
 
-**Step 3: Construct the alternatives.** Name at least three distinct policy solutions that could also solve the problem you stated in step one.
+## Step 3: Policy alternatives
 
-- **Option 1—**Through a coalition of local and state governments implement a patchwork of deregulatory laws that lower building costs and speed of development for multifamily units.
+The state already acted in 2026: it capped parking requirements near transit and revised zoning rules for multifamily housing, but passed no law on rent levels and barred cities from banning short-term rentals on compliant platforms.
 
-- **Option 2—**Implement rent controls through local legislation.
+- **Option 1: Cut the cost of building.** Work with the state to remove zoning and permitting rules that raise the cost of multifamily housing and slow its construction. *Fit:* strong. The Comprehensive Plan calls for ADUs, "missing middle" housing, faster permitting and transit zoning; the Task Force adds fast-track permitting and lower fees for affordable projects.
+- **Option 2: Rent stabilization.** Pass a local ordinance that limits annual rent increases on existing units. *Fit:* recommended for exploration by the Council's Task Force (a CPI-linked cap, small-landlord exemptions, 90 days' notice), but not in the Comprehensive Plan.
+- **Option 3: Convert vacant buildings.** Combine public funds and private investment to renovate the city's old industrial and vacant buildings into affordable housing. *Fit:* strong. The plan calls for Redevelopment Agency land banking and reuse of old buildings; the Task Force recommends a public land bank and a public list of city-owned sites. Funding tools include the Providence Housing Trust, CDBG and HOME grants and housing tax credits.
 
-- **Option 3—**Seek public funds and private investment to renovate the many old industrial and vacant buildings for affordable housing.
+## Step 4: Criteria
 
-**Step 4: Select the criteria.** What criteria do you think should be applied for choosing among them?
+- **Reduce rent burden.** Minimize the number of renter households paying 30% or more of income on housing.
+- **Expand supply.** Maximize the number of high-quality affordable units available.
+- **Efficiency.** Minimize the regulatory costs and delays that raise the cost of building.
+- **Economies of scale.** Favor approaches whose cost per unit falls as they grow.
+- **Equity.** Prioritize benefits for the lowest-income renters and promote inclusive prosperity.
+- **Consistency with city plans.** Favor options the Comprehensive Plan already supports; the Task Force report shows which options the Council itself has backed.
 
-- Minimize the number of renters facing housing cost burdens.
+## Steps 5–8 (final project)
 
-- Maximize the available supply of high-quality affordable units.
+Project the outcomes, confront the trade-offs, decide, and tell the story. To be completed for the final project.
 
-- Maximize efficiency by deregulating cumbersome and outdated laws that increase building costs.
+## Data sources and collection dates
 
-- Maximize economies of scale that may lower costs.
-
-- Prioritize redistributive measures that provide inclusive prosperity.
-
-**Step 5: Project the outcomes.** 
-
-**Step 6: Confront the trade-offs.** 
-
-**Step 7: Decide**
-
-**Step 8: Tell your story.** 
-
-## Data
-
-All data was collected between September 30 and October 15, 2026. The files in this repo are snapshots: rerunning the steps below later returns newer data (the FHFA and HUD feeds change daily, and the property tax roll and ACS are updated yearly). To replicate the exact files, use the dates in the table.
+Most data was collected between September 30 and October 15, 2026; the 2026 tax roll, the city GIS layers and the reports were added December 2, 2026. The files in this repo are snapshots: rerunning the steps below later returns newer data (the FHFA and HUD feeds change daily, and the property tax roll and ACS are updated yearly). To replicate the exact files, use the dates in the table.
 
 | Source | Link | Date collected | File in this repo |
 |---|---|---|---|
