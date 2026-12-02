@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Providence Public Property Map</title>
+  <meta name="description" content="Interactive map of land and buildings owned by the City of Providence and related public bodies, Redevelopment Agency sites, and vacant buildings.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Open+Sans:wght@400;600;700;800&display=swap">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.css">
+  <link rel="stylesheet" href="property-map.css">
+</head>
+<body>
+  <header class="pm-top">
+    <a class="pm-back" href="index.html#alternatives">← Proposal</a>
+    <div class="pm-title">
+      <h1>Who owns Providence's public land?</h1>
+      <p>City, Redevelopment Agency, Public Buildings Authority and Housing Authority property, plus vacant buildings</p>
+    </div>
+    <button class="pm-toggle" id="pmToggle" aria-controls="pmPanel" aria-expanded="false">Layers</button>
+  </header>
+
+  <div class="pm-body">
+    <aside class="pm-panel" id="pmPanel" aria-label="Map layers">
+      <div class="pm-actions">
+        <button type="button" id="showAll">Show all</button>
+        <button type="button" id="hideAll">Hide all</button>
+      </div>
+
+      <section>
+        <h2>Publicly owned parcels</h2>
+        <div id="grpParcels"></div>
+        <p class="pm-fine">"Land only" means the assessor records no building value. That includes parks, playgrounds and small slivers, so it is not the same as buildable land.</p>
+      </section>
+
+      <section>
+        <h2>Redevelopment Agency sites</h2>
+        <div id="grpPra"></div>
+        <p class="pm-fine">The city's Comprehensive Plan calls for Redevelopment Agency land banking and strategic acquisition to build affordable and mixed-income housing (strategy H1.E) and for more enforcement on vacant and blighted lots (H1.F). These layers show where those strategies would apply. <a href="https://www.providenceri.gov/comp-plan/">Comprehensive Plan</a>, p. 42.</p>
+      </section>
+
+      <section>
+        <h2>Vacant buildings</h2>
+        <div id="grpVacant"></div>
+        <p class="pm-fine">Mostly privately owned. Owner names are not shown. The plan calls for rehabbing foreclosed and blighted multifamily houses as affordable housing (H2.H, p. 42).</p>
+      </section>
+
+      <section>
+        <h2>Neighborhoods</h2>
+        <label class="pm-select-label" for="shade">Shade neighborhoods by</label>
+        <select id="shade">
+          <option value="none">Nothing (outlines only)</option>
+          <option value="public_vacant_lots">Public vacant lots (City + PRA)</option>
+          <option value="vacant_buildings">Vacant buildings</option>
+          <option value="pct_not_owner_occupied">Homes not owner-occupied (%)</option>
+          <option value="median_value_single_family">Median single-family value</option>
+        </select>
+        <div id="shadeLegend" class="pm-legend"></div>
+        <label class="pm-check"><input type="checkbox" id="hoodLabels" checked> Neighborhood names</label>
+        <label class="pm-check"><input type="checkbox" id="basemap" checked> Street map underneath</label>
+      </section>
+
+      <section class="pm-about">
+        <h2>Why this map</h2>
+        <p>The City Council's 2025 Housing Crisis Task Force recommended that the city "publicly list and assess city-owned properties for emergency shelter and affordable housing development" (p. 41) and create a public land bank (p. 17). It notes the city owns usable parcels "from Silver Lake to Washington Park." This map lists them: 12 City or Redevelopment Agency parcels with no building value are in Silver Lake and 6 in Washington Park.</p>
+      </section>
+
+      <section class="pm-about">
+        <h2>About the data</h2>
+        <p id="sources"></p>
+        <p>Built by <code>make_property_map.py</code> in the <a href="https://github.com/political-economy-analysis/housingpolicy">project repository</a>. Owner groups are matched by owner name. The RI Public Buildings Authority is a state body and is not shown. Independent student analysis, not affiliated with the City of Providence.</p>
+      </section>
+    </aside>
+
+    <main class="pm-mapwrap">
+      <div id="pmap" role="region" aria-label="Map of public property in Providence"></div>
+      <div class="pm-card" id="pmCard" hidden>
+        <button type="button" class="pm-close" id="pmClose" aria-label="Close details">×</button>
+        <div id="pmCardBody"></div>
+      </div>
+    </main>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js"></script>
+  <script src="data/neighborhoods.js"></script>
+  <script src="data/property_layers.js"></script>
+  <script src="property-map.js"></script>
+</body>
+</html>

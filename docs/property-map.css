@@ -1,0 +1,140 @@
+:root {
+  /* Palette from the Providence City Council's 2025 Housing Crisis Task Force Report */
+  --slate: #1E2A39;     /* dark panels */
+  --royal: #3655AB;     /* headings, links */
+  --gold: #CB9A18;      /* accent: borders, stripes, text on dark only */
+  --gold-text: #8A6408; /* darker gold for text on light backgrounds */
+  --periwinkle: #7493EA;
+  --navy: var(--royal);
+  --blue: var(--periwinkle);
+  --sky: #DDE4FA;
+  --tint: #F2F5FD;
+  --coral: var(--gold);
+  --peach: #F3E4B8;
+  --ink: #1E2A39;
+  --text: #2F3A4A;
+  --muted: #5B6474;
+  --line: #DEE3EC;
+  --paper: #FBFBFD;
+  --top-h: 64px;
+  --panel-w: 320px;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; }
+body {
+  font: 14px/1.5 "Open Sans", "Helvetica Neue", Arial, sans-serif;
+  color: var(--text);
+  background: var(--paper);
+  overflow: hidden;
+}
+
+/* Top bar */
+.pm-top {
+  height: var(--top-h);
+  display: flex; align-items: center; gap: 16px;
+  padding: 0 16px;
+  background: var(--slate); color: #fff;
+  border-bottom: 4px solid var(--gold);
+}
+.pm-back { color: #fff; text-decoration: none; font-weight: 700; white-space: nowrap; }
+.pm-back:hover { text-decoration: underline; }
+.pm-title { min-width: 0; flex: 1; }
+.pm-title h1 { margin: 0; font-size: 18px; line-height: 1.2; }
+.pm-title p { margin: 2px 0 0; font-size: 12px; color: var(--sky); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.pm-toggle { display: none; }
+
+/* Layout */
+.pm-body { display: flex; height: calc(100% - var(--top-h)); }
+.pm-panel {
+  width: var(--panel-w); flex: none;
+  overflow-y: auto;
+  background: #fff;
+  border-right: 1px solid var(--line);
+  padding: 12px 16px 24px;
+}
+.pm-mapwrap { position: relative; flex: 1; min-width: 0; }
+#pmap { position: absolute; inset: 0; background: #eef2f5; }
+.leaflet-container { font-family: inherit; }
+
+/* Panel */
+.pm-panel section { padding: 12px 0; border-bottom: 1px solid var(--line); }
+.pm-panel h2 { margin: 0 0 8px; font-size: 12px; text-transform: uppercase; letter-spacing: .06em; color: var(--navy); }
+.pm-actions { display: flex; gap: 8px; padding-bottom: 4px; }
+.pm-actions button, .pm-toggle {
+  font: inherit; font-weight: 600; font-size: 13px;
+  padding: 6px 12px; border-radius: 999px; cursor: pointer;
+  border: 1px solid var(--navy); background: #fff; color: var(--navy);
+}
+.pm-actions button:hover { background: var(--tint); }
+.pm-check { display: flex; align-items: center; gap: 8px; padding: 4px 0; cursor: pointer; }
+.pm-check input { margin: 0; accent-color: var(--navy); width: 16px; height: 16px; flex: none; }
+.pm-check .lbl { flex: 1; }
+.pm-check .n { color: var(--muted); font-size: 12px; white-space: nowrap; }
+.sw { width: 16px; height: 16px; flex: none; border-radius: 3px; border: 1.5px solid rgba(0,0,0,.35); }
+.sw.dot { border-radius: 50%; border: 2.5px solid #1d1d1f; }
+.sw.dot.small { width: 10px; height: 10px; margin: 0 3px; border: 1.5px solid #fff; box-shadow: 0 0 0 1px #272727; }
+.pm-fine { margin: 6px 0 0; font-size: 12px; color: var(--muted); line-height: 1.4; }
+.pm-select-label { display: block; font-weight: 600; margin-bottom: 4px; }
+#shade { width: 100%; font: inherit; padding: 6px; border: 1px solid var(--line); border-radius: 6px; margin-bottom: 8px; }
+.pm-legend div { display: flex; align-items: center; gap: 8px; font-size: 12px; margin: 2px 0; }
+.pm-legend i { width: 18px; height: 11px; border-radius: 2px; flex: none; }
+.pm-legend:empty { display: none; }
+.pm-legend { margin-bottom: 8px; }
+.pm-about p { font-size: 12px; color: var(--muted); margin: 0 0 8px; }
+.pm-about a { color: var(--navy); }
+
+/* Details card: lives in the map wrapper, above Leaflet controls (z 1000) */
+.pm-card {
+  position: absolute; z-index: 1100;
+  top: 12px; right: 12px;
+  width: 320px; max-width: calc(100% - 24px); max-height: calc(100% - 24px);
+  overflow-y: auto;
+  background: #fff; color: var(--ink);
+  border: 1px solid var(--line); border-top: 4px solid var(--coral);
+  border-radius: 8px;
+  box-shadow: 0 4px 18px rgba(0,0,0,.22);
+  padding: 12px 14px;
+}
+.pm-card[hidden] { display: none; }
+.pm-close {
+  position: absolute; top: 4px; right: 6px;
+  border: 0; background: none; font-size: 22px; line-height: 1; cursor: pointer; color: var(--muted);
+}
+.pm-card h3 { margin: 0 24px 2px 0; font-size: 16px; color: var(--navy); }
+.pm-card .kind { display: flex; align-items: center; gap: 6px; font-size: 12px; color: var(--muted); margin-bottom: 8px; }
+.pm-card table { width: 100%; border-collapse: collapse; font-size: 13px; }
+.pm-card td { padding: 3px 0; vertical-align: top; border-bottom: 1px solid #f0f3f6; }
+.pm-card td:last-child { text-align: right; font-weight: 600; padding-left: 10px; }
+.pm-card .note { margin-top: 8px; font-size: 12px; color: var(--text); background: var(--tint); padding: 6px 8px; border-radius: 4px; }
+.pm-card .src { margin-top: 8px; font-size: 11px; color: var(--muted); }
+
+.hood-label {
+  background: none; border: 0; box-shadow: none; padding: 0;
+  font-size: 11px; font-weight: 700; color: #3c3c55;
+  text-shadow: 0 0 3px #fff, 0 0 3px #fff, 0 0 3px #fff;
+}
+.hood-label::before { display: none; }
+
+/* Phone and small tablet: panel becomes a drawer over the map */
+@media (max-width: 760px) {
+  :root { --top-h: 56px; }
+  .pm-title p { display: none; }
+  .pm-title h1 { font-size: 15px; }
+  .pm-toggle { display: inline-block; background: #fff; }
+  .pm-panel {
+    position: fixed; z-index: 1200;
+    top: var(--top-h); bottom: 0; left: 0;
+    width: min(88vw, var(--panel-w));
+    transform: translateX(-105%);
+    transition: transform .2s ease;
+    box-shadow: 4px 0 18px rgba(0,0,0,.2);
+  }
+  body.panel-open .pm-panel { transform: none; }
+  .pm-card { top: auto; bottom: 12px; right: 12px; left: 12px; width: auto; max-height: 55%; }
+}
+
+.pm-fine a { color: var(--navy); }
+
+.pm-title h1, .pm-panel h2, .pm-card h3, .pm-actions button, .pm-toggle {
+  font-family: "Montserrat", "Open Sans", Arial, sans-serif;
+}

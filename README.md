@@ -6,6 +6,8 @@
 
 **Providence Rental Market**
 
+**Project website:** https://political-economy-analysis.github.io/housingpolicy/ presents the policy proposal (problem and audience, data with figures and an interactive neighborhood map, policy alternatives, and criteria), plus a [full-screen map of publicly owned land](https://political-economy-analysis.github.io/housingpolicy/property-map.html). The site's files are in `docs/`.
+
 **Step 1: Define the problem.** 
 
 Home prices around the country have risen a dramatic 54% (JCHS 2026) since 2020, following these increases in real estate is an increase in the costs of renting. An estimated 49.9% of renters in the Providence-Warwick RI-MA Metropolitan Statistical Area (CBSA 39300) are cost burdened, defined as paying over 30% of their monthly income on housing. Too many residents are being strained by the increasing difficulty of meeting housing payments.
@@ -66,14 +68,19 @@ All data was collected between September 30 and October 15, 2026. The files in t
 
 | Source | Link | Date collected | File in this repo |
 |---|---|---|---|
-| FHFA: 100 most recent Federal Register documents (published 2022-06-27 to 2026-09-18) | [Federal Register API](https://www.federalregister.gov/developers/documentation/api/v1), agency `federal-housing-finance-agency` | October 1, 2026 | `fhfa_last100.csv` |
+| FHFA: 100 most recent Federal Register documents (published 2022-06-27 to 2026-09-18) | [Federal Register API](https://www.federalregister.gov/developers/documentation/api/v1), agency `federal-housing-finance-agency` | October 1, 2026 | moved to the `policy-codebook` repo |
 | HUD: Federal Register documents published September 1 to October 1, 2026 | [Federal Register API](https://www.federalregister.gov/developers/documentation/api/v1), agency `housing-and-urban-development-department` | October 1, 2026 | not in this repo |
 | Providence 2020 Property Tax Roll | [Providence Open Data](https://data.providenceri.gov/Neighborhoods/2020-Property-Tax-Roll/y9h5-fefu) | September 30, 2026 | not in this repo (13.7 MB) |
-| Providence 2025 Property Tax Roll (44,372 rows) | [Providence Open Data](https://data.providenceri.gov/Finance/2025-Property-Tax-Roll/6ub4-iebe/about_data) | October 14, 2026 | `2025_Property_Tax_Roll.csv` |
+| Providence 2026 Property Tax Roll (44,090 rows; fiscal year 2026, published October 20, 2026). **Used by all current scripts.** | [Providence Open Data](https://data.providenceri.gov/Finance/2026-Property-Tax-Roll/p9dd-mw2m/about_data) | December 2, 2026 | `2026_Property_Tax_Roll.csv` |
+| Providence 2025 Property Tax Roll (44,372 rows; earlier version, kept for reference) | [Providence Open Data](https://data.providenceri.gov/Finance/2025-Property-Tax-Roll/6ub4-iebe/about_data) | October 14, 2026 | `2025_Property_Tax_Roll.csv` |
 | Census ACS 1-year: rent burden (B25070), median gross rent (B25064) and renter households (B25003) for Providence city and the Providence-Warwick MSA; 2019 and 2021-2024 | [Census API, ACS 1-year](https://www.census.gov/data/developers/data-sets/acs-1year.html) | October 14, 2026 | `acs_rent_burden_providence.csv` |
 | RIHousing Annual Rent Survey: average rent by municipality, 2025 vs. 2020 (39 municipalities) | [RIHousing Rent Survey](https://www.rihousing.com/public-information/rihousing-reports/ri-housing-rent-survey/) | October 14, 2026 | `rihousing_rent_survey_municipal.csv` |
 | RI General Assembly: 2026 Public Laws list (427 chapters), coded Housing or Other per `CODEBOOK_RI_LEGISLATURE.md` | [RI Law Revision Office](https://webserver.rilegislature.gov/Lawrevision/plshort/pl2026sub.htm) | October 15, 2026 | `ri_legislature_public_laws_2026.csv` |
 | Full text of the 32 RI 2026 public laws coded Housing (16 House/Senate pairs), from each chapter's page | `chapter_url` values in `ri_legislature_public_laws_2026.csv` (e.g. [chapter 242](http://webserver.rilegislature.gov/PublicLaws/law26/law26242.htm)) | October 15, 2026 | `ri_housing_laws_2026.csv` |
+| HousingWorks RI at RWU, 2026 Housing Fact Book (July 2026), Providence profile p. 64 and regional page p. 25 | [HousingWorks RI Fact Books](https://www.housingworksri.org/research-policy/publications-reports/fact-books) | December 2, 2026 | `hfb2026_providence.csv` (figures transcribed by hand, with page numbers) |
+| City of Providence Comprehensive Plan, chapter 4 Housing (printed pp. 36–45; PDF pages 38–47). Adopted by the City November 22, 2024; approved by the State January 29, 2026. Cited on the website by strategy code (H1–H6) and printed page. | [City of Providence](https://www.providenceri.gov/comp-plan/) | December 2, 2026 | not in this repo (36 MB PDF) |
+| Providence City Council, 2025 Housing Crisis Task Force Report (46 pages). Cited on the website by printed page. Its eviction figure (24,000+ since March 2020, citing Eviction Lab) was not checked against Eviction Lab's data, which blocks automated access. The Council seal on the website is cropped from this report's cover. | [City Council Housing Hub](https://council.providenceri.gov/housinghub/) | December 2, 2026 | not in this repo |
+| City of Providence neighborhood boundaries (25 neighborhoods) | [City of Providence GIS layer](https://services6.arcgis.com/wv9mHoqblhTsnqdG/arcgis/rest/services/Providence_Neighborhoods_Basic_Demographics/FeatureServer/0) | December 2, 2026 | `providence_neighborhoods.geojson` |
 
 The Census Rental Housing Finance Survey (RHFS) API was tried and not used: it only publishes national tables (nothing for Providence, Rhode Island or the MSA), and one table alone has about 2.1 million rows.
 
@@ -109,7 +116,11 @@ Note: `fhfa_last100.csv` also has three extra columns at the end (`explicit_bill
 No key needed. These are Socrata datasets on the city's open data portal. Download any year as a CSV by its dataset ID:
 
 ```bash
-# 2025 roll (the file in this repo)
+# 2026 roll (used by the scripts)
+curl -L -o 2026_Property_Tax_Roll.csv \
+  "https://data.providenceri.gov/api/views/p9dd-mw2m/rows.csv?accessType=DOWNLOAD"
+
+# 2025 roll (kept for reference)
 curl -L -o 2025_Property_Tax_Roll.csv \
   "https://data.providenceri.gov/api/views/6ub4-iebe/rows.csv?accessType=DOWNLOAD"
 
@@ -150,6 +161,85 @@ RIHousing publishes this data only as an interactive Tableau dashboard, and Tabl
 The export is UTF-16 and tab-separated, with values like `$2,396` and `+ $212`. The script turns it into a plain UTF-8 CSV with the columns `municipality`, `avg_rent_2025`, `avg_rent_2020`, `change_2020_2025`. Municipalities with no data in the export are left blank.
 
 Caveat: the dashboard filter settings used for this export (for example the bedroom size) were not recorded, so the file's rent figures are not labeled by unit size. The same page also links a short PDF memo, "2025 Rent Survey Findings", with statewide summary figures.
+
+### 5. Neighborhood statistics and the website map
+
+Download the neighborhood boundaries (no key needed):
+
+```bash
+curl -o providence_neighborhoods.geojson \
+  "https://services6.arcgis.com/wv9mHoqblhTsnqdG/arcgis/rest/services/Providence_Neighborhoods_Basic_Demographics/FeatureServer/0/query?where=1%3D1&outFields=*&returnGeometry=true&outSR=4326&f=geojson"
+```
+
+Then build the statistics from the 2026 tax roll:
+
+```bash
+python3 make_neighborhood_map.py
+```
+
+This puts each residential parcel in its neighborhood using the parcel's location. It writes `providence_neighborhood_stats_2026.csv` and `docs/data/neighborhoods.js`, which is the data for the map on the website. The definitions are at the top of the script. "Not owner-occupied" means the parcel does not get the owner-occupied tax rate (levy code `NO01` or `NOO2-5`). It is a proxy for rental property, not a count of rented units. The boundary file is simplified, so parcels up to 150 m outside a boundary are assigned to the nearest neighborhood. The 2026 roll renamed its columns and reworded the class descriptions (for example `SHORT_DESC` became `CLASS DESCRIP`, and owner names are one `OWNER` field), so the scripts match property types on the `CLASS` code, which did not change. The script prints how many parcels it matched, assigned to the nearest neighborhood, or skipped.
+
+The older `providence_assessed_value_by_neighborhood.csv` was made from the 2020 tax roll, and its code was not saved.
+
+### 6. Website figure
+
+```bash
+python3 make_figure.py
+```
+
+This writes `docs/figures/cost_burden.svg` from `acs_rent_burden_providence.csv`.
+
+### 7. Website copy of the bills page
+
+`docs/laws.html` is a copy of `ri_rental_housing_bills.html`, with the website's colors and a link back to the proposal, so GitHub Pages can serve it. If you change the original, copy it into `docs/` again.
+
+### 8. Publicly owned parcels (city, PRA, Public Buildings Authority, Housing Authority)
+
+**Step 8a: find them in the tax roll (no download needed):**
+
+```bash
+python3 find_public_parcels.py
+```
+
+This finds parcels in `2026_Property_Tax_Roll.csv` owned by the City of Providence, the Providence Redevelopment Agency (PRA), the Providence Public Buildings Authority, the Providence Housing Authority and the Water Board. It matches on owner name, and for blank owner names on a mailing address at City Hall. It writes `public_parcels_2026.csv` with each parcel's neighborhood, land and building value. "Land only" means a building value of $0. That includes parks, playgrounds and slivers, so it is not the same as developable land. The script also prints owner names that look public but were not matched. The I-195 Redevelopment District (state), the RI Public Buildings Authority (state) and private companies with "Redevelopment" in their name are left out on purpose.
+
+**Step 8b: download their outlines from the city's GIS:**
+
+```bash
+python3 fetch_parcel_shapes.py
+```
+
+This writes `public_parcel_shapes.geojson`. The join key is the tax roll's `TAX_MAP` without dashes, which equals `MAP_PAR_ID` in the city's `Parcels_with_CAMA` layer (for example `090-0149-0000` becomes `09001490000`). The tax roll's location points are street-address points, not points inside the parcel, so a spatial join does not work. On December 2, 2026, 624 of 636 parcels had an outline.
+
+**Step 8c: two more city GIS layers.** These are on the City of Providence ArcGIS account, not the open data portal. No key is needed. Both were downloaded December 2, 2026.
+
+```bash
+BASE="https://services6.arcgis.com/wv9mHoqblhTsnqdG/arcgis/rest/services"
+
+# PRA properties with status and notes (35 parcels; layer updated Feb 2024)
+curl -o pra_properties.geojson "$BASE/PRA_Properties/FeatureServer/0/query?where=1%3D1&outFields=*&outSR=4326&f=geojson"
+
+# Vacant buildings, mostly privately owned (722 properties; layer updated Aug 2023)
+curl -o vacant_properties.geojson "$BASE/Vacant_Properties_Layer/FeatureServer/0/query?where=1%3D1&outFields=*&outSR=4326&resultRecordCount=2000&f=geojson"
+```
+
+### 9. Full-screen public property map
+
+```bash
+python3 make_property_map.py
+```
+
+This combines `public_parcels_2026.csv`, `public_parcel_shapes.geojson`, `pra_properties.geojson` and `vacant_properties.geojson` into `docs/data/property_layers.js`, the data for `docs/property-map.html`. Owners and values come from the 2026 tax roll. Parcels with no outline are drawn as dots. Four Redevelopment Agency sites (168 and 170 Rugby St, 33 and 41 Portland St) are placed outside Providence in the city's layer, so the script moves them to the 2026 tax roll location for the same address. Owner names of the vacant buildings are left out of the website on purpose. The basemap is Esri's Light Gray Canvas, which needs no API key.
+
+### 10. Affordability gap figure (Housing Fact Book)
+
+```bash
+python3 make_affordability_figure.py
+```
+
+This writes `docs/figures/affordability_gap.svg` from `hfb2026_providence.csv`. The figures in that CSV were typed in by hand from the 2026 Housing Fact Book, and each row gives the page number, so check against the PDF if the report is revised. The report's rents come from the RIHousing rent survey (CoStar data on large, professionally managed buildings) and include utilities. The 2020 rent is in 2025 dollars. Renter income and wages are Providence County figures.
+
+**Full rebuild, in order:** `make_neighborhood_map.py`, `find_public_parcels.py`, `fetch_parcel_shapes.py`, `make_property_map.py`, `make_figure.py`, `make_affordability_figure.py`.
 
 ### After refreshing any file
 

@@ -1,0 +1,637 @@
+owner_group,owner_name,address,plat_lot,map_par_id,tax_class,use,land_only,land_value,building_value,assessed_value,neighborhood,lon,lat
+City of Providence,CITY OF PROVIDENCE,0 Branch Ave,098-0111-0000,09801110000,Municipal,Municipal (exempt),True,996400,0,996400,,,
+City of Providence,CITY OF PROVIDENCE,0 Corina St,099-0485-0000,09904850000,Municipal,Municipal (exempt),False,561400,154400,715800,,,
+City of Providence,CITY OF PROVIDENCE,0 Cranston City Line,089-0312-LL01,0890312LL01,Municipal,Municipal (exempt),True,148400,0,148400,,,
+City of Providence,CITY OF PROVIDENCE,0 Eddy St,057-0301-0000,05703010000,Municipal,Municipal (exempt),False,296700,15000,311700,,,
+City of Providence,CITY OF PROVIDENCE,0 Hamilton St,090-0135-0000,09001350000,Municipal,Municipal (exempt),True,67100,0,67100,,,
+City of Providence,CITY OF PROVIDENCE,0 Hanover St,031-0569-0000,03105690000,Municipal,Municipal (exempt),True,3700,0,3700,,,
+City of Providence,THE CITY OF PROVIDENCE,0 Lakeview Dr,126-0285-0000,12602850000,Municipal,Municipal (exempt),True,12500,0,12500,,,
+City of Providence,CITY OF PROVIDENCE,0 Louisquisset Pike,103-0100-0000,10301000000,Municipal,Municipal (exempt),True,289100,0,289100,,,
+City of Providence,CITY OF PROVIDENCE,0 Mashapaug St,051-0149-0000,05101490000,Municipal,Municipal (exempt),True,104700,0,104700,,,
+City of Providence,CITY OF PROVIDENCE,0 Mashapaug St,051-0146-0000,05101460000,Municipal,Municipal (exempt),True,100,0,100,,,
+City of Providence,CITY OF PROVIDENCE,0 Mashapaug St,051-0147-0000,05101470000,Municipal,Municipal (exempt),True,322200,0,322200,,,
+City of Providence,CITY OF PROVIDENCE,0 Memorial Blvd,019-0140-0000,01901400000,Municipal,Municipal (exempt),True,764500,0,764500,,,
+City of Providence,CITY OF PROVIDENCE,0 Neutacokanut Pk,111-0094-0000,11100940000,Municipal,Municipal (exempt),False,2925400,340500,3265900,,,
+City of Providence,CITY OF PROVIDENCE,0 Seekonk River,017-0000-0000,01700000000,Municipal,Municipal (exempt),True,400100,0,400100,,,
+City of Providence,CITY OF PROVIDENCE,0 Stanhope St,103-0016-0000,10300160000,Municipal,Municipal (exempt),True,555200,0,555200,,,
+City of Providence,CITY OF PROVIDENCE,0 Stanhope St,103-0005-0000,10300050000,Municipal,Municipal (exempt),True,749300,0,749300,,,
+City of Providence,CITY OF PROVIDENCE,10 Beach,014-0328-0000,01403280000,Municipal,Municipal (exempt),True,1856800,0,1856800,,-71.46234,41.86006
+City of Providence,CITY OF PROVIDENCE,10 Huntington Ave,037-0794-0000,03707940000,Municipal,Municipal (exempt),True,171400,0,171400,,-71.52691,42.01506
+City of Providence,CITY OF PROVIDENCE,City Water Pipes,000-0001-0003,00000010003,Municipal,Municipal (exempt),False,0,7000000,7000000,,,
+City of Providence,CITY OF PROVIDENCE,NULL,017-0008-0000,01700080000,Municipal,Municipal (exempt),False,904100,12000,916100,,,
+City of Providence,CITY OF PROVIDENCE,Roger Williams Park,090-0157-0000,09001570000,Municipal,Municipal (exempt),False,125771400,22081300,147852700,,,
+City of Providence,CITY OF PROVIDENCE,1001 Hope St,092-0001-0000,09200010000,Municipal,Municipal (exempt),True,3403600,0,3403600,Blackstone,-71.39224,41.85471
+City of Providence,CITY OF PROVIDENCE,140R Sessions St,007-0355-0000,00703550000,Municipal,Municipal (exempt),True,2074200,0,2074200,Blackstone,-71.3919,41.84146
+City of Providence,CITY OF PROVIDENCE,160 Sessions St,007-0151-0000,00701510000,Municipal,Municipal (exempt),False,673600,39000,712600,Blackstone,-71.39141,41.84135
+City of Providence,CITY OF PROVIDENCE,387 Morris Ave,007-0120-0000,00701200000,Municipal,Municipal (exempt),False,117200,400,117600,Blackstone,-71.39637,41.84341
+City of Providence,CITY OF PROVIDENCE,42 Loring Ave,040-0293-0000,04002930000,Municipal,Municipal (exempt),True,2905300,0,2905300,Blackstone,-71.38072,41.83777
+City of Providence,CITY OF PROVIDENCE,421 Hope St,008-0155-0000,00801550000,Municipal,Municipal (exempt),False,892900,1269800,2162700,Blackstone,-71.4006,41.83779
+City of Providence,CITY OF PROVIDENCE,82 Loring Ave,041-0234-0000,04102340000,Municipal,Municipal (exempt),True,2099300,0,2099300,Blackstone,-71.3807,41.83666
+City of Providence,CITY OF PROVIDENCE,101 Luna St,072-0527-0000,07205270000,Municipal,Municipal (exempt),True,123900,0,123900,Charles,-71.41605,41.85147
+City of Providence,CITY OF PROVIDENCE/CHILDREN'S FRIEND,110 Paul St,097-0344-0000,09703440000,School,School,False,1525400,19567100,21092500,Charles,-71.41917,41.85511
+City of Providence,CITY OF PROVIDENCE,13 Mac Gregor St,097-0525-0000,09705250000,Municipal,Municipal (exempt),True,23700,0,23700,Charles,-71.42482,41.85789
+City of Providence,CITY OF PROVIDENCE,14 Alaska St,098-0269-0000,09802690000,Municipal,Municipal (exempt),True,278500,0,278500,Charles,-71.4226,41.85532
+City of Providence,CITY OF PROVIDENCE,15 Mac Gregor St,097-0526-0000,09705260000,Municipal,Municipal (exempt),True,18000,0,18000,Charles,-71.42512,41.8578
+City of Providence,CITY OF PROVIDENCE,19 Dorothy Ave,097-0449-0000,09704490000,Municipal,Municipal (exempt),True,363600,0,363600,Charles,-71.42238,41.8577
+City of Providence,CITY OF PROVIDENCE,19 Lisi Ln,097-0928-0000,09709280000,Municipal,Municipal (exempt),True,45100,0,45100,Charles,-71.42281,41.85849
+City of Providence,CITY OF PROVIDENCE,323 Hawkins St,071-0238-0000,07102380000,Municipal,Municipal (exempt),False,806500,34100,840600,Charles,-71.41905,41.85153
+City of Providence,CITY OF PROVIDENCE/CHILDREN'S FRIEND,423 Branch Ave,071-0296-0000,07102960000,School,School,False,360100,3111800,3471900,Charles,-71.41928,41.84998
+City of Providence,CITY OF PROVIDENCE,44 Newbury St,097-0165-0000,09701650000,Municipal,Municipal (exempt),True,45000,0,45000,Charles,-71.42591,41.85607
+City of Providence,CITY OF PROVIDENCE,45 Newbury St,097-0143-0000,09701430000,Municipal,Municipal (exempt),True,45200,0,45200,Charles,-71.42591,41.85607
+City of Providence,CITY OF PROVIDENCE,465 Branch Ave,071-0139-0000,07101390000,Municipal,Municipal (exempt),False,607000,3700,610700,Charles,-71.42078,41.85066
+City of Providence,CITY OF PROVIDENCE,470 Charles St,076-0512-0000,07605120000,Municipal,Municipal (exempt),False,412800,355600,768400,Charles,-71.4195,41.84744
+City of Providence,CITY OF PROVIDENCE,480 Charles St,076-0014-0000,07600140000,School,School,False,454700,11748000,12202700,Charles,-71.41967,41.84837
+City of Providence,CITY OF PROVIDENCE,50 Alaska St,098-0460-0000,09804600000,Municipal,Municipal (exempt),True,354800,0,354800,Charles,-71.42342,41.85523
+City of Providence,CITY OF PROVIDENCE,52 Manhattan St,097-0142-0000,09701420000,Municipal,Municipal (exempt),True,65000,0,65000,Charles,-71.4265,41.85651
+City of Providence,CITY OF PROVIDENCE,53 Manhattan St,097-0111-0000,09701110000,Municipal,Municipal (exempt),True,45200,0,45200,Charles,-71.4265,41.85651
+City of Providence,CITY OF PROVIDENCE,63 Leo Ave,097-0517-0000,09705170000,Municipal,Municipal (exempt),False,105800,1500,107300,Charles,-71.42337,41.8597
+City of Providence,CITY OF PROVIDENCE,63 Mac Gregor St,097-0072-0000,09700720000,Municipal,Municipal (exempt),True,65200,0,65200,Charles,-71.42647,41.85732
+City of Providence,CITY OF PROVIDENCE,65 Leo Ave,097-0518-0000,09705180000,Municipal,Municipal (exempt),False,113300,2200,115500,Charles,-71.42288,41.85976
+City of Providence,CITY OF PROVIDENCE,66 Mac Gregor St,097-0110-0000,09701100000,Municipal,Municipal (exempt),True,45100,0,45100,Charles,-71.42647,41.85732
+City of Providence,CITY OF PROVIDENCE,67 Leo Ave,097-0519-0000,09705190000,Municipal,Municipal (exempt),False,88100,1200,89300,Charles,-71.42288,41.85976
+City of Providence,CITY OF PROVIDENCE,110 Olney St,009-0529-0000,00905290000,Municipal,Municipal (exempt),True,342500,0,342500,College Hill,-71.40405,41.83568
+City of Providence,CITY OF PROVIDENCE,141 Benefit St,010-0201-0000,01002010000,Municipal,Municipal (exempt),True,764300,0,764300,College Hill,-71.40854,41.82946
+City of Providence,CITY OF PROVIDENCE,166 Pratt St,010-0195-0000,01001950000,Municipal,Municipal (exempt),True,516100,0,516100,College Hill,-71.40789,41.83043
+City of Providence,CITY OF PROVIDENCE,170 Pratt St,010-0220-0000,01002200000,Municipal,Municipal (exempt),True,448200,0,448200,College Hill,-71.40789,41.83043
+City of Providence,CITY OF PROVIDENCE,174 Pratt St,010-0219-0000,01002190000,Municipal,Municipal (exempt),True,466100,0,466100,College Hill,-71.40789,41.83043
+City of Providence,CITY OF PROVIDENCE,175 Pratt St,010-0199-0000,01001990000,Municipal,Municipal (exempt),True,458000,0,458000,College Hill,-71.40789,41.83043
+City of Providence,CITY OF PROVIDENCE,178 Pratt St,010-0236-0000,01002360000,Municipal,Municipal (exempt),True,86300,0,86300,College Hill,-71.40789,41.83043
+City of Providence,CITY OF PROVIDENCE,182 Pratt St,010-0216-0000,01002160000,Municipal,Municipal (exempt),True,407400,0,407400,College Hill,-71.40789,41.83043
+City of Providence,CITY OF PROVIDENCE,184 Pratt St,010-0461-0000,01004610000,Municipal,Municipal (exempt),True,87200,0,87200,College Hill,-71.40789,41.83043
+City of Providence,CITY OF PROVIDENCE,189 Pratt St,010-0203-0000,01002030000,Municipal,Municipal (exempt),False,447800,200,448000,College Hill,-71.40789,41.83043
+City of Providence,CITY OF PROVIDENCE,2 Wheaton St,010-0213-0000,01002130000,Municipal,Municipal (exempt),True,467700,0,467700,College Hill,-71.40756,41.82918
+City of Providence,CITY OF PROVIDENCE,54 Congdon St,010-0215-0000,01002150000,Municipal,Municipal (exempt),False,810500,2200,812700,College Hill,-71.40685,41.82957
+City of Providence,CITY OF PROVIDENCE,60 Congdon St,010-0217-0000,01002170000,Municipal,Municipal (exempt),False,503200,900,504100,College Hill,-71.4069,41.8299
+City of Providence,CITY OF PROVIDENCE,62 Congdon St,010-0218-0000,01002180000,Municipal,Municipal (exempt),False,505900,900,506800,College Hill,-71.4069,41.82994
+City of Providence,CITY OF PROVIDENCE,70 Congdon St,010-0221-0000,01002210000,Municipal,Municipal (exempt),True,394100,0,394100,College Hill,-71.40696,41.83032
+City of Providence,CITY OF PROVIDENCE,70R Congdon St,010-0225-0000,01002250000,Municipal,Municipal (exempt),True,394200,0,394200,College Hill,-71.40696,41.83032
+City of Providence,CITY OF PROVIDENCE,72 Congdon St,010-0194-0000,01001940000,Municipal,Municipal (exempt),True,534400,0,534400,College Hill,-71.40694,41.83021
+City of Providence,CITY OF PROVIDENCE,74 Congdon St,010-0193-0000,01001930000,Municipal,Municipal (exempt),True,534400,0,534400,College Hill,-71.407,41.83062
+City of Providence,CITY OF PROVIDENCE,1 Kennedy Plz,020-0031-0000,02000310000,Municipal,Municipal (exempt),False,960100,1053600,2013700,Downtown,-71.41242,41.82474
+City of Providence,CITY OF PROVIDENCE,12 Memorial Blvd,019-0131-0000,01901310000,Municipal,Municipal (exempt),False,14713600,1845500,16559100,Downtown,-71.41451,41.8262
+City of Providence,CITY OF PROVIDENCE,218 Weybosset St,020-0171-XXXX,0200171XXXX,Municipal,Municipal (exempt),True,147500,0,147500,Downtown,-71.41248,41.82151
+City of Providence,CITY OF PROVIDENCE,25 Dorrance St,020-0038-0000,02000380000,Municipal,Municipal (exempt),False,1836500,28608400,30444900,Downtown,-71.4125,41.82431
+City of Providence,CITY OF PROVIDENCE,4 Allens Ave,022-0317-0000,02203170000,Municipal,Municipal (exempt),True,143900,0,143900,Downtown,-71.40612,41.81381
+City of Providence,CITY OF PROVIDENCE,43 Allens Ave,022-0340-0000,02203400000,Municipal,Municipal (exempt),False,61800,400,62200,Downtown,-71.40564,41.81271
+City of Providence,CITY OF PROVIDENCE,85 Dyer St,020-0368-0000,02003680000,Municipal,Municipal (exempt),False,38200,400,38600,Downtown,-71.40836,41.82386
+City of Providence,CITY OF PROVIDENCE,1 Pleasant Valley Pkwy,116-0047-0000,11600470000,Municipal,Municipal (exempt),True,774800,0,774800,Elmhurst,-71.44342,41.83593
+City of Providence,CITY OF PROVIDENCE,117 Garfield Ave,082-0113-0000,08201130000,Municipal,Municipal (exempt),True,1428100,0,1428100,Elmhurst,-71.43241,41.8359
+City of Providence,CITY OF PROVIDENCE,2 Pleasant Valley Pkwy,117-0001-0000,11700010000,Municipal,Municipal (exempt),True,762300,0,762300,Elmhurst,-71.44075,41.83504
+City of Providence,CITY OF PROVIDENCE,237 Jastram St,085-0001-0000,08500010000,Municipal,Municipal (exempt),False,633300,116800,750100,Elmhurst,-71.44332,41.84208
+City of Providence,CITY OF PROVIDENCE,25 April Ct,081-0492-0000,08104920000,Municipal,Municipal (exempt),False,849600,10800,860400,Elmhurst,-71.44258,41.84253
+City of Providence,CITY OF PROVIDENCE,3 Pleasant Valley Pkwy,117-0420-0000,11704200000,Municipal,Municipal (exempt),True,690400,0,690400,Elmhurst,-71.43757,41.83543
+City of Providence,CITY OF PROVIDENCE,64 Garfield Ave,082-0286-0000,08202860000,Municipal,Municipal (exempt),False,175400,8600,184000,Elmhurst,-71.43109,41.83587
+City of Providence,CITY OF PROVIDENCE/CHILDREN'S FRIEND,110 Sackett St,060-0184-0000,06001840000,Municipal,Municipal (exempt),False,442100,35000,477100,Elmwood,-71.41682,41.79472
+City of Providence,CITY OF PROVIDENCE,14 Price St,053-0671-0000,05306710000,Municipal,Municipal (exempt),True,4600,0,4600,Elmwood,-71.41227,41.79545
+City of Providence,CITY OF PROVIDENCE,170 Warrington St,060-0138-0000,06001380000,School,School,False,472800,10765600,11238400,Elmwood,-71.41941,41.79466
+City of Providence,CITY OF PROVIDENCE,205R Cadillac Dr,060-0028-0000,06000280000,Municipal,Municipal (exempt),True,445400,0,445400,Elmwood,-71.4159,41.79362
+City of Providence,CITY OF PROVIDENCE,24 Reservoir Ave,052-0020-0000,05200200000,Municipal,Municipal (exempt),False,195700,700,196400,Elmwood,-71.42597,41.79666
+City of Providence,CITY OF PROVIDENCE,27 Cadillac Dr,060-0190-0000,06001900000,Municipal,Municipal (exempt),False,366800,33100,399900,Elmwood,-71.41642,41.79262
+City of Providence,CITY OF PROVIDENCE,30 Reservoir Ave,126-0020-0000,12600200000,Municipal,Municipal (exempt),True,12300,0,12300,Elmwood,-71.42599,41.79634
+City of Providence,CITY OF PROVIDENCE,32 Niagara St,049-0570-0000,04905700000,Municipal,Municipal (exempt),False,57700,9600,67300,Elmwood,-71.42091,41.80276
+City of Providence,CITY OF PROVIDENCE,36 Niagara St,049-0571-0000,04905710000,Municipal,Municipal (exempt),False,57700,11500,69200,Elmwood,-71.42086,41.80266
+City of Providence,CITY OF PROVIDENCE,38 Rodman St,053-0480-0000,05304800000,Municipal,Municipal (exempt),True,109900,0,109900,Elmwood,-71.41599,41.79427
+City of Providence,CITY OF PROVIDENCE,40 Niagara St,049-0260-0000,04902600000,Municipal,Municipal (exempt),False,59300,12400,71700,Elmwood,-71.4208,41.80256
+City of Providence,CITY OF PROVIDENCE,43 Daboll St,044-0070-0000,04400700000,Municipal,Municipal (exempt),True,69400,0,69400,Elmwood,-71.42135,41.80423
+City of Providence,CITY OF PROVIDENCE,442 Elmwood Ave,049-0363-0000,04903630000,Municipal,Municipal (exempt),False,1108400,135200,1243600,Elmwood,-71.42524,41.8002
+City of Providence,CITY OF PROVIDENCE,5 Cadillac Dr,060-0192-0000,06001920000,Municipal,Municipal (exempt),True,147900,0,147900,Elmwood,-71.41694,41.7936
+City of Providence,CITY OF PROVIDENCE,70 Peace St,044-0412-0000,04404120000,Municipal,Municipal (exempt),True,121200,0,121200,Elmwood,-71.4228,41.80658
+City of Providence,CITY OF PROVIDENCE,75 Atlantic Ave,052-0563-0000,05205630000,Municipal,Municipal (exempt),False,225800,1429500,1655300,Elmwood,-71.41895,41.79854
+City of Providence,CITY OF PROVIDENCE,82 Peace St,044-0724-0000,04407240000,Municipal,Municipal (exempt),True,48200,0,48200,Elmwood,-71.42307,41.80658
+City of Providence,THE CITY OF PROVIDENCE,84 Peace St,044-0596-0000,04405960000,Municipal,Municipal (exempt),True,116600,0,116600,Elmwood,-71.42314,41.80658
+City of Providence,CITY OF PROVIDENCE,86 Peace St,044-0709-0000,04407090000,Municipal,Municipal (exempt),True,118200,0,118200,Elmwood,-71.42325,41.80658
+City of Providence,CITY OF PROVIDENCE,89 Atlantic Ave,052-0132-0000,05201320000,Municipal,Municipal (exempt),False,79600,4700,84300,Elmwood,-71.41932,41.79842
+City of Providence,CITY OF PROVIDENCE,1 Winter St,029-0073-0000,02900730000,Municipal,Municipal (exempt),True,8900,0,8900,Federal Hill,-71.42251,41.81808
+City of Providence,CITY OF PROVIDENCE,12 Lily St,028-0494-0000,02804940000,Municipal,Municipal (exempt),True,3200,0,3200,Federal Hill,-71.43039,41.8243
+City of Providence,CITY OF PROVIDENCE,126 Ridge St,033-0159-0000,03301590000,Municipal,Municipal (exempt),False,348800,98700,447500,Federal Hill,-71.43557,41.82102
+City of Providence,CITY OF PROVIDENCE,131 De Pasquale Ave,028-0329-0000,02803290000,Municipal,Municipal (exempt),False,103100,15400,118500,Federal Hill,-71.4259,41.82197
+City of Providence,CITY OF PROVIDENCE,1749 Westminster St,035-0322-0000,03503220000,Municipal,Municipal (exempt),False,158100,5100,163200,Federal Hill,-71.43802,41.81599
+City of Providence,CITY OF PROVIDENCE,1759 Westminster St,035-0096-0000,03500960000,Municipal,Municipal (exempt),False,126300,2700,129000,Federal Hill,-71.43802,41.81599
+City of Providence,CITY OF PROVIDENCE,215 West Exchange,026-0360-0000,02603600000,Municipal,Municipal (exempt),False,2712600,596300,3308900,Federal Hill,-71.42115,41.8253
+City of Providence,CITY OF PROVIDENCE/CHILDREN'S FRIEND,29 Bainbridge Ave,035-0543-0000,03505430000,School,School,False,455800,6865300,7321100,Federal Hill,-71.43563,41.81709
+City of Providence,CITY OF PROVIDENCE,307 Dean St,029-0120-0000,02901200000,Municipal,Municipal (exempt),False,251400,43300,294700,Federal Hill,-71.42079,41.81921
+City of Providence,CITY OF PROVIDENCE,309 Dean St,029-0423-0000,02904230000,Municipal,Municipal (exempt),False,241900,42300,284200,Federal Hill,-71.42057,41.81884
+City of Providence,CITY OF PROVIDENCE,32 Bond St,026-0328-0000,02603280000,Municipal,Municipal (exempt),False,410600,2100,412700,Federal Hill,-71.42306,41.82388
+City of Providence,CITY OF PROVIDENCE,34 Winter St,029-0188-0000,02901880000,Municipal,Municipal (exempt),True,92800,0,92800,Federal Hill,-71.42236,41.81758
+City of Providence,CITY OF PROVIDENCE,352 Washington St,029-0480-0000,02904800000,Municipal,Municipal (exempt),False,120600,11800,132400,Federal Hill,-71.42151,41.81863
+City of Providence,THE CITY OF PROVIDENCE,366 West Fountain,029-0428-0000,02904280000,Municipal,Municipal (exempt),False,140300,90900,231200,Federal Hill,-71.42189,41.81906
+City of Providence,THE CITY OF PROVIDENCE,369 Washington St,029-0436-0000,02904360000,Municipal,Municipal (exempt),False,94000,8900,102900,Federal Hill,-71.42147,41.81865
+City of Providence,CITY OF PROVIDENCE,397 Washington St,029-0156-0000,02901560000,Municipal,Municipal (exempt),False,225500,328100,553600,Federal Hill,-71.42233,41.81813
+City of Providence,CITY OF PROVIDENCE,57 Sutton St,028-0169-0000,02801690000,Municipal,Municipal (exempt),False,103500,4200,107700,Federal Hill,-71.42903,41.82321
+City of Providence,CITY OF PROVIDENCE,62 Gesler St,033-0667-0000,03306670000,Municipal,Municipal (exempt),True,31000,0,31000,Federal Hill,-71.43227,41.82264
+City of Providence,CITY OF PROVIDENCE,8 Winter St,029-0440-0000,02904400000,Municipal,Municipal (exempt),True,700,0,700,Federal Hill,-71.42262,41.81848
+City of Providence,CITY OF PROVIDENCE,9 Courtland St,033-0138-0000,03301380000,Municipal,Municipal (exempt),False,426600,906700,1333300,Federal Hill,-71.43249,41.82233
+City of Providence,CITY OF PROVIDENCE/CHILDREN'S FRIEND,99 Kenyon St,028-0827-0000,02808270000,School,School,False,663700,14133100,14796800,Federal Hill,-71.42565,41.82123
+City of Providence,CITY OF PROVIDENCE,1 Bridge St,018-0002-0000,01800020000,Municipal,Municipal (exempt),True,344800,0,344800,Fox Point,-71.40224,41.81823
+City of Providence,CITY OF PROVIDENCE,136 Gano St,017-0295-0000,01702950000,Municipal,Municipal (exempt),False,1929400,81900,2011300,Fox Point,-71.39005,41.82353
+City of Providence,CITY OF PROVIDENCE,210 Ives St,014-0396-0000,01403960000,Municipal,Municipal (exempt),True,645300,0,645300,Fox Point,-71.39234,41.82416
+City of Providence,CITY OF PROVIDENCE,211 India St,018-0015-0000,01800150000,Municipal,Municipal (exempt),True,246200,0,246200,Fox Point,-71.39238,41.81821
+City of Providence,CITY OF PROVIDENCE,235 India St,017-0621-0000,01706210000,Municipal,Municipal (exempt),True,733900,0,733900,Fox Point,-71.39139,41.81803
+City of Providence,CITY OF PROVIDENCE,260 Power St,014-0566-0000,01405660000,Municipal,Municipal (exempt),False,3009000,89500,3098500,Fox Point,-71.38997,41.82387
+City of Providence,CITY OF PROVIDENCE,270 India St,017-0541-0000,01705410000,Municipal,Municipal (exempt),True,389000,0,389000,Fox Point,-71.39017,41.81844
+City of Providence,CITY OF PROVIDENCE,293 Power St,014-0316-0000,01403160000,Municipal,Municipal (exempt),False,2013900,10400,2024300,Fox Point,-71.38965,41.82391
+City of Providence,CITY OF PROVIDENCE,84 Wayland Ave,015-0457-0000,01504570000,Municipal,Municipal (exempt),True,42300,0,42300,Fox Point,-71.38721,41.82511
+City of Providence,CITY OF PROVIDENCE,86 Wayland Ave,015-0446-0000,01504460000,Municipal,Municipal (exempt),True,799400,0,799400,Fox Point,-71.38845,41.82627
+City of Providence,CITY OF PROVIDENCE,87 Fremont St,017-0368-0000,01703680000,Municipal,Municipal (exempt),False,862200,61300,923500,Fox Point,-71.39031,41.82246
+City of Providence,CITY OF PROVIDENCE,88 Wayland Ave,015-0456-0000,01504560000,Municipal,Municipal (exempt),True,1947900,0,1947900,Fox Point,-71.38843,41.82615
+City of Providence,CITY OF PROVIDENCE,1 Milo St,115-0237-0000,11502370000,Municipal,Municipal (exempt),True,70800,0,70800,Hartford,-71.46741,41.81908
+City of Providence,CITY OF PROVIDENCE,1 Milo St,115-0215-0000,11502150000,Municipal,Municipal (exempt),True,82800,0,82800,Hartford,-71.46741,41.81908
+City of Providence,CITY OF PROVIDENCE,1R Milo St,115-0216-0000,11502160000,Municipal,Municipal (exempt),True,81000,0,81000,Hartford,-71.46741,41.81908
+City of Providence,CITY OF PROVIDENCE,1R Milo St,115-0236-0000,11502360000,Municipal,Municipal (exempt),True,75900,0,75900,Hartford,-71.46741,41.81908
+City of Providence,CITY OF PROVIDENCE,254 Eastwood Ave,107-0111-0000,10701110000,School,School,False,336200,4843400,5179600,Hartford,-71.45743,41.81514
+City of Providence,CITY OF PROVIDENCE,265 Hartford Ave,106-0103-0000,10601030000,Municipal,Municipal (exempt),False,204800,30400,235200,Hartford,-71.45011,41.81792
+City of Providence,CITY OF PROVIDENCE/CHILDREN'S FRIEND,380 Hartford Ave,107-0501-0000,10705010000,School,School,False,1817000,33854800,35671800,Hartford,-71.45604,41.8181
+City of Providence,CITY OF PROVIDENCE,3R Milo St,115-0235-0000,11502350000,Municipal,Municipal (exempt),True,79600,0,79600,Hartford,-71.46742,41.81909
+City of Providence,CITY OF PROVIDENCE,3R Milo St,115-0217-0000,11502170000,Municipal,Municipal (exempt),True,79600,0,79600,Hartford,-71.46742,41.81909
+City of Providence,CITY OF PROVIDENCE,55 Neutaconkanut,111-0004-0000,11100040000,Municipal,Municipal (exempt),False,250700,59900,310600,Hartford,-71.46771,41.81369
+City of Providence,CITY OF PROVIDENCE,55 Ponagansett Ave,113-0429-0000,11304290000,Municipal,Municipal (exempt),True,618200,0,618200,Hartford,-71.45823,41.82027
+City of Providence,CITY OF PROVIDENCE,59 Ponagansett Ave,113-0305-0000,11303050000,Municipal,Municipal (exempt),True,476300,0,476300,Hartford,-71.45822,41.82029
+City of Providence,CITY OF PROVIDENCE,618 Hartford Ave,115-0585-0000,11505850000,School,School,False,3031000,60641500,63672500,Hartford,-71.46526,41.81953
+City of Providence,CITY OF PROVIDENCE,67 Melissa St,113-0440-0000,11304400000,Municipal,Municipal (exempt),True,379000,0,379000,Hartford,-71.45978,41.82142
+City of Providence,CITY OF PROVIDENCE,7R Milo St,115-0218-0000,11502180000,Municipal,Municipal (exempt),True,79600,0,79600,Hartford,-71.46743,41.81912
+City of Providence,CITY OF PROVIDENCE,240 Summit Ave,091-0134-0000,09101340000,Municipal,Municipal (exempt),False,372600,7600,380200,Hope,-71.39636,41.85366
+City of Providence,CITY OF PROVIDENCE,244 Summit Ave,091-0652-0000,09106520000,Municipal,Municipal (exempt),False,371000,14400,385400,Hope,-71.39629,41.85378
+City of Providence,CITY OF PROVIDENCE,8 Brewster St,073-0319-0000,07303190000,Municipal,Municipal (exempt),True,93300,0,93300,Hope,-71.39764,41.84945
+City of Providence,CITY OF PROVIDENCE,84 Ninth St,091-0131-0000,09101310000,Municipal,Municipal (exempt),False,129000,16800,145800,Hope,-71.3971,41.85378
+City of Providence,CITY OF PROVIDENCE,90 Ninth St,091-0132-0000,09101320000,Municipal,Municipal (exempt),False,129000,16800,145800,Hope,-71.39693,41.85372
+City of Providence,CITY OF PROVIDENCE,1101 Eddy St,057-0163-0000,05701630000,Municipal,Municipal (exempt),False,642000,395000,1037000,Lower South Providence,-71.40507,41.79714
+City of Providence,CITY OF PROVIDENCE,13 Salisbury St,048-0313-0000,04803130000,Municipal,Municipal (exempt),False,91200,21600,112800,Lower South Providence,-71.41059,41.80567
+City of Providence,CITY OF PROVIDENCE,325 Ocean St,054-0917-0000,05409170000,School,School,False,4271600,16937400,21209000,Lower South Providence,-71.40781,41.79594
+City of Providence,CITY OF PROVIDENCE,370 Sayles St,048-0481-0000,04804810000,Municipal,Municipal (exempt),False,555300,73900,629200,Lower South Providence,-71.41216,41.80297
+City of Providence,CITY OF PROVIDENCE,432 Prairie Ave,048-0632-0000,04806320000,Municipal,Municipal (exempt),True,118800,0,118800,Lower South Providence,-71.41347,41.80238
+City of Providence,CITY OF PROVIDENCE,433 Prairie Ave,048-0662-0000,04806620000,Municipal,Municipal (exempt),True,118800,0,118800,Lower South Providence,-71.41345,41.80234
+City of Providence,CITY OF PROVIDENCE,46 Baxter St,048-0772-0000,04807720000,Municipal,Municipal (exempt),True,83800,0,83800,Lower South Providence,-71.41649,41.80323
+City of Providence,CITY OF PROVIDENCE,471 Allens Ave,055-0136-0000,05501360000,Municipal,Municipal (exempt),False,1023200,178600,1201800,Lower South Providence,-71.39974,41.79929
+City of Providence,THE CITY OF PROVIDENCE,5 Norwich Ave,048-0782-0000,04807820000,Municipal,Municipal (exempt),True,118800,0,118800,Lower South Providence,-71.41669,41.80262
+City of Providence,CITY OF PROVIDENCE,56 Baxter St,048-0770-0000,04807700000,Municipal,Municipal (exempt),True,83800,0,83800,Lower South Providence,-71.4164,41.803
+City of Providence,CITY OF PROVIDENCE,57 Baxter St,048-0781-0000,04807810000,Municipal,Municipal (exempt),False,83800,6400,90200,Lower South Providence,-71.41637,41.80294
+City of Providence,CITY OF PROVIDENCE,58 Baxter St,048-0769-0000,04807690000,Municipal,Municipal (exempt),True,83800,0,83800,Lower South Providence,-71.41636,41.8029
+City of Providence,CITY OF PROVIDENCE,61 Baxter St,048-0780-0000,04807800000,Municipal,Municipal (exempt),True,41600,0,41600,Lower South Providence,-71.41633,41.80284
+City of Providence,CITY OF PROVIDENCE,62 Baxter St,048-0768-0000,04807680000,Municipal,Municipal (exempt),True,89300,0,89300,Lower South Providence,-71.41631,41.80278
+City of Providence,CITY OF PROVIDENCE,65 Harriet St,048-0601-0000,04806010000,Municipal,Municipal (exempt),True,118800,0,118800,Lower South Providence,-71.41272,41.80251
+City of Providence,CITY OF PROVIDENCE,66 Baxter St,048-0767-0000,04807670000,Municipal,Municipal (exempt),True,117900,0,117900,Lower South Providence,-71.41627,41.80268
+City of Providence,THE CITY OF PROVIDENCE,9 Norwich Ave,048-0783-0000,04807830000,Municipal,Municipal (exempt),False,118800,9100,127900,Lower South Providence,-71.41683,41.80259
+City of Providence,CITY OF PROVIDENCE,101 Case Ln,127-0277-0000,12702770000,Municipal,Municipal (exempt),True,1062400,0,1062400,Manton,-71.46363,41.83532
+City of Providence,CITY OF PROVIDENCE,101r Case Ln,127-0003-0000,12700030000,Municipal,Municipal (exempt),True,1178500,0,1178500,Manton,-71.46363,41.83532
+City of Providence,CITY OF PROVIDENCE,774 Manton Ave,034-0304-0000,03403040000,Municipal,Municipal (exempt),True,143900,0,143900,Manton,-71.46378,41.83126
+City of Providence,CITY OF PROVIDENCE,786 Manton Ave,034-0330-0000,03403300000,Municipal,Municipal (exempt),True,128200,0,128200,Manton,-71.46376,41.83137
+City of Providence,CITY OF PROVIDENCE,790 Manton Ave,034-0331-0000,03403310000,Municipal,Municipal (exempt),True,107000,0,107000,Manton,-71.46374,41.83149
+City of Providence,CITY OF PROVIDENCE,792 Manton Ave,034-0332-0000,03403320000,Municipal,Municipal (exempt),True,104600,0,104600,Manton,-71.46372,41.83159
+City of Providence,CITY OF PROVIDENCE,794 Manton Ave,034-0333-0000,03403330000,Municipal,Municipal (exempt),True,113700,0,113700,Manton,-71.4637,41.83171
+City of Providence,CITY OF PROVIDENCE,802 Manton Ave,034-0004-0000,03400040000,Municipal,Municipal (exempt),True,114100,0,114100,Manton,-71.46367,41.83187
+City of Providence,CITY OF PROVIDENCE,101 Abbott St,005-0247-0000,00502470000,Municipal,Municipal (exempt),True,125300,0,125300,Mount Hope,-71.40428,41.8429
+City of Providence,CITY OF PROVIDENCE,140 Camp St,005-0192-0000,00501920000,Municipal,Municipal (exempt),False,273300,13300,286600,Mount Hope,-71.40305,41.84181
+City of Providence,CITY OF PROVIDENCE,146 Camp St,005-0457-0000,00504570000,Municipal,Municipal (exempt),False,152800,23100,175900,Mount Hope,-71.40294,41.84201
+City of Providence,CITY OF PROVIDENCE,22 Wright,115-0234-0000,11502340000,Municipal,Municipal (exempt),True,79600,0,79600,Mount Hope,-71.40173,41.83769
+City of Providence,CITY OF PROVIDENCE,26 Peach Ave,005-0284-0000,00502840000,Municipal,Municipal (exempt),True,24400,0,24400,Mount Hope,-71.40303,41.84402
+City of Providence,CITY OF PROVIDENCE,34 Pleasant St,008-0010-0000,00800100000,Municipal,Municipal (exempt),False,166300,49100,215400,Mount Hope,-71.40793,41.83929
+City of Providence,CITY OF PROVIDENCE,438 Hope St,008-0464-000P,0080464000P,Municipal,Municipal (exempt),False,0,1191300,1191300,Mount Hope,-71.40032,41.83835
+City of Providence,CITY OF PROVIDENCE,63 Knowles St,005-0496-0000,00504960000,Municipal,Municipal (exempt),True,301800,0,301800,Mount Hope,-71.40483,41.84162
+City of Providence,CITY OF PROVIDENCE,67 Knowles St,005-0163-0000,00501630000,Municipal,Municipal (exempt),True,12300,0,12300,Mount Hope,-71.40483,41.84168
+City of Providence,CITY OF PROVIDENCE,7 Carrington Ave,009-0526-0000,00905260000,Municipal,Municipal (exempt),False,1044100,12000,1056100,Mount Hope,-71.40412,41.83656
+City of Providence,CITY OF PROVIDENCE,7r Mc Cann Pl,008-0042-0000,00800420000,Municipal,Municipal (exempt),True,22600,0,22600,Mount Hope,-71.40695,41.83985
+City of Providence,CITY OF PROVIDENCE,800 North Main,001-0003-0000,00100030000,Municipal,Municipal (exempt),False,47111000,695600,47806600,Mount Hope,-71.40757,41.84263
+City of Providence,CITY OF PROVIDENCE,81 Cypress St,005-0445-0000,00504450000,Municipal,Municipal (exempt),False,635600,21400,657000,Mount Hope,-71.40414,41.84227
+City of Providence,CITY OF PROVIDENCE,82 Cypress St,005-0461-0000,00504610000,Municipal,Municipal (exempt),True,122000,0,122000,Mount Hope,-71.40441,41.84225
+City of Providence,CITY OF PROVIDENCE,86 Cypress St,005-0460-0000,00504600000,Municipal,Municipal (exempt),True,122300,0,122300,Mount Hope,-71.40423,41.84227
+City of Providence,CITY OF PROVIDENCE,90 Cypress St,005-0459-0000,00504590000,Municipal,Municipal (exempt),True,122500,0,122500,Mount Hope,-71.40405,41.84228
+City of Providence,CITY OF PROVIDENCE,120 Standish Ave,129-0022-0000,12900220000,Municipal,Municipal (exempt),True,980900,0,980900,Mount Pleasant,-71.45298,41.83621
+City of Providence,CITY OF PROVIDENCE,1533 Chalkstone Ave,129-0231-0000,12902310000,Municipal,Municipal (exempt),False,330300,605900,936200,Mount Pleasant,-71.45952,41.83344
+City of Providence,CITY OF PROVIDENCE,16 Old Rd,122-0010-0000,12200100000,Municipal,Municipal (exempt),True,131000,0,131000,Mount Pleasant,-71.45271,41.84611
+City of Providence,CITY OF PROVIDENCE,167 Pomona Ave,064-0534-0000,06405340000,Municipal,Municipal (exempt),True,4300,0,4300,Mount Pleasant,-71.45068,41.82789
+City of Providence,CITY OF PROVIDENCE,169R Hendrick St,064-0533-0000,06405330000,Municipal,Municipal (exempt),True,5000,0,5000,Mount Pleasant,-71.45055,41.82731
+City of Providence,CITY OF PROVIDENCE/CHILDREN'S FRIEND,50 Obediah Brown Rd,129-0001-0000,12900010000,School,School,False,12060100,15123100,27183200,Mount Pleasant,-71.46232,41.83542
+City of Providence,CITY OF PROVIDENCE,120 Aleppo St,063-0574-0000,06305740000,Municipal,Municipal (exempt),False,775700,15100,790800,Olneyville,-71.45068,41.82126
+City of Providence,CITY OF PROVIDENCE,123 Amherst St,062-0273-0000,06202730000,Municipal,Municipal (exempt),True,67400,0,67400,Olneyville,-71.44248,41.82343
+City of Providence,CITY OF PROVIDENCE/CHILDREN'S FRIEND,60 Kossuth St,063-0354-0000,06303540000,School,School,False,1108600,12957000,14065600,Olneyville,-71.44672,41.82223
+City of Providence,CITY OF PROVIDENCE,88 Barstow St,062-0242-0000,06202420000,Municipal,Municipal (exempt),True,50500,0,50500,Olneyville,-71.44264,41.82411
+City of Providence,CITY OF PROVIDENCE,90 Barstow St,062-0241-0000,06202410000,Municipal,Municipal (exempt),True,49800,0,49800,Olneyville,-71.44264,41.82411
+City of Providence,CITY OF PROVIDENCE,95 Barstow St,062-0103-0000,06201030000,Municipal,Municipal (exempt),True,16600,0,16600,Olneyville,-71.44264,41.82411
+City of Providence,CITY OF PROVIDENCE,130R Lakeview Dr,126-0296-0000,12602960000,Municipal,Municipal (exempt),True,12500,0,12500,Reservoir,-71.43489,41.7911
+City of Providence,THE CITY OF PROVIDENCE,156 Lakeview Dr,126-0226-0000,12602260000,Municipal,Municipal (exempt),True,44900,0,44900,Reservoir,-71.43488,41.79041
+City of Providence,CITY OF PROVIDENCE,16 Rutherglen Ave,061-0491-0000,06104910000,Municipal,Municipal (exempt),False,12300,5100,17400,Reservoir,-71.42409,41.78702
+City of Providence,THE CITY OF PROVIDENCE,160 Lakeview Dr,126-0225-0000,12602250000,Municipal,Municipal (exempt),True,44300,0,44300,Reservoir,-71.43496,41.79029
+City of Providence,THE CITY OF PROVIDENCE,164 Lakeview Dr,126-0224-0000,12602240000,Municipal,Municipal (exempt),True,134600,0,134600,Reservoir,-71.4351,41.79006
+City of Providence,THE CITY OF PROVIDENCE,3 Molter,126-0445-0000,12604450000,Municipal,Municipal (exempt),True,499500,0,499500,Reservoir,-71.43535,41.78996
+City of Providence,CITY OF PROVIDENCE,345 Reservoir Ave,126-0018-0000,12600180000,Municipal,Municipal (exempt),True,106700,0,106700,Reservoir,-71.43138,41.78832
+City of Providence,CITY OF PROVIDENCE,361R Reservoir Ave,126-0447-0000,12604470000,Municipal,Municipal (exempt),False,252100,286100,538200,Reservoir,-71.43191,41.78792
+City of Providence,CITY OF PROVIDENCE,425 Adelaide Ave,051-0324-0000,05103240000,Municipal,Municipal (exempt),True,773600,0,773600,Reservoir,-71.43126,41.79395
+City of Providence,CITY OF PROVIDENCE,60 Narragansett Ave,125-0130-0000,12501300000,Municipal,Municipal (exempt),True,277900,0,277900,Reservoir,-71.42556,41.79255
+City of Providence,THE CITY OF PROVIDENCE,60R Lakeview Dr,126-0287-0000,12602870000,Municipal,Municipal (exempt),True,12400,0,12400,Reservoir,-71.43569,41.79183
+City of Providence,THE CITY OF PROVIDENCE,66 Lakeview Dr REAR,126-0286-0000,12602860000,Municipal,Municipal (exempt),True,12400,0,12400,Reservoir,-71.43564,41.79178
+City of Providence,CITY OF PROVIDENCE,84 Reservoir Ave,125-0132-0000,12501320000,Municipal,Municipal (exempt),True,125500,0,125500,Reservoir,-71.42663,41.79451
+City of Providence,CITY OF PROVIDENCE,115 Daniel Ave,110-0001-0000,11000010000,Municipal,Municipal (exempt),False,419400,46600,466000,Silver Lake,-71.45686,41.81015
+City of Providence,CITY OF PROVIDENCE,122 Killingly St,111-0003-0000,11100030000,Municipal,Municipal (exempt),False,762600,54200,816800,Silver Lake,-71.46207,41.81414
+City of Providence,CITY OF PROVIDENCE,136 Murray St,109-0146-0000,10901460000,Municipal,Municipal (exempt),True,66100,0,66100,Silver Lake,-71.45704,41.80774
+City of Providence,CITY OF PROVIDENCE,187 Dora St,104-0371-0000,10403710000,Municipal,Municipal (exempt),False,137700,400400,538100,Silver Lake,-71.4499,41.80762
+City of Providence,CITY OF PROVIDENCE,21 Sterling Ave,105-0488-0000,10504880000,Municipal,Municipal (exempt),False,133800,490800,624600,Silver Lake,-71.44414,41.81199
+City of Providence,CITY OF PROVIDENCE,220 Clarence St,104-0128-0000,10401280000,Municipal,Municipal (exempt),False,369100,49800,418900,Silver Lake,-71.45106,41.80948
+City of Providence,CITY OF PROVIDENCE,246 Magnolia St,108-0460-0000,10804600000,Municipal,Municipal (exempt),False,75500,54900,130400,Silver Lake,-71.44973,41.81196
+City of Providence,CITY OF PROVIDENCE,30 Kelley,105-0417-0000,10504170000,Municipal,Municipal (exempt),True,20200,0,20200,Silver Lake,-71.44695,41.81336
+City of Providence,CITY OF PROVIDENCE,304 Pocasset Ave,109-0422-0000,10904220000,Municipal,Municipal (exempt),True,110800,0,110800,Silver Lake,-71.4569,41.80669
+City of Providence,CITY OF PROVIDENCE,308 Pocasset Ave,109-0423-0000,10904230000,Municipal,Municipal (exempt),True,92900,0,92900,Silver Lake,-71.45698,41.80658
+City of Providence,CITY OF PROVIDENCE,41 Moorefield St,109-0105-0000,10901050000,Municipal,Municipal (exempt),False,129000,3900,132900,Silver Lake,-71.45835,41.80761
+City of Providence,CITY OF PROVIDENCE,49 Moorefield St,109-0104-0000,10901040000,Municipal,Municipal (exempt),True,67100,0,67100,Silver Lake,-71.45844,41.80765
+City of Providence,CITY OF PROVIDENCE,527 Plainfield St,107-0140-0000,10701400000,Municipal,Municipal (exempt),False,405900,1031700,1437600,Silver Lake,-71.45624,41.81312
+City of Providence,CITY OF PROVIDENCE,697 Plainfield St,111-0102-0000,11101020000,Municipal,Municipal (exempt),False,804000,1307700,2111700,Silver Lake,-71.46217,41.81074
+City of Providence,CITY OF PROVIDENCE,711 Plainfield St,111-0103-0000,11101030000,State,Other building or land,True,428700,0,428700,Silver Lake,-71.46216,41.81077
+City of Providence,CITY OF PROVIDENCE,721 Plainfield St REAR 1,111-0017-0000,11100170000,School,School,True,1018600,0,1018600,Silver Lake,-71.46216,41.81077
+City of Providence,CITY OF PROVIDENCE,721 Plainfield St REAR 2,111-0019-0000,11100190000,Municipal,Municipal (exempt),True,952700,0,952700,Silver Lake,-71.46216,41.81077
+City of Providence,CITY OF PROVIDENCE,721 Plainfield St REAR 3,111-0020-0000,11100200000,Municipal,Municipal (exempt),True,1024700,0,1024700,Silver Lake,-71.46216,41.81077
+City of Providence,CITY OF PROVIDENCE,899 Plainfield St,111-0009-0000,11100090000,Municipal,Municipal (exempt),False,843400,10600,854000,Silver Lake,-71.4644,41.80664
+City of Providence,CITY OF PROVIDENCE,899 Plainfield St REAR,111-0001-0000,11100010000,Municipal,Municipal (exempt),True,964900,0,964900,Silver Lake,-71.4644,41.80664
+City of Providence,CITY OF PROVIDENCE,899 Plainfield St REAR,111-0018-0000,11100180000,Municipal,Municipal (exempt),True,3848200,0,3848200,Silver Lake,-71.4644,41.80664
+City of Providence,CITY OF PROVIDENCE,899 Plainfield St REAR,111-0016-0000,11100160000,Municipal,Municipal (exempt),True,1033600,0,1033600,Silver Lake,-71.4644,41.80664
+City of Providence,CITY OF PROVIDENCE,11 Candace St,068-0597-0000,06805970000,Municipal,Municipal (exempt),False,232900,42800,275700,Smith Hill,-71.42197,41.83409
+City of Providence,CITY OF PROVIDENCE,130 Douglas,068-0817-0000,06808170000,Municipal,Municipal (exempt),True,21500,0,21500,Smith Hill,-71.42062,41.83648
+City of Providence,CITY OF PROVIDENCE,142 Bath St,067-0532-0000,06705320000,Municipal,Municipal (exempt),False,134600,402800,537400,Smith Hill,-71.4256,41.83404
+City of Providence,CITY OF PROVIDENCE,20 West Park,067-0406-0000,06704060000,Municipal,Municipal (exempt),True,444100,0,444100,Smith Hill,-71.41842,41.83099
+City of Providence,CITY OF PROVIDENCE,287 Smith St,068-0621-0000,06806210000,Municipal,Municipal (exempt),False,106700,7800,114500,Smith Hill,-71.42151,41.83359
+City of Providence,CITY OF PROVIDENCE,3 Oakland Ave,082-0091-0000,08200910000,Municipal,Municipal (exempt),True,581700,0,581700,Smith Hill,-71.43029,41.83487
+City of Providence,CITY OF PROVIDENCE,477R Smith St,069-0186-0000,06901860000,School,School,False,6252000,2756800,9008800,Smith Hill,-71.42684,41.83587
+City of Providence,CITY OF PROVIDENCE,60 Camden Ave,069-0215-0000,06902150000,School,School,True,549600,0,549600,Smith Hill,-71.42614,41.83694
+City of Providence,CITY OF PROVIDENCE,7 Ark Ct,068-0172-0000,06801720000,Municipal,Municipal (exempt),False,128300,303100,431400,Smith Hill,-71.42106,41.83844
+City of Providence,CITY OF PROVIDENCE,1 Edgewood Blvd,090-0072-0000,09000720000,Municipal,Municipal (exempt),True,5200,0,5200,South Elmwood,-71.40914,41.77822
+City of Providence,CITY OF PROVIDENCE,1197 Broad St,053-0737-0000,05307370000,Municipal,Municipal (exempt),False,648400,261300,909700,South Elmwood,-71.40887,41.79355
+City of Providence,CITY OF PROVIDENCE,203 Wentworth Ave,090-0030-0000,09000300000,Municipal,Municipal (exempt),True,200,0,200,South Elmwood,-71.40328,41.78243
+City of Providence,CITY OF PROVIDENCE,33 Potter Dr,090-0136-0000,09001360000,Municipal,Municipal (exempt),True,67100,0,67100,South Elmwood,-71.41761,41.77947
+City of Providence,CITY OF PROVIDENCE,4 Thurston St,090-0149-0000,09001490000,Municipal,Municipal (exempt),True,31000,0,31000,South Elmwood,-71.4186,41.77902
+City of Providence,CITY OF PROVIDENCE,932 Elmwood Ave,088-0116-0000,08801160000,Municipal,Municipal (exempt),True,547400,0,547400,South Elmwood,-71.41922,41.78551
+City of Providence,CITY OF PROVIDENCE,933 Elmwood Ave,088-0102-0000,08801020000,Municipal,Municipal (exempt),True,315400,0,315400,South Elmwood,-71.42001,41.78669
+City of Providence,CITY OF PROVIDENCE,103 Taylor St,045-0633-0000,04506330000,Municipal,Municipal (exempt),False,59500,14800,74300,Upper South Providence,-71.41742,41.80589
+City of Providence,CITY OF PROVIDENCE,111 Somerset St,023-0595-0000,02305950000,Municipal,Municipal (exempt),False,79200,37400,116600,Upper South Providence,-71.41672,41.81095
+City of Providence,CITY OF PROVIDENCE,159 Pearl St,023-0236-0000,02302360000,Municipal,Municipal (exempt),False,81200,14500,95700,Upper South Providence,-71.41666,41.81248
+City of Providence,CITY OF PROVIDENCE,161 Pearl St,023-0237-0000,02302370000,Municipal,Municipal (exempt),False,77800,45800,123600,Upper South Providence,-71.4168,41.81255
+City of Providence,CITY OF PROVIDENCE,163 Pearl St,023-0168-0000,02301680000,Municipal,Municipal (exempt),False,72300,21800,94100,Upper South Providence,-71.41693,41.81262
+City of Providence,CITY OF PROVIDENCE,213 Broad St,024-0612-0000,02406120000,Municipal,Municipal (exempt),False,705300,125600,830900,Upper South Providence,-71.41886,41.81653
+City of Providence,CITY OF PROVIDENCE,25 Cahir St,024-0609-0000,02406090000,Municipal,Municipal (exempt),False,405600,55300,460900,Upper South Providence,-71.41958,41.81752
+City of Providence,CITY OF PROVIDENCE,261 Dudley St,023-0722-0000,02307220000,Municipal,Municipal (exempt),True,57800,0,57800,Upper South Providence,-71.41717,41.81015
+City of Providence,CITY OF PROVIDENCE,333 Dudley St,023-0979-0000,02309790000,Municipal,Municipal (exempt),False,164600,8700,173300,Upper South Providence,-71.41984,41.81057
+City of Providence,CITY OF PROVIDENCE,41 Fricker St,029-0546-0000,02905460000,School,School,False,3051000,87398000,90449000,Upper South Providence,-71.4216,41.81642
+City of Providence,CITY OF PROVIDENCE,59 Glenham St,045-0698-0000,04506980000,Municipal,Municipal (exempt),False,66800,8700,75500,Upper South Providence,-71.41746,41.80556
+City of Providence,CITY OF PROVIDENCE,62 Tanner St,023-0720-0000,02307200000,Municipal,Municipal (exempt),False,57400,1000,58400,Upper South Providence,-71.41721,41.81058
+City of Providence,CITY OF PROVIDENCE,66 Tanner St,023-0721-0000,02307210000,Municipal,Municipal (exempt),False,57200,1000,58200,Upper South Providence,-71.41729,41.81049
+City of Providence,CITY OF PROVIDENCE,744 Westminster St,024-0611-0000,02406110000,Municipal,Municipal (exempt),True,189500,0,189500,Upper South Providence,-71.42033,41.81816
+City of Providence,CITY OF PROVIDENCE,797 Westminster St,029-0134-0000,02901340000,Municipal,Municipal (exempt),False,699500,3020400,3719900,Upper South Providence,-71.42141,41.81769
+City of Providence,CITY OF PROVIDENCE,1085 Chalkstone Ave,084-0468-0000,08404680000,Municipal,Municipal (exempt),False,142400,611400,753800,Valley,-71.44381,41.83237
+City of Providence,CITY OF PROVIDENCE,140 Regent Ave,065-0187-0000,06501870000,Municipal,Municipal (exempt),False,327700,33100,360800,Valley,-71.43899,41.82971
+City of Providence,CITY OF PROVIDENCE,280 Academy Ave,064-0653-0000,06406530000,Municipal,Municipal (exempt),True,102100,0,102100,Valley,-71.44453,41.83236
+City of Providence,CITY OF PROVIDENCE,38 Boyd St,065-0643-0000,06506430000,Municipal,Municipal (exempt),False,114700,424300,539000,Valley,-71.43989,41.82705
+City of Providence,CITY OF PROVIDENCE,440 Harris Ave,033-0419-0000,03304190000,Municipal,Municipal (exempt),True,31600,0,31600,Valley,-71.43481,41.82466
+City of Providence,CITY OF PROVIDENCE,46R Andem St,065-0365-0000,06503650000,Municipal,Municipal (exempt),True,19200,0,19200,Valley,-71.44155,41.83065
+City of Providence,CITY OF PROVIDENCE,499 Valley St,027-0010-0000,02700100000,Municipal,Municipal (exempt),True,123000,0,123000,Valley,-71.43249,41.82926
+City of Providence,CITY OF PROVIDENCE,53-55 Berkley St,066-0443-0000,06604430000,Municipal,Municipal (exempt),False,117000,413900,530900,Valley,-71.43751,41.83166
+City of Providence,CITY OF PROVIDENCE,700 Chalkstone Ave,066-0222-0000,06602220000,Municipal,Municipal (exempt),False,863300,299700,1163000,Valley,-71.43024,41.83421
+City of Providence,CITY OF PROVIDENCE/CHILDREN'S FRIEND,721 Chalkstone Ave,082-0092-0000,08200920000,School,School,False,1927900,21504700,23432600,Valley,-71.43156,41.83394
+City of Providence,CITY OF PROVIDENCE,96 Newark St,065-0962-0000,06509620000,Municipal,Municipal (exempt),False,91600,27100,118700,Valley,-71.44309,41.82545
+City of Providence,CITY OF PROVIDENCE,107 Suffolk St,070-0579-0000,07005790000,Municipal,Municipal (exempt),True,76000,0,76000,Wanskuck,-71.42364,41.84249
+City of Providence,CITY OF PROVIDENCE,108 Suffolk St,070-0451-0000,07004510000,School,School,False,76000,4000,80000,Wanskuck,-71.42362,41.84251
+City of Providence,CITY OF PROVIDENCE,117 Admiral St,100-0001-0000,10000010000,Municipal,Municipal (exempt),True,136000,0,136000,Wanskuck,-71.42117,41.84199
+City of Providence,CITY OF PROVIDENCE,127 Sunbury St,123-0113-0000,12301130000,Municipal,Municipal (exempt),True,69800,0,69800,Wanskuck,-71.43596,41.8512
+City of Providence,CITY OF PROVIDENCE,131 Cornwall St,076-0049-0000,07600490000,Municipal,Municipal (exempt),False,137400,7000,144400,Wanskuck,-71.42303,41.84729
+City of Providence,CITY OF PROVIDENCE,143 Veazie St,123-0029-0000,12300290000,Municipal,Municipal (exempt),True,17600,0,17600,Wanskuck,-71.43337,41.84894
+City of Providence,CITY OF PROVIDENCE,2 Mowry St,119-0208-0000,11902080000,Municipal,Municipal (exempt),True,12500,0,12500,Wanskuck,-71.42924,41.84376
+City of Providence,CITY OF PROVIDENCE,200 Chad Brown St,070-0544-0000,07005440000,Municipal,Municipal (exempt),False,247200,1416500,1663700,Wanskuck,-71.42562,41.83974
+City of Providence,CITY OF PROVIDENCE,229 Woodward Rd,103-0002-0000,10300020000,Municipal,Municipal (exempt),False,4991200,188000,5179200,Wanskuck,-71.433,41.8591
+City of Providence,CITY OF PROVIDENCE,273 Chad Brown St,069-0383-0000,06903830000,Municipal,Municipal (exempt),False,2930200,13025600,15955800,Wanskuck,-71.42275,41.84126
+City of Providence,CITY OF PROVIDENCE,35R Alicant St,070-0090-0000,07000900000,Municipal,Municipal (exempt),True,12900,0,12900,Wanskuck,-71.42956,41.84452
+City of Providence,CITY OF PROVIDENCE,36 Atlas St,079-0657-0000,07906570000,Municipal,Municipal (exempt),True,32200,0,32200,Wanskuck,-71.44121,41.8543
+City of Providence,CITY OF PROVIDENCE,49 Venice St,119-0207-0000,11902070000,Municipal,Municipal (exempt),True,22400,0,22400,Wanskuck,-71.42913,41.84243
+City of Providence,CITY OF PROVIDENCE,52 Venice St,119-0206-0000,11902060000,Municipal,Municipal (exempt),True,11200,0,11200,Wanskuck,-71.42917,41.84243
+City of Providence,CITY OF PROVIDENCE,579 Douglas Ave,070-0653-0000,07006530000,Municipal,Municipal (exempt),True,70000,0,70000,Wanskuck,-71.42885,41.84583
+City of Providence,CITY OF PROVIDENCE,58 Liege St,119-0205-0000,11902050000,Municipal,Municipal (exempt),True,23600,0,23600,Wanskuck,-71.42948,41.8418
+City of Providence,CITY OF PROVIDENCE,71 Admiral St,100-0057-0000,10000570000,Municipal,Municipal (exempt),False,1130000,157400,1287400,Wanskuck,-71.4206,41.84149
+City of Providence,CITY OF PROVIDENCE,80 Dakota St,103-0091-0000,10300910000,Municipal,Municipal (exempt),True,752800,0,752800,Wanskuck,-71.43003,41.85848
+City of Providence,CITY OF PROVIDENCE,99 Donelson St,070-0574-0000,07005740000,Municipal,Municipal (exempt),False,76000,8600,84600,Wanskuck,-71.42422,41.84301
+City of Providence,CITY OF PROVIDENCE,105 Terminal Rd,056-0331-0000,05603310000,Municipal,Municipal (exempt),True,478100,0,478100,Washington Park,-71.39004,41.79625
+City of Providence,CITY OF PROVIDENCE,1180 Broad St,057-0159-0000,05701590000,Municipal,Municipal (exempt),False,454400,200000,654400,Washington Park,-71.40925,41.79387
+City of Providence,CITY OF PROVIDENCE,1191 Broad St,053-0167-0000,05301670000,Municipal,Municipal (exempt),True,450700,0,450700,Washington Park,-71.40941,41.794
+City of Providence,CITY OF PROVIDENCE,125 Terminal Rd,056-0334-0000,05603340000,Municipal,Municipal (exempt),False,123500,23700,147200,Washington Park,-71.39315,41.79639
+City of Providence,CITY OF PROVIDENCE,1339 Eddy St,058-0190-0000,05801900000,Municipal,Municipal (exempt),False,278800,48500,327300,Washington Park,-71.40273,41.78868
+City of Providence,CITY OF PROVIDENCE/CHILDREN'S FRIEND,1355 Eddy St,058-0458-0000,05804580000,School,School,False,395900,9886600,10282500,Washington Park,-71.40256,41.78811
+City of Providence,CITY OF PROVIDENCE,200 Terminal Rd,056-0374-0000,05603740000,Municipal,Municipal (exempt),True,473500,0,473500,Washington Park,-71.39516,41.7961
+City of Providence,CITY OF PROVIDENCE,26 Chapman St,056-0064-0000,05600640000,Municipal,Municipal (exempt),True,88600,0,88600,Washington Park,-71.39459,41.79371
+City of Providence,CITY OF PROVIDENCE,42 Jillson St,058-0800-0000,05808000000,Municipal,Municipal (exempt),False,286400,1554800,1841200,Washington Park,-71.4051,41.79118
+City of Providence,CITY OF PROVIDENCE,5 Ernest St,056-0070-0000,05600700000,Municipal,Municipal (exempt),False,669600,9300,678900,Washington Park,-71.39439,41.79468
+City of Providence,CITY OF PROVIDENCE,700 Allens Ave,101-0497-0000,10104970000,Municipal,Municipal (exempt),False,697000,591900,1288900,Washington Park,-71.398,41.7951
+City of Providence,CITY OF PROVIDENCE,74 Aldrich St,057-0319-0000,05703190000,Municipal,Municipal (exempt),True,54100,0,54100,Washington Park,-71.40665,41.79482
+City of Providence,CITY OF PROVIDENCE,91 New York Ave,056-0275-0000,05602750000,Municipal,Municipal (exempt),False,160300,87500,247800,Washington Park,-71.39243,41.79181
+City of Providence,CITY OF PROVIDENCE,10 Angell Ct,039-0665-0000,03906650000,Municipal,Municipal (exempt),False,53600,700,54300,Wayland,-71.39031,41.83022
+City of Providence,CITY OF PROVIDENCE,141 Humboldt Ave,039-0227-0000,03902270000,Municipal,Municipal (exempt),False,1779400,67600,1847000,Wayland,-71.38746,41.83257
+City of Providence,CITY OF PROVIDENCE,58 Parkside Rd,041-0143-0000,04101430000,Municipal,Municipal (exempt),True,927900,0,927900,Wayland,-71.38071,41.83338
+City of Providence,CITY OF PROVIDENCE,66 Parkside Rd,041-0142-0000,04101420000,Municipal,Municipal (exempt),True,1763300,0,1763300,Wayland,-71.38071,41.83338
+City of Providence,CITY OF PROVIDENCE,100 Burnett St,043-0468-0000,04304680000,Municipal,Municipal (exempt),True,80900,0,80900,West End,-71.42825,41.80293
+City of Providence,CITY OF PROVIDENCE,126 Cranston St,030-0055-0000,03000550000,Municipal,Municipal (exempt),False,400800,15600,416400,West End,-71.42501,41.81522
+City of Providence,CITY OF PROVIDENCE,136 Waldo St,043-0729-0000,04307290000,Municipal,Municipal (exempt),False,86500,3200,89700,West End,-71.43494,41.80595
+City of Providence,CITY OF PROVIDENCE,146 Hanover St,031-0022-0000,03100220000,Municipal,Municipal (exempt),False,108100,7100,115200,West End,-71.43051,41.80867
+City of Providence,CITY OF PROVIDENCE,154 Benedict St REAR,042-0432-0000,04204320000,Municipal,Municipal (exempt),False,122000,8400,130400,West End,-71.43851,41.80596
+City of Providence,CITY OF PROVIDENCE/CHILDREN'S FRIEND,158 Messer St,036-0181-0000,03601810000,School,School,False,273200,3372300,3645500,West End,-71.43549,41.81115
+City of Providence,CITY OF PROVIDENCE,164 Messer St,036-0084-0000,03600840000,School,School,False,121000,1341700,1462700,West End,-71.43538,41.81087
+City of Providence,CITY OF PROVIDENCE,1693 Westminster St,035-0094-0000,03500940000,Municipal,Municipal (exempt),False,159600,5000,164600,West End,-71.43787,41.81583
+City of Providence,CITY OF PROVIDENCE,1707 Westminster St,035-0095-0000,03500950000,Municipal,Municipal (exempt),False,150300,4300,154600,West End,-71.43811,41.81582
+City of Providence,CITY OF PROVIDENCE,1769 Westminster St,035-0097-0000,03500970000,Municipal,Municipal (exempt),False,140600,3200,143800,West End,-71.43804,41.81582
+City of Providence,CITY OF PROVIDENCE,1779 Westminster St,035-0098-0000,03500980000,Municipal,Municipal (exempt),False,155700,6000,161700,West End,-71.43806,41.81582
+City of Providence,CITY OF PROVIDENCE,189 Ford St,036-0087-0000,03600870000,Municipal,Municipal (exempt),False,85400,5400,90800,West End,-71.43485,41.81055
+City of Providence,THE BOARD OF PARK COMMISSIONERS,19 Salem St,043-0940-0000,04309400000,Municipal,Municipal (exempt),False,83500,4000,87500,West End,-71.43242,41.80374
+City of Providence,CITY OF PROVIDENCE,190 Wendell St,037-0502-0000,03705020000,Municipal,Municipal (exempt),False,86800,3100,89900,West End,-71.43882,41.81122
+City of Providence,CITY OF PROVIDENCE,191 Ford St,036-0086-0000,03600860000,Municipal,Municipal (exempt),False,85600,5400,91000,West End,-71.43499,41.81059
+City of Providence,CITY OF PROVIDENCE,194 Wendell St,037-0524-0000,03705240000,Municipal,Municipal (exempt),False,86800,10900,97700,West End,-71.43897,41.81123
+City of Providence,CITY OF PROVIDENCE,195 Ford St,036-0085-0000,03600850000,Municipal,Municipal (exempt),False,99200,5400,104600,West End,-71.43512,41.81063
+City of Providence,CITY OF PROVIDENCE,234 Daboll St,043-0570-0000,04305700000,School,School,False,682200,18630500,19312700,West End,-71.42936,41.80407
+City of Providence,THE BOARD OF PARK COMMISSIONERS,27 Salem St,043-0939-0000,04309390000,Municipal,Municipal (exempt),False,119000,15600,134600,West End,-71.43229,41.80392
+City of Providence,THE BOARD OF PARK COMMISSIONERS,45 Salem St,043-0960-0000,04309600000,Municipal,Municipal (exempt),False,324400,4500,328900,West End,-71.43176,41.80471
+City of Providence,CITY OF PROVIDENCE,46 Diamond St,031-0188-0000,03101880000,Municipal,Municipal (exempt),False,85500,14000,99500,West End,-71.42978,41.81093
+City of Providence,CITY OF PROVIDENCE,65 Dexter St,032-0200-0000,03202000000,Municipal,Municipal (exempt),False,799200,15400,814600,West End,-71.43052,41.81469
+City of Providence,CITY OF PROVIDENCE/CHILDREN'S FRIEND,70 Union Ave,042-0079-0000,04200790000,School,School,False,214200,2700900,2915100,West End,-71.43752,41.80929
+City of Providence,CITY OF PROVIDENCE,75 Ellery St,037-0508-0000,03705080000,Municipal,Municipal (exempt),False,262400,68200,330600,West End,-71.43823,41.81087
+City of Providence,CITY OF PROVIDENCE,81 Mawney St,049-0469-0000,04904690000,Municipal,Municipal (exempt),False,104300,22200,126500,West End,-71.42748,41.80356
+City of Providence,CITY OF PROVIDENCE,83 Burnett St,049-0479-0000,04904790000,Municipal,Municipal (exempt),False,110900,26000,136900,West End,-71.42744,41.80296
+City of Providence,CITY OF PROVIDENCE,86 Wendell St,036-0182-0000,03601820000,Municipal,Municipal (exempt),False,77800,11100,88900,West End,-71.43486,41.81101
+City of Providence,CITY OF PROVIDENCE,90 Mawney St,043-0568-0000,04305680000,Municipal,Municipal (exempt),False,87200,16900,104100,West End,-71.42812,41.80354
+City of Providence,CITY OF PROVIDENCE,90 Wendell St,036-0183-0000,03601830000,Municipal,Municipal (exempt),False,75000,10900,85900,West End,-71.43474,41.811
+City of Providence,CITY OF PROVIDENCE,95 Rosedale St,037-0501-0000,03705010000,Municipal,Municipal (exempt),False,86800,3100,89900,West End,-71.43888,41.81055
+City of Providence,CITY OF PROVIDENCE,96 Burnett St,043-0469-0000,04304690000,Municipal,Municipal (exempt),False,80900,7000,87900,West End,-71.42811,41.80294
+City of Providence,CITY OF PROVIDENCE,97 Rosedale St,037-0523-0000,03705230000,Municipal,Municipal (exempt),False,86800,10900,97700,West End,-71.43903,41.81055
+Housing Authority,HOUSING AUTHORITY,16 Henry St,096-0322-0000,09603220000,Municipal,Municipal (exempt),False,135300,376000,511300,,-71.40387,41.77414
+Housing Authority,HOUSING AUTHORITY,1 Hebron St,071-0592-0000,07105920000,Municipal,Municipal (exempt),False,183700,328800,512500,Charles,-71.41695,41.85066
+Housing Authority,HOUSING AUTHORITY,27 Stone St,071-0591-0000,07105910000,Municipal,Municipal (exempt),False,170700,362800,533500,Charles,-71.41765,41.8508
+Housing Authority,HOUSING AUTHORITY,39 Stone St,071-0589-0000,07105890000,Municipal,Municipal (exempt),False,157400,341200,498600,Charles,-71.41724,41.85106
+Housing Authority,HOUSING AUTHORITY,47 Ledge St,071-0594-0000,07105940000,Municipal,Municipal (exempt),False,130800,418300,549100,Charles,-71.41878,41.8536
+Housing Authority,HOUSING AUTHORITY,5 Hebron St,071-0593-0000,07105930000,Municipal,Municipal (exempt),False,170400,328800,499200,Charles,-71.41696,41.85071
+Housing Authority,HOUSING AUTHORITY,51 Flora St,072-0556-0000,07205560000,Municipal,Municipal (exempt),False,129600,438300,567900,Charles,-71.41527,41.84962
+Housing Authority,HOUSING AUTHORITY,55 Flora St,072-0557-0000,07205570000,Municipal,Municipal (exempt),False,129600,439000,568600,Charles,-71.41518,41.84976
+Housing Authority,HOUSING AUTHORITY,76 Opper St,098-0434-0000,09804340000,Municipal,Municipal (exempt),False,129600,382300,511900,Charles,-71.42199,41.85367
+Housing Authority,HOUSING AUTHORITY OF THE,100 Broad St,024-0022-0000,02400220000,Municipal,Municipal (exempt),False,21077600,28380100,49457700,Downtown,-71.41574,41.81851
+Housing Authority,HOUSING AUTHORITY,591 Smith St,120-0483-0000,12004830000,Charitable,Other building or land,False,147300,376500,523800,Elmhurst,-71.43077,41.83639
+Housing Authority,HOUSING AUTHORITY,591 Smith St,120-0482-0000,12004820000,Charitable,Other building or land,False,146500,395500,542000,Elmhurst,-71.43077,41.83639
+Housing Authority,HOUSING AUTHORITY,118 Mitchell St,049-0578-0000,04905780000,Municipal,Municipal (exempt),False,126000,407500,533500,Elmwood,-71.42304,41.80022
+Housing Authority,HOUSING AUTHORITY,127 Congress Ave,049-0579-0000,04905790000,Municipal,Municipal (exempt),False,125500,399600,525100,Elmwood,-71.42282,41.79956
+Housing Authority,HOUSING AUTHORITY,130 Mitchell St,049-0577-0000,04905770000,Municipal,Municipal (exempt),False,129000,761300,890300,Elmwood,-71.42341,41.8001
+Housing Authority,HOUSING AUTHORITY,25 Congress Ave,049-0342-0000,04903420000,Municipal,Municipal (exempt),False,140900,710000,850900,Elmwood,-71.41918,41.80065
+Housing Authority,HOUSING AUTHORITY,52 Dartmouth Ave,044-0335-0000,04403350000,Municipal,Municipal (exempt),False,120000,385100,505100,Elmwood,-71.42269,41.80848
+Housing Authority,HOUSING AUTHORITY OF THE,100 Atwells Ave,026-0374-0000,02603740000,Municipal,Municipal (exempt),False,2836800,14567800,17404600,Federal Hill,-71.42107,41.82319
+Housing Authority,HOUSING AUTHORITY,124 Tell St,033-0692-0000,03306920000,Municipal,Municipal (exempt),False,268100,415800,683900,Federal Hill,-71.43442,41.82142
+Housing Authority,HOUSING AUTHORITY,130 Tell St,033-0691-0000,03306910000,Municipal,Municipal (exempt),False,268100,404900,673000,Federal Hill,-71.43467,41.82136
+Housing Authority,HOUSING AUTHORITY,138 Tell St,033-0690-0000,03306900000,Municipal,Municipal (exempt),False,269800,435900,705700,Federal Hill,-71.43491,41.82131
+Housing Authority,HOUSING AUTHORITY,15 Ring St,033-0685-0000,03306850000,Municipal,Municipal (exempt),False,265800,415800,681600,Federal Hill,-71.43117,41.82083
+Housing Authority,HOUSING AUTHORITY,160 Almy St,033-0684-0000,03306840000,Municipal,Municipal (exempt),False,278200,372900,651100,Federal Hill,-71.43392,41.82133
+Housing Authority,HOUSING AUTHORITY OF THE,195 Grove St,033-0381-0000,03303810000,Municipal,Municipal (exempt),False,525100,11333500,11858600,Federal Hill,-71.43618,41.81934
+Housing Authority,HOUSING AUTHORITY OF THE,21 Federal St,026-0371-0000,02603710000,Municipal,Municipal (exempt),True,518900,0,518900,Federal Hill,-71.42167,41.82218
+Housing Authority,HOUSING AUTHORITY,35 Grant St,032-0588-0000,03205880000,Municipal,Municipal (exempt),False,268900,425800,694700,Federal Hill,-71.4295,41.8184
+Housing Authority,HOUSING AUTHORITY,45 Gesler St,028-1035-0000,02810350000,Municipal,Municipal (exempt),False,267200,358700,625900,Federal Hill,-71.43149,41.82282
+Housing Authority,HOUSING AUTHORITY,54 Gesler St,033-0064-0000,03300640000,Municipal,Municipal (exempt),False,269600,374100,643700,Federal Hill,-71.43195,41.82272
+Housing Authority,HOUSING AUTHORITY,218 Power St,017-0286-0000,01702860000,Municipal,Municipal (exempt),False,324000,425300,749300,Fox Point,-71.39194,41.82371
+Housing Authority,HOUSING AUTHORITY,20 Syracuse St,107-0576-0000,10705760000,Municipal,Municipal (exempt),False,461600,17100,478700,Hartford,-71.45474,41.81674
+Housing Authority,HOUSING AUTHORITY OF THE,250 Hartford Ave,107-0058-0000,10700580000,Municipal,Municipal (exempt),False,3534300,16503000,20037300,Hartford,-71.45099,41.81738
+Housing Authority,HOUSING AUTHORITY OF THE,269 Hartford Ave,106-0101-0000,10601010000,Municipal,Municipal (exempt),False,1988700,7080100,9068800,Hartford,-71.45108,41.81739
+Housing Authority,HOUSING AUTHORITY,275 Hartford Ave,106-0060-0000,10600600000,Municipal,Municipal (exempt),False,530900,523500,1054400,Hartford,-71.45264,41.81754
+Housing Authority,HOUSING AUTHORITY,280 Hartford Ave,106-0102-0000,10601020000,Municipal,Municipal (exempt),True,121000,0,121000,Hartford,-71.45321,41.81759
+Housing Authority,HOUSING AUTHORITY,29 Barbara St,113-0439-0000,11304390000,Municipal,Municipal (exempt),False,131900,420600,552500,Hartford,-71.45884,41.82044
+Housing Authority,HOUSING AUTHORITY OF THE,317 Hartford Ave,106-0003-0000,10600030000,Municipal,Municipal (exempt),False,1988700,23762800,25751500,Hartford,-71.45593,41.81808
+Housing Authority,HOUSING AUTHORITY,33 Barbara St,113-0438-0000,11304380000,Municipal,Municipal (exempt),False,129900,391900,521800,Hartford,-71.45909,41.8205
+Housing Authority,HOUSING AUTHORITY,37 Barbara St,113-0437-0000,11304370000,Municipal,Municipal (exempt),False,129900,390200,520100,Hartford,-71.45928,41.82055
+Housing Authority,HOUSING AUTHORITY,40 Laurel Hill Ave,107-0393-0000,10703930000,Municipal,Municipal (exempt),False,611400,1268300,1879700,Hartford,-71.45561,41.81704
+Housing Authority,HOUSING AUTHORITY,41 Barbara St,113-0436-0000,11304360000,Municipal,Municipal (exempt),False,132600,402000,534600,Hartford,-71.45947,41.82059
+Housing Authority,HOUSING AUTHORITY,45 Barbara St,113-0435-0000,11304350000,Municipal,Municipal (exempt),False,132600,402000,534600,Hartford,-71.4597,41.82065
+Housing Authority,HOUSING AUTHORITY,55 Melissa St,113-0434-0000,11304340000,Municipal,Municipal (exempt),False,130300,402000,532300,Hartford,-71.45996,41.82093
+Housing Authority,HOUSING AUTHORITY,57 Longo St,107-0052-0000,10700520000,Municipal,Municipal (exempt),False,128800,339500,468300,Hartford,-71.45724,41.81665
+Housing Authority,HOUSING AUTHORITY,10 French St,048-0128-0000,04801280000,Municipal,Municipal (exempt),False,118800,224400,343200,Lower South Providence,-71.40908,41.80327
+Housing Authority,HOUSING AUTHORITY,14 French St,048-0129-0000,04801290000,Municipal,Municipal (exempt),False,118800,225800,344600,Lower South Providence,-71.40904,41.80317
+Housing Authority,HOUSING AUTHORITY,158 Potters Ave,048-0553-0000,04805530000,Municipal,Municipal (exempt),False,118800,239300,358100,Lower South Providence,-71.41292,41.80441
+Housing Authority,HOUSING AUTHORITY,18 Salisbury St,048-0308-0000,04803080000,Municipal,Municipal (exempt),False,121500,393200,514700,Lower South Providence,-71.41095,41.80558
+Housing Authority,HOUSING AUTHORITY,19 Miner St,048-0550-0000,04805500000,Municipal,Municipal (exempt),False,121200,381900,503100,Lower South Providence,-71.41255,41.80388
+Housing Authority,HOUSING AUTHORITY,241 Sayles St,047-0730-0000,04707300000,Municipal,Municipal (exempt),False,118800,241100,359900,Lower South Providence,-71.40738,41.804
+Housing Authority,HOUSING AUTHORITY,245 Sayles St,047-0731-0000,04707310000,Municipal,Municipal (exempt),False,118800,241400,360200,Lower South Providence,-71.40753,41.80396
+Housing Authority,HOUSING AUTHORITY,249 Sayles St,047-0732-0000,04707320000,Municipal,Municipal (exempt),False,118800,237000,355800,Lower South Providence,-71.40767,41.80393
+Housing Authority,HOUSING AUTHORITY,330 Plain St,046-0161-0000,04601610000,Municipal,Municipal (exempt),False,120000,303500,423500,Lower South Providence,-71.40969,41.80582
+Housing Authority,HOUSING AUTHORITY,34-36 Saratoga St,048-0311-0000,04803110000,Municipal,Municipal (exempt),False,122700,392700,515400,Lower South Providence,-71.41106,41.80595
+Housing Authority,HOUSING AUTHORITY,395 Cahill St,048-0134-0000,04801340000,Municipal,Municipal (exempt),False,118800,239800,358600,Lower South Providence,-71.40834,41.80335
+Housing Authority,HOUSING AUTHORITY,6 Salisbury St,048-0305-0000,04803050000,Municipal,Municipal (exempt),False,123000,382800,505800,Lower South Providence,-71.41034,41.80573
+Housing Authority,HOUSING AUTHORITY,66 Burnside St,048-1105-0000,04811050000,Municipal,Municipal (exempt),False,121600,348700,470300,Lower South Providence,-71.41188,41.80406
+Housing Authority,PROVIDENCE HOUSING AUTHORITY,672 Prairie Ave,054-0935-0000,05409350000,Municipal,Municipal (exempt),False,0,3394400,3394400,Lower South Providence,-71.41057,41.79563
+Housing Authority,HOUSING AUTHORITY,72 Burnside St,048-1106-0000,04811060000,Municipal,Municipal (exempt),False,123500,302100,425600,Lower South Providence,-71.41181,41.80391
+Housing Authority,HOUSING AUTHORITY,80 Burnside St,048-0443-0000,04804430000,Municipal,Municipal (exempt),False,121100,302000,423100,Lower South Providence,-71.41171,41.80368
+Housing Authority,HOUSING AUTHORITY,9 Ocean St,048-0064-0000,04800640000,Municipal,Municipal (exempt),False,118700,229500,348200,Lower South Providence,-71.41176,41.80587
+Housing Authority,HOUSING AUTHORITY,14 Ruby,095-0701-0000,09507010000,Municipal,Municipal (exempt),False,131800,365200,497000,Manton,-71.4599,41.82771
+Housing Authority,HOUSING AUTHORITY,23 Ridgeway Ave,095-0700-0000,09507000000,Municipal,Municipal (exempt),False,131800,356100,487900,Manton,-71.46036,41.82809
+Housing Authority,HOUSING AUTHORITY,34 Cortez St,034-0363-0000,03403630000,Municipal,Municipal (exempt),False,129600,392500,522100,Manton,-71.46267,41.83088
+Housing Authority,HOUSING AUTHORITY,38 Baltimore St,034-0145-0000,03401450000,Municipal,Municipal (exempt),True,66200,0,66200,Manton,-71.46166,41.83062
+Housing Authority,HOUSING AUTHORITY,38 Cortez St,034-0364-0000,03403640000,Municipal,Municipal (exempt),False,131100,392000,523100,Manton,-71.46274,41.83086
+Housing Authority,HOUSING AUTHORITY,44 Cortez,034-0365-0000,03403650000,Municipal,Municipal (exempt),False,132500,392600,525100,Manton,-71.46274,41.83086
+Housing Authority,HOUSING AUTHORITY,46 Cortez,034-0366-0000,03403660000,Municipal,Municipal (exempt),False,132200,392600,524800,Manton,-71.46259,41.83088
+Housing Authority,HOUSING AUTHORITY OF CITY OF PROVIDENCE,819 Manton Ave,034-0359-0000,03403590000,Municipal,Municipal (exempt),False,153900,413300,567200,Manton,-71.46415,41.83262
+Housing Authority,HOUSING AUTHORITY,821 Manton Ave,034-0360-0000,03403600000,Municipal,Municipal (exempt),False,153900,417800,571700,Manton,-71.46429,41.8327
+Housing Authority,HOUSING AUTHORITY,1201 Chalkstone Ave,116-0423-0000,11604230000,Municipal,Municipal (exempt),False,132000,464200,596200,Mount Pleasant,-71.44836,41.83287
+Housing Authority,HOUSING AUTHORITY,21 Parnell St,095-0187-0000,09501870000,Municipal,Municipal (exempt),False,130200,439700,569900,Mount Pleasant,-71.45379,41.82594
+Housing Authority,HOUSING AUTHORITY OF THE,460 Manton Ave,096-0282-0000,09602820000,Municipal,Municipal (exempt),False,4899900,23660200,28560100,Olneyville,-71.45546,41.8255
+Housing Authority,HOUSING AUTHORITY,39 Alvin St,051-0189-0000,05101890000,Municipal,Municipal (exempt),False,129700,405100,534800,Reservoir,-71.42789,41.79417
+Housing Authority,HOUSING AUTHORITY,135 Whittier Ave,107-0317-0000,10703170000,Municipal,Municipal (exempt),False,130400,413000,543400,Silver Lake,-71.45205,41.81425
+Housing Authority,HOUSING AUTHORITY,136 silver lake St,070-0485-0000,07004850000,Municipal,Municipal (exempt),False,128000,335400,463400,Silver Lake,-71.46264,41.80636
+Housing Authority,HOUSING AUTHORITY,177 Whittier,107-0175-0000,10701750000,Municipal,Municipal (exempt),False,129600,369300,498900,Silver Lake,-71.4542,41.81404
+Housing Authority,HOUSING AUTHORITY,177 Whittier Ave,107-0176-0000,10701760000,Municipal,Municipal (exempt),False,129600,361600,491200,Silver Lake,-71.4542,41.81404
+Housing Authority,HOUSING AUTHORITY,193 Whitehall St,104-0765-0000,10407650000,Municipal,Municipal (exempt),False,132300,372700,505000,Silver Lake,-71.44373,41.80743
+Housing Authority,HOUSING AUTHORITY,23 Gifford St,105-0341-0000,10503410000,Municipal,Municipal (exempt),False,141800,373100,514900,Silver Lake,-71.44865,41.81477
+Housing Authority,HOUSING AUTHORITY,244 Clarence St,104-0760-0000,10407600000,Municipal,Municipal (exempt),False,139300,402300,541600,Silver Lake,-71.4522,41.80918
+Housing Authority,HOUSING AUTHORITY,25 Hillwood St,104-0766-0000,10407660000,Municipal,Municipal (exempt),False,132300,411100,543400,Silver Lake,-71.44399,41.80706
+Housing Authority,HOUSING AUTHORITY,250 Laurel Hill Ave,108-0355-0000,10803550000,Municipal,Municipal (exempt),False,125100,390700,515800,Silver Lake,-71.45359,41.80988
+Housing Authority,HOUSING AUTHORITY,66 Judith St,105-0484-0000,10504840000,Municipal,Municipal (exempt),False,147700,395500,543200,Silver Lake,-71.44527,41.81255
+Housing Authority,HOUSING AUTHORITY,70 Judith St,105-0485-0000,10504850000,Municipal,Municipal (exempt),False,136400,466500,602900,Silver Lake,-71.44515,41.81244
+Housing Authority,HOUSING AUTHORITY,74 Judith St,105-0486-0000,10504860000,Municipal,Municipal (exempt),False,136400,462100,598500,Silver Lake,-71.44501,41.81231
+Housing Authority,HOUSING AUTHORITY,78 Judith St,105-0487-0000,10504870000,Municipal,Municipal (exempt),False,137600,483200,620800,Silver Lake,-71.44488,41.81219
+Housing Authority,HOUSING AUTHORITY,11 Whipple St,068-0813-0000,06808130000,Municipal,Municipal (exempt),False,69800,6800,76600,Smith Hill,-71.42129,41.83727
+Housing Authority,HOUSING AUTHORITY,14 Derry St,068-0814-0000,06808140000,Municipal,Municipal (exempt),False,128000,230700,358700,Smith Hill,-71.42062,41.83706
+Housing Authority,HOUSING AUTHORITY,15 Dome St,069-0648-0000,06906480000,Municipal,Municipal (exempt),False,154800,712300,867100,Smith Hill,-71.42861,41.83942
+Housing Authority,HOUSING AUTHORITY,16 Derry St,068-0805-0000,06808050000,Municipal,Municipal (exempt),False,127400,231000,358400,Smith Hill,-71.42053,41.83717
+Housing Authority,HOUSING AUTHORITY,18 Derry St,068-0806-0000,06808060000,Municipal,Municipal (exempt),False,127400,233700,361100,Smith Hill,-71.42045,41.83728
+Housing Authority,HOUSING AUTHORITY,19 Derry St,068-0800-0000,06808000000,Municipal,Municipal (exempt),False,128200,236300,364500,Smith Hill,-71.4204,41.83735
+Housing Authority,HOUSING AUTHORITY,20 Derry St,068-0807-0000,06808070000,Municipal,Municipal (exempt),False,127400,230700,358100,Smith Hill,-71.42037,41.83738
+Housing Authority,HOUSING AUTHORITY,22 Derry St,068-0808-0000,06808080000,Municipal,Municipal (exempt),False,127400,230700,358100,Smith Hill,-71.42029,41.83749
+Housing Authority,HOUSING AUTHORITY,23 Derry St,068-0801-0000,06808010000,Municipal,Municipal (exempt),False,126600,225100,351700,Smith Hill,-71.4203,41.83748
+Housing Authority,HOUSING AUTHORITY,243 Smith St,068-0638-0000,06806380000,Municipal,Municipal (exempt),False,627200,10550500,11177700,Smith Hill,-71.41982,41.83316
+Housing Authority,HOUSING AUTHORITY,29 Derry St,068-0802-0000,06808020000,Municipal,Municipal (exempt),False,126600,204100,330700,Smith Hill,-71.42022,41.83758
+Housing Authority,HOUSING AUTHORITY,446 Chalkstone Ave,068-0741-0000,06807410000,Municipal,Municipal (exempt),False,164400,1098300,1262700,Smith Hill,-71.42138,41.83623
+Housing Authority,CITY OF PROVIDENCE/HOUSING AUTHORITY,69 Fillmore St,068-0176-0000,06801760000,Municipal,Municipal (exempt),False,128300,253800,382100,Smith Hill,-71.42136,41.83863
+Housing Authority,HOUSING AUTHORITY,98 Chad Brown St,069-0066-0000,06900660000,Municipal,Municipal (exempt),False,154900,793100,948000,Smith Hill,-71.42885,41.8388
+Housing Authority,HOUSING AUTHORITY,100 Bogman St,045-0403-0000,04504030000,Municipal,Municipal (exempt),False,100000,321400,421400,Upper South Providence,-71.41395,41.8065
+Housing Authority,HOUSING AUTHORITY,11 Glenham St,045-0728-0000,04507280000,Municipal,Municipal (exempt),False,99900,393700,493600,Upper South Providence,-71.41551,41.80601
+Housing Authority,HOUSING AUTHORITY,11 Milk St,045-0402-0000,04504020000,Municipal,Municipal (exempt),False,100000,330700,430700,Upper South Providence,-71.41415,41.80622
+Housing Authority,HOUSING AUTHORITY,115 Prairie Ave,023-0688-0000,02306880000,Municipal,Municipal (exempt),False,100700,351200,451900,Upper South Providence,-71.41537,41.81149
+Housing Authority,HOUSING AUTHORITY,13 St James St,045-0731-0000,04507310000,Municipal,Municipal (exempt),False,65100,3500,68600,Upper South Providence,-71.41595,41.80628
+Housing Authority,HOUSING AUTHORITY,15 Glenham St,045-0727-0000,04507270000,Municipal,Municipal (exempt),False,99900,365100,465000,Upper South Providence,-71.41566,41.80597
+Housing Authority,HOUSING AUTHORITY,176 Pearl St,023-0888-0000,02308880000,Municipal,Municipal (exempt),False,100700,385700,486400,Upper South Providence,-71.41744,41.81289
+Housing Authority,HOUSING AUTHORITY,21 Milk St,045-0385-0000,04503850000,Municipal,Municipal (exempt),False,100000,426600,526600,Upper South Providence,-71.41427,41.80651
+Housing Authority,HOUSING AUTHORITY,28 Mt Vernon,045-0835-0000,04508350000,Municipal,Municipal (exempt),False,99000,384700,483700,Upper South Providence,-71.41669,41.80612
+Housing Authority,HOUSING AUTHORITY,293 Prairie Ave,045-0729-0000,04507290000,Municipal,Municipal (exempt),False,99300,376700,476000,Upper South Providence,-71.41516,41.80636
+Housing Authority,HOUSING AUTHORITY,32 Mt Vernon,045-0723-0000,04507230000,Municipal,Municipal (exempt),False,56500,6400,62900,Upper South Providence,-71.41664,41.80601
+Housing Authority,HOUSING AUTHORITY,325 Willard Ave,045-0332-0000,04503320000,Municipal,Municipal (exempt),False,99100,426600,525700,Upper South Providence,-71.4181,41.8074
+Housing Authority,HOUSING AUTHORITY,329 Willard Ave,045-0331-0000,04503310000,Municipal,Municipal (exempt),False,59100,4600,63700,Upper South Providence,-71.41834,41.80736
+Housing Authority,HOUSING AUTHORITY,33 Comstock Ave,045-0848-0000,04508480000,Municipal,Municipal (exempt),False,101400,410500,511900,Upper South Providence,-71.41708,41.80894
+Housing Authority,HOUSING AUTHORITY,338 Willard Ave,045-0340-0000,04503400000,Municipal,Municipal (exempt),False,100000,318100,418100,Upper South Providence,-71.41863,41.80731
+Housing Authority,HOUSING AUTHORITY,37 Comstock Ave,045-0847-0000,04508470000,Municipal,Municipal (exempt),False,101400,409200,510600,Upper South Providence,-71.41732,41.80895
+Housing Authority,HOUSING AUTHORITY,7 Glenham St,045-0662-0000,04506620000,Municipal,Municipal (exempt),False,100400,363700,464100,Upper South Providence,-71.41528,41.80606
+Housing Authority,HOUSING AUTHORITY,86 West Clifford,023-0536-0000,02305360000,Municipal,Municipal (exempt),False,101000,323100,424100,Upper South Providence,-71.41741,41.81257
+Housing Authority,HOUSING AUTHORITY,94 West Clifford,023-0218-0000,02302180000,Municipal,Municipal (exempt),False,101000,341400,442400,Upper South Providence,-71.41752,41.81246
+Housing Authority,HOUSING AUTHORITY,10 Boyd St,065-0972-0000,06509720000,Municipal,Municipal (exempt),False,114300,374700,489000,Valley,-71.43887,41.82698
+Housing Authority,HOUSING AUTHORITY,14 Boyd St,065-0971-0000,06509710000,Municipal,Municipal (exempt),False,114500,349400,463900,Valley,-71.43912,41.827
+Housing Authority,HOUSING AUTHORITY,18 Boyd St,065-0970-0000,06509700000,Municipal,Municipal (exempt),False,114200,366200,480400,Valley,-71.43936,41.82702
+Housing Authority,HOUSING AUTHORITY,4 Dorr St,065-0973-0000,06509730000,Municipal,Municipal (exempt),False,115200,349600,464800,Valley,-71.43887,41.82753
+Housing Authority,HOUSING AUTHORITY,47 Health Ave,065-0740-0000,06507400000,Municipal,Municipal (exempt),False,111400,196400,307800,Valley,-71.44196,41.82795
+Housing Authority,HOUSING AUTHORITY,85 Bergen St,065-0957-0000,06509570000,Municipal,Municipal (exempt),False,113800,410100,523900,Valley,-71.43947,41.82918
+Housing Authority,HOUSING AUTHORITY,130 Stansbury St,102-0195-0000,10201950000,Municipal,Municipal (exempt),False,145100,776600,921700,Wanskuck,-71.43011,41.85255
+Housing Authority,HOUSING AUTHORITY,2 Caxton St,078-0267-0000,07802670000,Municipal,Municipal (exempt),False,129600,403500,533100,Wanskuck,-71.43996,41.85593
+Housing Authority,HOUSING AUTHORITY,260 Chad Brown St,070-0367-0000,07003670000,Municipal,Municipal (exempt),False,2564800,17248100,19812900,Wanskuck,-71.42343,41.84081
+Housing Authority,HOUSING AUTHORITY,261 Chad Brown St,069-0381-0000,06903810000,Municipal,Municipal (exempt),False,110500,588800,699300,Wanskuck,-71.42447,41.84014
+Housing Authority,HOUSING AUTHORITY OF THE,31 Pumgansett St,070-0538-0000,07005380000,Municipal,Municipal (exempt),False,322800,1888700,2211500,Wanskuck,-71.42523,41.84059
+Housing Authority,HOUSING AUTHORITY,37 Suffolk St,070-0486-0000,07004860000,Municipal,Municipal (exempt),False,128000,205600,333600,Wanskuck,-71.42574,41.84114
+Housing Authority,HOUSING AUTHORITY,40 Henrietta St,102-0265-0000,10202650000,Municipal,Municipal (exempt),False,130600,383900,514500,Wanskuck,-71.43648,41.85425
+Housing Authority,HOUSING AUTHORITY,55 Phebe St,079-0699-0000,07906990000,Municipal,Municipal (exempt),False,168900,383700,552600,Wanskuck,-71.44229,41.85228
+Housing Authority,HOUSING AUTHORITY,68 Crandall St,079-0698-0000,07906980000,Municipal,Municipal (exempt),False,170600,412000,582600,Wanskuck,-71.43954,41.85025
+Housing Authority,HOUSING AUTHORITY,81 Lancashire St,099-0489-0000,09904890000,Municipal,Municipal (exempt),False,132100,422000,554100,Wanskuck,-71.42992,41.85042
+Housing Authority,HOUSING AUTHORITY OF THE,120 Dodge St,030-0080-0000,03000800000,Municipal,Municipal (exempt),False,848400,10021000,10869400,West End,-71.42497,41.81387
+Housing Authority,HOUSING AUTHORITY OF THE,156 Benedict St,042-0429-0000,04204290000,Municipal,Municipal (exempt),False,547000,5640400,6187400,West End,-71.43858,41.80599
+Housing Authority,HOUSING AUTHORITY,194 Hanover St,031-0588-0000,03105880000,Municipal,Municipal (exempt),False,158500,393300,551800,West End,-71.43217,41.80911
+Housing Authority,HOUSING AUTHORITY,35 Hollis St,031-0222-0000,03102220000,Municipal,Municipal (exempt),False,111800,382700,494500,West End,-71.43117,41.81076
+Housing Authority,HOUSING AUTHORITY,46 Bridgham St,030-0553-0000,03005530000,Municipal,Municipal (exempt),False,108000,384800,492800,West End,-71.42488,41.81275
+Housing Authority,HOUSING AUTHORITY,89 Harrison St,032-0247-0000,03202470000,Municipal,Municipal (exempt),False,269000,389300,658300,West End,-71.42918,41.8142
+Public Buildings Authority,PROVIDENCE PUBLIC BUILDINGS AUTHORITY,0 Chapman St,101-0775-0000,10107750000,Municipal,Municipal (exempt),False,65400,6800,72200,,,
+Public Buildings Authority,PROVIDENCE PUBLIC BLDG AUTHORITY,0 Hartford Ave,106-0008-0000,10600080000,Municipal,Municipal (exempt),True,1431900,0,1431900,,,
+Public Buildings Authority,PROVIDENCE PUBLIC BLDG AUTHORITY,1 Recreation Way,079-0661-0000,07906610000,Municipal,Municipal (exempt),False,608100,218900,827000,,,
+Public Buildings Authority,PROVIDENCE PUBLIC BLDG AUTHORITY,45 Bridge St,018-0016-0000,01800160000,Municipal,Municipal (exempt),False,1019000,250300,1269300,,-71.38988,41.76483
+Public Buildings Authority,PROVIDENCE PUBLIC BLDG AUTHORITY,Collyer,075-0283-0000,07502830000,Municipal,Municipal (exempt),False,1312700,10300,1323000,,,
+Public Buildings Authority,PROVIDENCE PUBLIC BLDG AUTHORITY,Ninth,091-0649-0000,09106490000,Municipal,Municipal (exempt),False,202500,68000,270500,,,
+Public Buildings Authority,PROVIDENCE PUBLIC BLDG AUTHORITY,280 Rochambeau Ave,093-0166-0000,09301660000,Municipal,Municipal (exempt),False,207600,901300,1108900,Blackstone,-71.39459,41.84699
+Public Buildings Authority,PROVIDENCE PUBLIC BUILDINGS AUTHORITY,360 Elmgrove Ave,086-0319-0000,08603190000,School,School,False,7198000,51184200,58382200,Blackstone,-71.39252,41.84067
+Public Buildings Authority,PROVIDENCE PUBLIC BLDG AUTHORITY,485 Charles St,071-0460-0000,07104600000,Municipal,Municipal (exempt),False,375100,4800,379900,Charles,-71.41969,41.84852
+Public Buildings Authority,PROVIDENCE PUBLIC BLDG AUTHORITY,504 Charles St,076-0013-0000,07600130000,Municipal,Municipal (exempt),False,3653300,215800,3869100,Charles,-71.41975,41.84885
+Public Buildings Authority,PROVIDENCE PUBLIC BLDG AUTHORITY,578 Charles St,071-0600-0000,07106000000,Municipal,Municipal (exempt),True,203400,0,203400,Charles,-71.42022,41.85191
+Public Buildings Authority,PROVIDENCE PUBLIC BLDG AUTHORITY,591 Charles St,071-0611-0000,07106110000,Municipal,Municipal (exempt),False,408000,639300,1047300,Charles,-71.42028,41.85234
+Public Buildings Authority,PROVIDENCE PUBLIC BLDG AUTHORITY,1 South Main,012-0029-0000,01200290000,Municipal,Municipal (exempt),False,1025200,30400,1055600,College Hill,-71.40774,41.82557
+Public Buildings Authority,PROVIDENCE PUBLIC BLDG AUTHORITY,121 Power St,016-0189-0000,01601890000,Municipal,Municipal (exempt),False,793600,754100,1547700,College Hill,-71.39843,41.82308
+Public Buildings Authority,PROVIDENCE PUBLIC BLDG AUTHORITY,13 South Main,012-0031-0000,01200310000,Municipal,Municipal (exempt),True,548800,0,548800,College Hill,-71.4077,41.82551
+Public Buildings Authority,PROVIDENCE PUBLIC BLDG AUTHORITY,2 Meeting St,010-0074-0000,01000740000,Municipal,Municipal (exempt),False,1142800,1078600,2221400,College Hill,-71.40926,41.82853
+Public Buildings Authority,PROVIDENCE PUBLIC BLDG AUTHORITY,31 South Main,012-0026-0000,01200260000,Municipal,Municipal (exempt),False,1953000,10600,1963600,College Hill,-71.40764,41.82542
+Public Buildings Authority,PROVIDENCE PUBLIC BUILDINGS AUTHORITY,324 Hope St,009-0215-0000,00902150000,School,School,False,16390100,50405000,66795100,College Hill,-71.40146,41.83481
+Public Buildings Authority,PROVIDENCE PUBLIC BLDG AUTHORITY,80 Governor St,017-0234-0000,01702340000,Municipal,Municipal (exempt),True,223200,0,223200,College Hill,-71.39408,41.82308
+Public Buildings Authority,PROVIDENCE PUBLIC BLDG AUTHORITY,10 Kennedy Plz,019-0013-0000,01900130000,Municipal,Municipal (exempt),False,3261600,3546000,6807600,Downtown,-71.41186,41.82445
+Public Buildings Authority,PROVIDENCE PUBLIC BLDG AUTHORITY,164 Fountain St,025-0179-0000,02501790000,Municipal,Municipal (exempt),True,584000,0,584000,Downtown,-71.41672,41.82275
+Public Buildings Authority,PROVIDENCE PUBLIC BLDG AUTHORITY,305 Westminster St,025-0449-0000,02504490000,Municipal,Municipal (exempt),False,380600,9700,390300,Downtown,-71.41373,41.82208
+Public Buildings Authority,PROVIDENCE PUBLIC BLDG AUTHORITY,40 Kennedy Plz,019-0007-0000,01900070000,Municipal,Municipal (exempt),False,4031000,16800,4047800,Downtown,-71.41112,41.82499
+Public Buildings Authority,PROVIDENCE PUBLIC BUILDINGS AUTHORITY,444 Westminster St,024-0617-0000,02406170000,Municipal,Municipal (exempt),False,2333100,4668200,7001300,Downtown,-71.41532,41.82099
+Public Buildings Authority,PROVIDENCE PUBLIC BLDG AUTHORITY,69 Dave Gavitt Way,025-0434-0000,02504340000,Municipal,Municipal (exempt),False,1428000,55600,1483600,Downtown,-71.41852,41.81989
+Public Buildings Authority,PROVIDENCE PUBLIC BUILDINGS AUTHORITY,195 Nelson St,085-0195-0000,08501950000,School,School,False,814300,6044100,6858400,Elmhurst,-71.444,41.8431
+Public Buildings Authority,PROVIDENCE PUBLIC BLDG AUTHORITY,64 Cedric Huntley Way,054-0916-0000,05409160000,Municipal,Municipal (exempt),False,1237600,855200,2092800,Elmhurst,-71.43399,41.8399
+Public Buildings Authority,PROVIDENCE PUBLIC BLDG AUTHORITY,7 Cadillac Dr,060-0191-0000,06001910000,Municipal,Municipal (exempt),False,443700,29700,473400,Elmwood,-71.41695,41.79359
+Public Buildings Authority,PROVIDENCE PUBLIC BLDG AUTHORITY,845 Broad St,052-0149-0000,05201490000,Municipal,Municipal (exempt),False,180400,890700,1071100,Elmwood,-71.41795,41.80091
+Public Buildings Authority,PROVIDENCE PUBLIC BLDG AUTHORITY,13 Tell St,028-0676-0000,02806760000,Municipal,Municipal (exempt),False,487200,1039500,1526700,Federal Hill,-71.43038,41.8224
+Public Buildings Authority,PROVIDENCE PUBLIC BUILDINGS AUTHORITY,1655 Westminster St,035-0091-0000,03500910000,School,School,False,1848800,128600,1977400,Federal Hill,-71.43778,41.81637
+Public Buildings Authority,PROVIDENCE PUBLIC BLDG AUTHORITY,188 Grove St,035-0577-0000,03505770000,Municipal,Municipal (exempt),False,795200,50800,846000,Federal Hill,-71.43632,41.81939
+Public Buildings Authority,PROVIDENCE PUBLIC BLDG AUTHORITY,47 Sutton St,028-0165-0000,02801650000,Municipal,Municipal (exempt),False,273000,10200,283200,Federal Hill,-71.42916,41.8235
+Public Buildings Authority,PROVIDENCE PUBLIC BLDG AUTHORITY,82 Knight St,028-0135-0000,02801350000,Municipal,Municipal (exempt),False,305000,90800,395800,Federal Hill,-71.43149,41.82231
+Public Buildings Authority,PROVIDENCE PUBLIC BLDG AUTHORITY,99 Atwells Ave,026-0066-0000,02600660000,Municipal,Municipal (exempt),False,1652400,18100,1670500,Federal Hill,-71.42143,41.82321
+Public Buildings Authority,PROVIDENCE PUBLIC BLDG AUTHORITY,109 India St,018-0072-0000,01800720000,Municipal,Municipal (exempt),False,1810200,262400,2072600,Fox Point,-71.39739,41.8172
+Public Buildings Authority,PROVIDENCE PUBLIC BLDG AUTHORITY,195 India St,018-0338-0000,01803380000,Municipal,Municipal (exempt),False,2060200,9900,2070100,Fox Point,-71.39548,41.81804
+Public Buildings Authority,PROVIDENCE PUBLIC BLDG AUTHORITY,203 India St,018-0014-0000,01800140000,Municipal,Municipal (exempt),False,1949700,9900,1959600,Fox Point,-71.39412,41.81828
+Public Buildings Authority,PROVIDENCE PUBLIC BLDG AUTHORITY,263 India St,017-0620-0000,01706200000,Municipal,Municipal (exempt),False,3773700,6700,3780400,Fox Point,-71.38984,41.81744
+Public Buildings Authority,PROVIDENCE PUBLIC BLDG AUTHORITY,41 Arnold St,016-0312-0000,01603120000,Municipal,Municipal (exempt),False,789100,22300,811400,Fox Point,-71.39885,41.82112
+Public Buildings Authority,PROVIDENCE PUBLIC BUILDINGS AUTHORITY,455 Wickenden St,017-0002-0000,01700020000,School,School,False,4814700,7704000,12518700,Fox Point,-71.39361,41.82014
+Public Buildings Authority,PROVIDENCE PUBLIC BUILDINGS AUTHORITY,13 Seton St,115-0127-0000,11501270000,School,School,True,73100,0,73100,Hartford,-71.46564,41.81701
+Public Buildings Authority,PROVIDENCE PUBLIC BUILDINGS AUTHORITY,35 Merino St,107-0595-0000,10705950000,School,School,False,334200,21059300,21393500,Hartford,-71.45753,41.81408
+Public Buildings Authority,PROVIDENCE PUBLIC BLDG AUTHORITY,491 Hartford Ave,113-0342-0000,11303420000,Municipal,Municipal (exempt),False,194100,581300,775400,Hartford,-71.46011,41.81878
+Public Buildings Authority,PROVIDENCE PUBLIC BUILDINGS AUTHORITY,76 Laurel Hill Ave,107-0230-0000,10702300000,Municipal,Municipal (exempt),True,128000,0,128000,Hartford,-71.45583,41.81563
+Public Buildings Authority,PROVIDENCE PUBLIC BLDG AUTHORITY,78 Laurel Hill Ave,107-0229-0000,10702290000,Municipal,Municipal (exempt),True,128000,0,128000,Hartford,-71.45579,41.81538
+Public Buildings Authority,PROVIDENCE PUBLIC BUILDINGS AUTHORITY,85 Laurel Hill Ave,107-0084-0000,10700840000,School,School,False,400600,7415100,7815700,Hartford,-71.45582,41.81558
+Public Buildings Authority,PROVIDENCE PUBLIC BUILDINGS AUTHORITY,9 Seton St,115-0128-0000,11501280000,School,School,True,73100,0,73100,Hartford,-71.46564,41.81701
+Public Buildings Authority,PROVIDENCE PUBLIC BUILDINGS AUTHORITY,95 Springfield St,115-0586-0000,11505860000,Municipal,Municipal (exempt),False,266100,31300,297400,Hartford,-71.46426,41.81672
+Public Buildings Authority,PROVIDENCE PUBLIC BUILDINGS AUTHORITY,100 Gordon Ave,048-0969-0000,04809690000,School,School,False,90600,5000,95600,Lower South Providence,-71.41536,41.80281
+Public Buildings Authority,PROVIDENCE PUBLIC BUILDINGS AUTHORITY,106 Gordon Ave,048-0968-0000,04809680000,School,School,False,90600,10000,100600,Lower South Providence,-71.41531,41.8027
+Public Buildings Authority,PROVIDENCE PUBLIC BUILDINGS AUTHORITY,182 Thurbers Ave,054-0923-0000,05409230000,School,School,False,1175400,29159500,30334900,Lower South Providence,-71.40846,41.79944
+Public Buildings Authority,PROVIDENCE PUBLIC BUILDINGS AUTHORITY,199 Oxford St,048-0002-0000,04800020000,School,School,True,700400,0,700400,Lower South Providence,-71.41062,41.8025
+Public Buildings Authority,PROVIDENCE PUBLIC BUILDINGS AUTHORITY,236 Potters Ave,048-0821-0000,04808210000,School,School,False,90700,6500,97200,Lower South Providence,-71.41558,41.80378
+Public Buildings Authority,PROVIDENCE PUBLIC BUILDINGS AUTHORITY,248 Potters Ave,048-0773-0000,04807730000,School,School,False,102100,6200,108300,Lower South Providence,-71.41615,41.80365
+Public Buildings Authority,PROVIDENCE PUBLIC BUILDINGS AUTHORITY,258 Potters Ave,048-0775-0000,04807750000,School,School,True,116900,0,116900,Lower South Providence,-71.41641,41.80359
+Public Buildings Authority,PROVIDENCE PUBLIC BUILDINGS AUTHORITY,278 Thurbers Ave,054-0325-0000,05403250000,School,School,False,905000,17340700,18245700,Lower South Providence,-71.41088,41.79895
+Public Buildings Authority,PROVIDENCE PUBLIC BUILDINGS AUTHORITY,61 Gordon Ave,048-0958-0000,04809580000,School,School,False,101500,7400,108900,Lower South Providence,-71.41569,41.80358
+Public Buildings Authority,PROVIDENCE PUBLIC BUILDINGS AUTHORITY,68 Gordon Ave,048-0738-0000,04807380000,Municipal,Municipal (exempt),False,79600,24700,104300,Lower South Providence,-71.41562,41.80342
+Public Buildings Authority,PROVIDENCE PUBLIC BUILDINGS AUTHORITY,69 Gordon Ave,048-1084-0000,04810840000,School,School,False,958800,14215100,15173900,Lower South Providence,-71.41546,41.80305
+Public Buildings Authority,PROVIDENCE PUBLIC BUILDINGS AUTHORITY,78 Gordon Ave,048-0966-0000,04809660000,School,School,False,97100,6800,103900,Lower South Providence,-71.41554,41.80322
+Public Buildings Authority,PROVIDENCE PUBLIC BUILDINGS AUTHORITY,82 Gordon Ave,048-0972-0000,04809720000,School,School,False,90600,6200,96800,Lower South Providence,-71.41549,41.80312
+Public Buildings Authority,PROVIDENCE PUBLIC BUILDINGS AUTHORITY,88 Gordon Ave,048-0971-0000,04809710000,School,School,False,90600,5000,95600,Lower South Providence,-71.41545,41.80302
+Public Buildings Authority,PROVIDENCE PUBLIC BUILDINGS AUTHORITY,94 Gordon Ave,048-0970-0000,04809700000,School,School,False,90600,5000,95600,Lower South Providence,-71.4154,41.80291
+Public Buildings Authority,PROVIDENCE PUBLIC BUILDINGS AUTHORITY,35 Camp St,009-0013-0000,00900130000,School,School,False,4249600,11203600,15453200,Mount Hope,-71.40441,41.83707
+Public Buildings Authority,PROVIDENCE PUBLIC BUILDINGS AUTHORITY,49 Camp St,008-0084-0000,00800840000,Municipal,Municipal (exempt),True,843200,0,843200,Mount Hope,-71.40429,41.83817
+Public Buildings Authority,PROVIDENCE PUBLIC BLDG AUTHORITY,6 Branch Ave,074-0116-0000,07401160000,Municipal,Municipal (exempt),False,367400,1690500,2057900,Mount Hope,-71.40807,41.84214
+Public Buildings Authority,PROVIDENCE PUBLIC BLDG AUTHORITY,1266 Chalkstone Ave,064-0002-0000,06400020000,Municipal,Municipal (exempt),False,2884500,277500,3162000,Mount Pleasant,-71.4506,41.83264
+Public Buildings Authority,PROVIDENCE PUBLIC BLDG AUTHORITY,136 Mount Pleasant Ave,064-0503-0000,06405030000,Municipal,Municipal (exempt),False,140100,625100,765200,Mount Pleasant,-71.44927,41.82975
+Public Buildings Authority,PROVIDENCE PUBLIC BUILDINGS AUTHORITY,145 Beaufort St,064-0508-0000,06405080000,School,School,False,586100,14664100,15250200,Mount Pleasant,-71.45031,41.83054
+Public Buildings Authority,PROVIDENCE PUBLIC BUILDINGS AUTHORITY,434 Mount Pleasant Ave,128-0002-0000,12800020000,School,School,False,7972100,58428700,66400800,Mount Pleasant,-71.45261,41.83874
+Public Buildings Authority,PROVIDENCE PUBLIC BUILDINGS AUTHORITY,434 Mount Pleasant Ave,128-0001-0000,12800010000,Municipal,Municipal (exempt),True,20899000,0,20899000,Mount Pleasant,-71.45261,41.83874
+Public Buildings Authority,PROVIDENCE PUBLIC BLDG AUTHORITY,228 Valley St,062-0322-0000,06203220000,Municipal,Municipal (exempt),False,1044400,51500,1095900,Olneyville,-71.4398,41.82313
+Public Buildings Authority,PROVIDENCE PUBLIC BLDG AUTHORITY,50 Aleppo St,063-0326-0000,06303260000,Municipal,Municipal (exempt),True,1080500,0,1080500,Olneyville,-71.44812,41.81993
+Public Buildings Authority,PROVIDENCE PUBLIC BLDG AUTHORITY,630 Atwells Ave,033-0026-0000,03300260000,Municipal,Municipal (exempt),False,211100,928200,1139300,Olneyville,-71.43773,41.82451
+Public Buildings Authority,PROVIDENCE PUBLIC BLDG AUTHORITY,143 Narragansett Ave,125-0056-0000,12500560000,Municipal,Municipal (exempt),False,513800,264500,778300,Reservoir,-71.42468,41.79045
+Public Buildings Authority,PROVIDENCE PUBLIC BUILDINGS AUTHORITY,156 Reservoir Ave,125-0043-0000,12500430000,School,School,False,546700,3786900,4333600,Reservoir,-71.42794,41.792
+Public Buildings Authority,PROVIDENCE PUBLIC BLDG AUTHORITY,274 Roger Williams Ave,061-0605-0000,06106050000,Municipal,Municipal (exempt),False,323400,808400,1131800,Reservoir,-71.42926,41.78922
+Public Buildings Authority,PROVIDENCE PUBLIC BUILDINGS AUTHORITY,375 Adelaide Ave,051-0323-0000,05103230000,School,School,False,909500,15279500,16189000,Reservoir,-71.42977,41.79441
+Public Buildings Authority,PROVIDENCE PUBLIC BLDG AUTHORITY,1 Wallace St,104-0693-0000,10406930000,Municipal,Municipal (exempt),False,539800,54100,593900,Silver Lake,-71.44281,41.81095
+Public Buildings Authority,PROVIDENCE PUBLIC BUILDINGS AUTHORITY,191 Webster Ave,104-0050-0000,10400500000,School,School,False,480100,5306400,5786500,Silver Lake,-71.44917,41.81029
+Public Buildings Authority,PROVIDENCE PUBLIC BLDG AUTHORITY,999 Elmwood Ave,088-0040-0000,08800400000,Municipal,Municipal (exempt),False,950400,124800,1075200,South Elmwood,-71.42004,41.78674
+Public Buildings Authority,PROVIDENCE PUBLIC BLDG AUTHORITY,10 Alphonso,046-0267-0000,04602670000,Municipal,Municipal (exempt),False,1043500,23400,1066900,Upper South Providence,-71.40839,41.80827
+Public Buildings Authority,PROVIDENCE PUBLIC BUILDINGS AUTHORITY,221 Broad St,029-0493-0000,02904930000,School,School,False,1016800,10809500,11826300,Upper South Providence,-71.41915,41.8164
+Public Buildings Authority,PROVIDENCE PUBLIC BLDG AUTHORITY,227 Dudley St,023-0373-0000,02303730000,Municipal,Municipal (exempt),False,527700,1554000,2081700,Upper South Providence,-71.41678,41.81011
+Public Buildings Authority,PROVIDENCE PUBLIC BUILDINGS AUTHORITY,70 Fricker St,029-0492-0000,02904920000,School,School,False,1197100,44575100,45772200,Upper South Providence,-71.42063,41.81623
+Public Buildings Authority,PROVIDENCE PUBLIC BUILDINGS AUTHORITY,770 Westminster St,029-0491-0000,02904910000,School,School,False,1265500,32043800,33309300,Upper South Providence,-71.42086,41.81767
+Public Buildings Authority,PROVIDENCE PUBLIC BUILDINGS AUTHORITY,475 Valley St,027-0296-0000,02702960000,Charitable,Other building or land,False,700600,1819400,2520000,Valley,-71.43329,41.82903
+Public Buildings Authority,PROVIDENCE PUBLIC BUILDINGS AUTHORITY,211 Veazie St,102-0216-0000,10202160000,School,School,False,1157900,10931500,12089400,Wanskuck,-71.43395,41.85036
+Public Buildings Authority,PROVIDENCE PUBLIC BUILDINGS AUTHORITY,221 Veazie St,102-0217-0000,10202170000,Municipal,Municipal (exempt),False,735800,159100,894900,Wanskuck,-71.4347,41.85158
+Public Buildings Authority,PROVIDENCE PUBLIC BLDG AUTHORITY,426 Admiral St,119-0019-0000,11900190000,Municipal,Municipal (exempt),False,268800,1009900,1278700,Wanskuck,-71.43074,41.8464
+Public Buildings Authority,PROVIDENCE PUBLIC BUILDINGS AUTHORITY,812 Branch Ave,102-0242-0000,10202420000,School,School,False,1132200,7205900,8338100,Wanskuck,-71.43451,41.85425
+Public Buildings Authority,PROVIDENCE PUBLIC BLDG AUTHORITY,40-60 Ernest St,101-0796-0000,10107960000,Municipal,Municipal (exempt),False,584000,2017400,2601400,Washington Park,-71.39526,41.79471
+Public Buildings Authority,PROVIDENCE PUBLIC BUILDINGS AUTHORITY,54 Chapman St,101-0031-0000,10100310000,Municipal,Municipal (exempt),False,145700,6000,151700,Washington Park,-71.39516,41.7936
+Public Buildings Authority,PROVIDENCE PUBLIC BUILDINGS AUTHORITY,58 Chapman St,101-0030-0000,10100300000,Municipal,Municipal (exempt),False,139600,10400,150000,Washington Park,-71.39545,41.79356
+Public Buildings Authority,PROVIDENCE PUBLIC BLDG AUTHORITY,65 Michigan Ave,087-0598-0000,08705980000,Municipal,Municipal (exempt),False,676800,63900,740700,Washington Park,-71.39269,41.7894
+Public Buildings Authority,PROVIDENCE PUBLIC BUILDINGS AUTHORITY,75 Chapman St,101-0777-0000,10107770000,Municipal,Municipal (exempt),False,178300,666200,844500,Washington Park,-71.39637,41.79342
+Public Buildings Authority,PROVIDENCE PUBLIC BLDG AUTHORITY,776 Allens Ave,101-0798-0000,10107980000,Municipal,Municipal (exempt),False,259300,793700,1053000,Washington Park,-71.39722,41.79412
+Public Buildings Authority,PROVIDENCE PUBLIC BUILDINGS AUTHORITY,780 Allens Ave,101-0779-0000,10107790000,Municipal,Municipal (exempt),False,181100,393500,574600,Washington Park,-71.39744,41.79337
+Public Buildings Authority,PROVIDENCE PUBLIC BUILDINGS AUTHORITY,780 Allens Ave,101-0778-0000,10107780000,Municipal,Municipal (exempt),False,316900,308700,625600,Washington Park,-71.39744,41.79337
+Public Buildings Authority,PROVIDENCE PUBLIC BUILDINGS AUTHORITY,82 Chapman St,101-0773-0000,10107730000,Municipal,Municipal (exempt),False,286900,13200,300100,Washington Park,-71.39609,41.79346
+Public Buildings Authority,PROVIDENCE PUBLIC BLDG AUTHORITY,1 River Dr,041-0014-0000,04100140000,Municipal,Municipal (exempt),True,32857800,0,32857800,Wayland,-71.37802,41.83269
+Public Buildings Authority,PROVIDENCE PUBLIC BLDG AUTHORITY,155 Humboldt Ave,039-0564-0000,03905640000,Municipal,Municipal (exempt),False,535200,559800,1095000,Wayland,-71.38676,41.83346
+Public Buildings Authority,PROVIDENCE PUBLIC BLDG AUTHORITY,299 Waterman St,015-0011-0000,01500110000,Municipal,Municipal (exempt),True,3234300,0,3234300,Wayland,-71.38377,41.82778
+Public Buildings Authority,PROVIDENCE PUBLIC BLDG AUTHORITY,321 Waterman St,015-0374-0000,01503740000,Municipal,Municipal (exempt),True,611700,0,611700,Wayland,-71.38329,41.82768
+Public Buildings Authority,PROVIDENCE PUBLIC BLDG AUTHORITY,101 Bucklin St,044-0511-0000,04405110000,Municipal,Municipal (exempt),False,441000,1016200,1457200,West End,-71.42782,41.80609
+Public Buildings Authority,PROVIDENCE PUBLIC BLDG AUTHORITY,109 Bucklin St,043-0968-0000,04309680000,Municipal,Municipal (exempt),False,503100,1877200,2380300,West End,-71.42775,41.80444
+Public Buildings Authority,PROVIDENCE PUBLIC BUILDINGS AUTHORITY,132 Mawney St,043-0557-0000,04305570000,Municipal,Municipal (exempt),True,71200,0,71200,West End,-71.43009,41.8035
+Public Buildings Authority,PROVIDENCE PUBLIC BUILDINGS AUTHORITY,134 Mawney St,043-0554-0000,04305540000,Municipal,Municipal (exempt),True,72000,0,72000,West End,-71.43012,41.80349
+Public Buildings Authority,PROVIDENCE PUBLIC BUILDINGS AUTHORITY,136 Burnett St,043-0460-0000,04304600000,Municipal,Municipal (exempt),False,108700,7500,116200,West End,-71.42971,41.80289
+Public Buildings Authority,PROVIDENCE PUBLIC BUILDINGS AUTHORITY,160 Bucklin St,044-0552-0000,04405520000,School,School,True,839300,0,839300,West End,-71.42776,41.8047
+Public Buildings Authority,PROVIDENCE PUBLIC BLDG AUTHORITY,2 Union Ave,042-0004-0000,04200040000,Municipal,Municipal (exempt),False,232600,667600,900200,West End,-71.43518,41.81016
+Public Buildings Authority,PROVIDENCE PUBLIC BLDG AUTHORITY,225 Waverly St,042-0040-0000,04200400000,Municipal,Municipal (exempt),False,521300,10500,531800,West End,-71.43582,41.80895
+Public Buildings Authority,PROVIDENCE PUBLIC BLDG AUTHORITY,35 Warren St,030-0309-0000,03003090000,Municipal,Municipal (exempt),False,185000,24400,209400,West End,-71.42546,41.8108
+Public Buildings Authority,PROVIDENCE PUBLIC BLDG AUTHORITY,404 Dexter St,043-0663-0000,04306630000,Municipal,Municipal (exempt),False,1294200,2844700,4138900,West End,-71.42979,41.8049
+Public Buildings Authority,PROVIDENCE PUBLIC BUILDINGS AUTHORITY,65 Greenwich St,043-0979-0000,04309790000,School,School,False,440200,8605100,9045300,West End,-71.42913,41.80228
+Public Buildings Authority,PROVIDENCE PUBLIC BUILDINGS AUTHORITY,83 Greenwich St,043-0447-0000,04304470000,Municipal,Municipal (exempt),False,91500,4500,96000,West End,-71.42967,41.80226
+Redevelopment Agency,PROVIDENCE REDEVELOPMENT AGENCY,327 Elmwood Ave,049-0603-0000,04906030000,Municipal,Municipal (exempt),False,200200,17400,217600,Elmwood,-71.42575,41.80344
+Redevelopment Agency,PROVIDENCE REDEVELOPMENT AGENCY,322 Washington St,025-0464-0000,02504640000,CI Vacant Land,Vacant land (commercial/industrial),False,1489900,19000,1508900,Federal Hill,-71.42005,41.81947
+Redevelopment Agency,PROVIDENCE REDEVELOPMENT AGENCY,325 Washington St,025-0456-0000,02504560000,Municipal,Municipal (exempt),False,4272300,30434200,34706500,Federal Hill,-71.42021,41.81938
+Redevelopment Agency,PROVIDENCE REDEVELOPMENT AGENCY,349 West Fountain,029-0533-0000,02905330000,Municipal,Municipal (exempt),False,562100,13284000,13846100,Federal Hill,-71.42126,41.81928
+Redevelopment Agency,PROVIDENCE REDEVELOPMENT AGENCY,514 Broadway St,035-0584-0000,03505840000,Single Family,Housing,False,304000,842100,1146100,Federal Hill,-71.43555,41.81836
+Redevelopment Agency,PROVIDENCE REDEVELOPMENT AGENCY,597 Prairie Ave,053-0297-0000,05302970000,Municipal,Municipal (exempt),True,119100,0,119100,Lower South Providence,-71.41144,41.7977
+Redevelopment Agency,PROVIDENCE REDEVELOPMENT AGENCY,140 Ortoleva Dr,094-0203-0000,09402030000,Municipal,Municipal (exempt),True,69100,0,69100,Manton,-71.45758,41.83006
+Redevelopment Agency,PROVIDENCE REDEVELOPMENT AGENCY,552-560 Academy Ave,083-0279-0000,08302790000,Municipal,Municipal (exempt),False,753600,1858100,2611700,Mount Pleasant,-71.44504,41.84037
+Redevelopment Agency,PROVIDENCE REDEVELOPMENT AGENCY,45 De Soto St,033-0720-0000,03307200000,CI Vacant Land,Vacant land (commercial/industrial),True,798500,0,798500,Olneyville,-71.43812,41.82187
+Redevelopment Agency,PROVIDENCE REDEVELOPMENT AGENCY,22 Rye St,108-0161-0000,10801610000,Municipal,Municipal (exempt),False,208200,1899400,2107600,Silver Lake,-71.454,41.81247
+Redevelopment Agency,PROVIDENCE REDEVELOPMENT AGENCY,10 Wickham St,029-0371-0000,02903710000,Municipal,Municipal (exempt),True,48400,0,48400,Upper South Providence,-71.41992,41.81562
+Redevelopment Agency,PROVIDENCE REDEVELOPMENT AGENCY,12 St James St,045-0722-0000,04507220000,Municipal,Municipal (exempt),True,71500,0,71500,Upper South Providence,-71.41604,41.80651
+Redevelopment Agency,PROVIDENCE REDEVELOPMENT AGENCY,246 Prairie Ave,045-0911-0000,04509110000,Municipal,Municipal (exempt),True,7950600,0,7950600,Upper South Providence,-71.41515,41.80751
+Redevelopment Agency,PROVIDENCE REDEVELOPMENT AGENCY,10 Sims Ave,027-0299-0000,02702990000,Commercial II,Other building or land,False,661200,7598600,8259800,Valley,-71.43261,41.82666
+Redevelopment Agency,PROVIDENCE REDEVELOPMENT AGENCY,23 Charlotte Hope St,027-0286-0000,02702860000,Municipal,Municipal (exempt),True,393100,0,393100,Valley,-71.43069,41.82686
+Redevelopment Agency,PROVIDENCE REDEVELOPMENT AGENCY,35 Hemlock St,027-0304-0000,02703040000,Municipal,Municipal (exempt),False,436900,576600,1013500,Valley,-71.42991,41.82966
+Redevelopment Agency,PROVIDENCE REDEVELOPMENT AGENCY,460 Kinsley Ave,027-0285-0000,02702850000,Municipal,Municipal (exempt),True,368100,0,368100,Valley,-71.43299,41.82749
+Redevelopment Agency,PROVIDENCE REDEVELOPMENT AGENCY,50 Sims Ave,027-0293-0000,02702930000,Industrial,Other building or land,False,361400,4256700,4618100,Valley,-71.43279,41.82662
+Redevelopment Agency,PROVIDENCE REDEVELOPMENT AGENCY,69 Wild St,078-0456-0000,07804560000,Municipal,Municipal (exempt),True,585600,0,585600,Wanskuck,-71.43755,41.85612
+Redevelopment Agency,PROVIDENCE REDEVELOPMENT AGENCY,70 Houghton St,078-0457-0000,07804570000,Municipal,Municipal (exempt),True,638300,0,638300,Wanskuck,-71.43577,41.85707
+Redevelopment Agency,PROVIDENCE REDEVELOPMENT AGENCY,82R Burns St,079-0696-0000,07906960000,Municipal,Municipal (exempt),False,36600,4000,40600,Wanskuck,-71.44353,41.854
+Redevelopment Agency,PROVIDENCE REDEVELOPMENT AGENCY,98 Pumgansett St,070-0516-0000,07005160000,Municipal,Municipal (exempt),True,127800,0,127800,Wanskuck,-71.42305,41.84201
+Redevelopment Agency,PROVIDENCE REDEVELOPMENT AGENCY,140 Terminal Rd,056-0332-0000,05603320000,Municipal,Municipal (exempt),True,1275900,0,1275900,Washington Park,-71.39043,41.79627
+Redevelopment Agency,PROVIDENCE REDEVELOPMENT AGENCY,18 Calhoun Ave,043-0744-0000,04307440000,Municipal,Municipal (exempt),True,76200,0,76200,West End,-71.43478,41.80335
+Water Board,PROVIDENCE WATER BOARD,125 Dupont Dr,050-0724-0000,05007240000,Municipal,Municipal (exempt),False,2745400,8129100,10874500,Reservoir,-71.43382,41.79956

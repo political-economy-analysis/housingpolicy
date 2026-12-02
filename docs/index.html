@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Providence Rental Market</title>
+  <meta name="description" content="Policy proposal: rising rent burdens in Providence, RI, and the options before the City Council.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Open+Sans:wght@400;600;700;800&display=swap">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="masthead">
+    <div class="wrap masthead-inner">
+      <div class="masthead-text">
+        <p class="eyebrow">Policy proposal · MPA 2479</p>
+        <h1>Providence Rental Market</h1>
+        <p class="lede">Policy question: what should the Providence City Council do to reduce the share of renter households that spend more than 30% of their income on housing?</p>
+        <p class="byline">Alexander McAllister · Independent student analysis · Updated December 2026</p>
+      </div>
+      <img class="crest" src="img/ri-coat-of-arms.png" alt="Coat of arms of the State of Rhode Island">
+    </div>
+    <p class="photo-credit">Photo: <a href="https://unsplash.com/photos/a-large-body-of-water-with-a-city-in-the-background-DehbZEShBcc">Mohammed Shonar</a> on <a href="https://unsplash.com/license">Unsplash</a></p>
+  </header>
+
+  <nav class="toc wrap" aria-label="Sections">
+    <a href="#problem">1. Problem</a>
+    <a href="#data">2. Data</a>
+    <a href="#alternatives">3. Alternatives</a>
+    <a href="#criteria">4. Criteria</a>
+    <a class="toc-map" href="property-map.html">Public land map ↗</a>
+  </nav>
+
+  <main class="wrap">
+    <section id="problem">
+      <h2><span class="num">1</span> The problem and its audience</h2>
+      <p>Rent in Providence is taking a growing share of household income. In 2024, <strong>53.4% of Providence renter households</strong> (about 22,200 households) paid 30% or more of their income on rent and utilities, up from 46.0% in 2019. <strong>30.0%</strong> paid <strong>half or more</strong>. Median gross rent in the city rose from $1,059 to $1,429 over the same period.</p>
+      <p>The City Council's own 2025 Housing Crisis Task Force, citing Eviction Lab's eviction tracking, reports more than 24,000 evictions in Providence since March 2020, including more than 5,100 in the past year (p. 6). Eviction Lab counts court filings, and this figure has not been checked against its data here.</p>
+      <div class="stats" aria-label="Providence at a glance">
+        <div class="stat"><b>59%</b><span>of Providence households rent</span></div>
+        <div class="stat"><b>48%</b><span>of renter households are cost burdened (19,074 households)</span></div>
+        <div class="stat"><b>$95,823</b><span>yearly income needed to afford the average two-bedroom</span></div>
+        <div class="stat"><b>$142,349</b><span>yearly income needed to buy the median home, vs. a median household income of $68,119</span></div>
+      </div>
+      <p class="stats-src">Source: <a href="https://www.housingworksri.org/research-policy/publications-reports/fact-books">HousingWorks RI, 2026 Housing Fact Book</a>, Providence profile, p. 64.</p>
+
+      <p>The gap is widest for renters. The average two-bedroom in Providence rents for <strong>$2,396 a month</strong> including utilities. A renter household earning the county's median renter income can spend about $1,219 a month without being cost burdened, roughly half that rent. Even a worker earning the county's average private-sector wage falls short.</p>
+      <figure>
+        <img src="figures/affordability_gap.svg" alt="Bar chart. The average two-bedroom rent in Providence is $2,396 a month. At 30% of income, a household earning the average private-sector wage can pay $1,751, the median renter household $1,219, and one full-time minimum-wage worker $731.">
+        <figcaption>Figure 1. Made by <code>make_affordability_figure.py</code> from <code>hfb2026_providence.csv</code>, figures transcribed from the 2026 Housing Fact Book, p. 64. The rents come from CoStar data on large, professionally managed buildings, which tend to be newer and pricier than the city's many two- to five-family houses, so the gap for a typical rental is probably somewhat smaller than shown. Wage and renter income are for Providence County, not the city alone.</figcaption>
+      </figure>
+
+      <p>The pressure also comes from the market for homes to buy. Buying Providence's median single-family home ($447,500 in 2025) takes an income of $142,349, more than twice the city's median household income of $68,119. In HousingWorks RI's regional analysis, only 15% of Providence households could afford the region's median home price of $505,000 (<a href="https://www.housingworksri.org/research-policy/publications-reports/fact-books">HousingWorks RI, 2026 Housing Fact Book</a>, pp. 25 and 64). Households that cannot buy keep renting, which adds to demand for a limited supply of rental units. Nationally, home prices have risen 54% since 2020 (<a href="https://www.jchs.harvard.edu/state-nations-housing-2026">Harvard JCHS, 2026</a>), and 30-year mortgage rates are near 7% (<a href="https://www.freddiemac.com/pmms">Freddie Mac</a>).</p>
+      <div class="callout audience">
+        <img class="council-seal" src="img/council-seal.png" alt="Seal of the Providence City Council">
+        <div>
+          <h3>Prepared for the Providence City Council</h3>
+          <p>The Council controls the local tools in this analysis: zoning and permitting rules, any local rent regulation, and the use of city-owned and vacant property. This analysis is written to help Council members compare those options.</p>
+          <p class="disclaimer">Independent student analysis for MPA 2479. Not affiliated with or endorsed by the Providence City Council, the City of Providence or the State of Rhode Island. Council seal reproduced from the Council's <em>2025 Housing Crisis Task Force Report</em> to identify the intended audience.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="data">
+      <h2><span class="num">2</span> The data</h2>
+      <p>The main source is the U.S. Census Bureau's <a href="https://www.census.gov/data/developers/data-sets/acs-1year.html">American Community Survey (ACS) 1-year estimates</a>, table B25070 (gross rent as a percentage of household income), for Providence city and the Providence-Warwick metro area, 2019 and 2021–2024. A household is <em>cost burdened</em> if it pays 30% or more of its income on rent and utilities, and <em>severely</em> burdened at 50% or more.</p>
+
+      <figure>
+        <img src="figures/cost_burden.svg" alt="Line chart of the share of renter households that are cost burdened, 2019 to 2024. Providence city fell from 46.0% in 2019 to 43.0% in 2021, then rose to 53.4% in 2024. The Providence-Warwick metro area rose from 48.1% to 52.6%.">
+        <figcaption>Figure 2. Made by <code>make_figure.py</code> from <code>acs_rent_burden_providence.csv</code>. The ACS did not publish 1-year estimates for 2020.</figcaption>
+      </figure>
+      <p class="note"><strong>Why 53.4% here and 48% above?</strong> Both come from the same Census survey. Figure 2 uses the 1-year estimate for 2024, which is the most recent but has a wider margin of error. The Housing Fact Book uses the 5-year estimate for 2020–2024, which is more stable but averages in earlier, less burdened years. Either way, about half of Providence renter households are cost burdened.</p>
+
+      <h3>Housing across Providence's 25 neighborhoods</h3>
+      <p>The city's 2026 property tax roll records every parcel's assessed value, building type and whether the owner lives there. Matching each residential parcel to its neighborhood shows where rental housing is concentrated. In five neighborhoods (Smith Hill, Federal Hill, Downtown, Fox Point and Olneyville), more than half of residential parcels are not owner-occupied. In Blackstone it is under one in five. Hover over a neighborhood for its numbers, and use the menu to change what the shading shows.</p>
+      <p>The city's <a href="https://www.providenceri.gov/comp-plan/">Providence Comprehensive Plan</a> offers one reason for the pattern near the universities. It notes that some landlords rent to students by the bedroom rather than to families, and that growing enrollment keeps raising demand for off-campus rentals (pp. 39–40). It calls on colleges and universities to plan more on-campus housing (strategy H2.Q). Fox Point's high share of non-owner-occupied homes fits that account, but this map cannot show who the tenants are.</p>
+      <p>The Council's 2025 <a href="https://council.providenceri.gov/housinghub/">Housing Crisis Task Force Report</a> names investor ownership near Providence College in particular. In the 02908 ZIP code, it reports, nine investment firms own at least 258 properties (p. 26). The Council and the Planning Department are preparing a Student Housing Overlay District to steer student housing toward areas next to campuses (p. 28). On the map, Smith Hill is well above the median neighborhood's 38.8% of homes not owner-occupied, at 58.9%. Wanskuck is somewhat above it at 42.8%, and Elmhurst, also named in the report, is below it at 34.1%. Investor ownership near campus may not show up as a high neighborhood-wide share.</p>
+      <figure class="mapfig">
+        <div id="nbmap" role="region" aria-label="Interactive map of Providence neighborhoods"></div>
+        <figcaption>Figure 3. Residential parcels by neighborhood, Providence, fiscal year 2026. Source: City of Providence 2026 Property Tax Roll (published October 20, 2026; retrieved December 2, 2026) and City of Providence GIS neighborhood boundaries (retrieved December 2, 2026). Made by <code>make_neighborhood_map.py</code>; the numbers are in <code>providence_neighborhood_stats_2026.csv</code>. "Not owner-occupied" means the parcel does not get the owner-occupied tax rate. It is a proxy for rental property, not a count of rented units.</figcaption>
+      </figure>
+
+      <p>Supporting sources, used later in the analysis:</p>
+      <table>
+        <thead>
+          <tr><th scope="col">Source</th><th scope="col">What it adds</th><th scope="col">Collected</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><a href="https://www.rihousing.com/public-information/rihousing-reports/ri-housing-rent-survey/">RIHousing Annual Rent Survey</a></td><td>Average two-bedroom rent by municipality, including utilities. Providence: $2,184 in 2020 (adjusted for inflation to 2025 dollars) to $2,396 in 2025, a 9% rise after inflation.</td><td>Oct 14, 2026</td></tr>
+          <tr><td><a href="https://data.providenceri.gov/Finance/2026-Property-Tax-Roll/p9dd-mw2m/about_data">Providence 2026 Property Tax Roll</a></td><td>Assessed value, building type, owner-occupancy and owner of 44,090 parcels (fiscal year 2026), summarized by neighborhood and used to identify publicly owned land.</td><td>Dec 2, 2026</td></tr>
+          <tr><td><a href="https://www.housingworksri.org/research-policy/publications-reports/fact-books">HousingWorks RI 2026 Housing Fact Book</a></td><td>Providence profile: incomes needed to rent and buy, cost burden by tenure, affordable housing inventory and building permits. Figures used here are in <code>hfb2026_providence.csv</code> with page numbers.</td><td>Published July 2026</td></tr>
+          <tr><td><a href="https://www.providenceri.gov/comp-plan/">Providence Comprehensive Plan</a></td><td>The city's adopted housing goals and strategies (chapter 4, pp. 36–45), used to check each option against existing city policy. Adopted by the City November 22, 2024; approved by the State January 29, 2026.</td><td>Dec 2, 2026</td></tr>
+          <tr><td>Providence City Council, 2025 <a href="https://council.providenceri.gov/housinghub/">Housing Crisis Task Force Report</a></td><td>The Council's own agenda: recommendations on housing supply, rental market regulation (including rent stabilization), tenant protections and homelessness. Used to show where each option already has Council support.</td><td>Published 2025</td></tr>
+          <tr><td><a href="https://webserver.rilegislature.gov/Lawrevision/plshort/pl2026sub.htm">RI General Assembly 2026 Public Laws</a></td><td>The 32 housing laws enacted in 2026, coded for relevance to rentals.</td><td>Oct 15, 2026</td></tr>
+        </tbody>
+      </table>
+      <p class="note">Every data file, and the steps to collect it again, is in the <a href="https://github.com/political-economy-analysis/housingpolicy">project repository</a>.</p>
+    </section>
+
+    <section id="alternatives">
+      <h2><span class="num">3</span> Policy alternatives</h2>
+
+      <div id="state-laws" class="state-laws">
+        <h3>What the state already changed in 2026</h3>
+        <p>The Council acts alongside the General Assembly, so the options below start from what the state has already done. Of the 427 public laws Rhode Island enacted in 2026, 32 relate to housing. Those are 16 House and Senate companion pairs, so 16 distinct policies, and 8 of them bear on rental housing:</p>
+        <table class="law-table">
+          <thead>
+            <tr><th scope="col">Law (chapters)</th><th scope="col">What it does</th><th scope="col">Link to rentals</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><a href="http://webserver.rilegislature.gov/PublicLaws/law26/law26329.htm">Parking requirements</a><br><span class="ch">Ch. 329 &amp; 330</span></td><td>Cities may not require more than one off-street parking space per unit for multifamily housing near transit hubs.</td><td><span class="tag supply">Supply-side</span></td></tr>
+            <tr><td><a href="http://webserver.rilegislature.gov/PublicLaws/law26/law26406.htm">Zoning and land use amendments</a><br><span class="ch">Ch. 406 &amp; 407</span></td><td>Speeds up land-use appeals in court and revises state zoning rules on multifamily housing, accessory dwelling units, density and comprehensive permits.</td><td><span class="tag supply">Supply-side</span></td></tr>
+            <tr><td><a href="http://webserver.rilegislature.gov/PublicLaws/law26/law26165.htm">Shoreline and short-term rentals</a><br><span class="ch">Ch. 165 &amp; 166</span></td><td>Adds landlord disclosures to tenants, requires state registration of short-term rentals, and bars cities from banning short-term rentals listed on compliant platforms.</td><td><span class="tag direct">Direct</span></td></tr>
+            <tr><td><a href="http://webserver.rilegislature.gov/PublicLaws/law26/law26163.htm">Affordable housing database</a><br><span class="ch">Ch. 163 &amp; 164</span></td><td>Creates a state online listing of low- and moderate-income rental developments that owners must join, starting January 1, 2027.</td><td><span class="tag direct">Direct</span></td></tr>
+            <tr><td><a href="http://webserver.rilegislature.gov/PublicLaws/law26/law26147.htm">Lease termination for abuse victims</a><br><span class="ch">Ch. 147 &amp; 148</span></td><td>Lets a tenant who is a victim of domestic abuse end a lease early without penalty.</td><td><span class="tag direct">Direct</span></td></tr>
+            <tr><td><a href="http://webserver.rilegislature.gov/PublicLaws/law26/law26377.htm">Residential building code</a><br><span class="ch">Ch. 377 &amp; 378</span></td><td>Adopts the 2024 International Residential Code for one- to three-family homes, effective 2027.</td><td><span class="tag indirect">Indirect</span></td></tr>
+            <tr><td><a href="http://webserver.rilegislature.gov/PublicLaws/law26/law26327.htm">SAFE emergency units</a><br><span class="ch">Ch. 327 &amp; 328</span></td><td>Lets cities permit small temporary shelter units during declared emergencies, outside most of the building code.</td><td><span class="tag low">Borderline</span></td></tr>
+            <tr><td><a href="http://webserver.rilegislature.gov/PublicLaws/law26/law26242.htm">Recovery residences</a><br><span class="ch">Ch. 242 &amp; 244</span></td><td>Requires certified recovery homes to be treated as a residential use, limiting local restrictions.</td><td><span class="tag low">Borderline</span></td></tr>
+          </tbody>
+        </table>
+        <p><strong>What this means for the Council.</strong> The state has already moved on supply. The parking caps and zoning amendments cover part of Option 1, so a local package should build on them rather than repeat them. None of the 2026 laws regulates rent levels. The short-term rental law takes away one local tool: the city can no longer ban short-term rentals on compliant platforms, even though they can take units off the long-term market.</p>
+        <p class="note"><a href="laws.html">See all 16 housing policies, with summaries and links to the full text →</a> Coding follows <code>CODEBOOK_RI_LEGISLATURE.md</code>; the data is in <code>ri_housing_laws_rentals_coding.csv</code>. Summaries and relevance codes were drafted with AI assistance. The full text of each law is the authoritative source.</p>
+      </div>
+
+      <div class="supply">
+        <h3>Supply and affordable stock</h3>
+        <p>New supply is picking up. Providence issued 778 building permits in 2025, 688 of them for buildings with two or more units, and 2,920 since 2021. That is close to its target of 3,010 new homes by 2030 under the state's Housing 2030 plan. Permits are not finished homes, though, and the report does not say how many of these units will be affordable.</p>
+        <p>Providence already exceeds the state's goal that 10% of homes be long-term affordable: 12,497 homes, or 16.7%, count toward it, including 1,904 rental vouchers. But 37,915 households earn under 80% of the area median income, the usual cutoff for that housing. That is about <strong>one affordable home for every three eligible households</strong>. The two counts come from different years (2025 and 2017–2021), so the ratio is approximate.</p>
+        <p class="note">Source: <a href="https://www.housingworksri.org/research-policy/publications-reports/fact-books">HousingWorks RI, 2026 Housing Fact Book</a>, pp. 25 and 64.</p>
+      </div>
+
+      <div class="levers">
+        <h3>Tools the Council has already used</h3>
+        <ul>
+          <li><strong>A tax cut aimed at rents.</strong> In 2023 the city cut the commercial tax rate on apartment buildings with six or more units by 4%, in part to ease upward pressure on rents (Comprehensive Plan, p. 40).</li>
+          <li><strong>A dedicated housing fund.</strong> In 2020 the Council directed 10% of annual tax-stabilization revenue to the Providence Housing Trust, run by the Redevelopment Agency (Comprehensive Plan, p. 41).</li>
+          <li><strong>Code enforcement that funds repairs.</strong> In 2023 the city started a revolving loan fund, paid for by Housing Court fines, to fix code violations in properties whose owners show financial hardship (Comprehensive Plan, p. 41).</li>
+          <li><strong>A tax on unused property.</strong> Since 2018, the Real Estate Non-Utilization Tax charges 10% of assessed value on properties that are vacant, under continuous citation or not maintained (Task Force, p. 26).</li>
+          <li><strong>Registration of larger rental buildings.</strong> The Multi-Unit Dwelling Ordinance, passed in November 2024, requires owners of buildings with six or more units to register them and, if they live out of state, to name a local property manager (Task Force, p. 29).</li>
+          <li><strong>Housing Trust aimed lower.</strong> The Council lowered the income cutoff for Housing Trust rental housing from 120% to 80% of area median income (Task Force, p. 21).</li>
+          <li><strong>In progress:</strong> a Student Housing Overlay District with the Planning Department (Task Force, p. 28).</li>
+        </ul>
+        <p class="note">Sources: <a href="https://www.providenceri.gov/comp-plan/">Providence Comprehensive Plan</a> (adopted November 22, 2024), chapter 4; Providence City Council, 2025 <a href="https://council.providenceri.gov/housinghub/">Housing Crisis Task Force Report</a>.</p>
+      </div>
+
+      <h3 class="options-head">Options for the Council</h3>
+      <ol class="cards">
+        <li>
+          <h3>Cut the cost of building</h3>
+          <p>Work with the state to remove zoning and permitting rules that raise the cost of multifamily housing and slow its construction.</p>
+          <p class="card-note"><strong>Council Task Force:</strong> recommends fast-track permitting and lower fees for affordable projects, pre-approved building designs, and a "Bridge" tax stabilization agreement so delayed affordable projects are not taxed at full market rates (p. 16).</p>
+        </li>
+        <li>
+          <h3>Rent stabilization</h3>
+          <p>Pass a local ordinance that limits annual rent increases on existing units.</p>
+          <p class="card-note"><strong>Council Task Force:</strong> recommends the Council explore rent stabilization. Its suggested design caps yearly increases at the lower of a set percentage or inflation (CPI), keeps limits in place between tenants, exempts small landlords, allows capped pass-throughs for capital improvements, and requires 90 days' notice. It cites St. Paul, Mount Rainier (MD), Berkeley, Antioch (CA), Kingston (NY) and Portland (ME) (pp. 30–33).</p>
+        </li>
+        <li>
+          <h3>Convert vacant buildings</h3>
+          <p>Combine public funds and private investment to renovate the city's old industrial and vacant buildings into affordable housing.</p>
+          <p class="card-note"><strong>Council Task Force:</strong> recommends a public land bank to acquire and hold land for affordable housing (p. 17), a city-run developer of permanently affordable, mixed-income "social housing" (pp. 18–20), support for community land trusts (p. 23) and new revenue for the Housing Trust Fund (p. 21).</p>
+          <p class="card-note"><strong>Housing quality:</strong> almost 90% of Providence's housing is over 50 years old, and lead paint is a significant hazard for many families (Comprehensive Plan, p. 40). Renovation adds homes and improves the existing stock.</p>
+          <p class="card-note"><strong>Funding context:</strong> Rhode Island ranks 4th of 6 New England states in housing and homelessness spending per person. Connecticut invests five times as much and Massachusetts eight times as much. The state has relied on $332.2 million in federal recovery funds since 2021, and a housing bond goes to voters in November (HousingWorks RI, 2026 Housing Fact Book, opening letter and p. 3).</p>
+        </li>
+      </ol>
+
+      <div class="plan-fit" id="plan-fit">
+        <h3>How the options fit the city's plans</h3>
+        <p>Rhode Island's Comprehensive Planning Act requires local zoning to be consistent with the adopted comprehensive plan (R.I. Gen. Laws ch. 45-22.2). The <a href="https://www.providenceri.gov/comp-plan/">Providence Comprehensive Plan</a>'s housing goal is to "grow, improve, and preserve Providence's housing stock to expand affordable, accessible, healthy, and sustainable housing options for all residents" (p. 36). The City Council's 2025 <a href="https://council.providenceri.gov/housinghub/">Housing Crisis Task Force Report</a> goes further and sets out the Council's own agenda. The table compares each option with both.</p>
+        <table class="fit-table">
+          <thead>
+            <tr><th scope="col">Option</th><th scope="col">Comprehensive Plan (2024)</th><th scope="col">Council Task Force (2025)</th><th scope="col">Fit</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>1. Cut the cost of building</td>
+                <td>Allow accessory dwelling units and "missing middle" housing (H2.F, p. 42); streamline permitting for affordable and workforce housing (H2.N); clear tax-stabilization agreements (H2.S, p. 43); a pattern book of pre-approved designs (H4.F, p. 44); denser zoning along transit (H5.A, p. 45). Paired with inclusionary zoning (H2.M).</td>
+                <td>Fast-track permitting and lower fees for affordable projects; pre-approved designs; a "Bridge" tax stabilization agreement (p. 16). A strong inclusionary zoning ordinance above the state's 15% minimum (pp. 22–23).</td>
+                <td><span class="tag fit-strong">Strong</span></td></tr>
+            <tr><td>2. Rent stabilization</td>
+                <td>Not in the plan. The closest strategies are advocating for "stronger tenant protections" (H2.U), anti-displacement work (H2.R, H2.T, p. 43) and rent restrictions tied to city repair funds (H1.H, p. 42).</td>
+                <td>Recommends the Council "explore rent stabilization," with a CPI-linked cap, limits between tenants, small-landlord exemptions, capped capital pass-throughs and 90 days' notice (pp. 30–33).</td>
+                <td><span class="tag fit-mixed">Task Force only</span></td></tr>
+            <tr><td>3. Convert vacant buildings</td>
+                <td>Redevelopment Agency land banking (H1.E); vacant-lot enforcement (H1.F); buying and deed-restricting lower-rent buildings (H1.G); reuse of mills and offices (H2.D); rehab of blighted multifamily houses (H2.H, all p. 42). Warns that conversions are hard, citing the stalled "Superman Building" (p. 39).</td>
+                <td>A public land bank (p. 17); a city-run social housing developer (pp. 18–20); community land trusts (p. 23); more Housing Trust funding (p. 21); a public list of city-owned sites for shelter and housing (p. 41).</td>
+                <td><span class="tag fit-strong">Strong</span></td></tr>
+          </tbody>
+        </table>
+        <p class="note">Option 2 has the backing of the Council's own Task Force but is not in the Comprehensive Plan the Council adopted in 2024. A rent ordinance is not a zoning measure, so the state consistency rule may not apply to it directly, but it would go beyond the city's adopted plan. The Task Force also recommends tools outside these three options, including a citywide rental registry, a ban on rent-setting algorithms, a vacancy tax on habitable empty homes and a tenant right of first refusal when buildings are sold (pp. 26–35).</p>
+      </div>
+
+      <div class="funding" id="funding">
+        <h3>Funding tools for Option 3</h3>
+        <table>
+          <thead>
+            <tr><th scope="col">Tool</th><th scope="col">Size</th><th scope="col">Notes</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Providence Housing Trust (run by the Redevelopment Agency)</td><td>10% of annual tax-stabilization revenue; first bond of $24.75M closed in 2021</td><td>Gap financing, acquisition and rehab. Also funded with federal recovery funds. Expected to produce close to 1,000 new homes by 2025.</td></tr>
+            <tr><td>Community Development Block Grant (CDBG)</td><td>About $5M a year</td><td>Federal grant for housing rehab and construction for low- and moderate-income residents. Declining in recent years.</td></tr>
+            <tr><td>HOME Investment Partnerships</td><td>About $1.5M a year</td><td>Federal grant; also declining.</td></tr>
+            <tr><td>Federal Low-Income Housing Tax Credit (LIHTC)</td><td>About $3M a year in "9%" credits statewide</td><td>The largest source for affordable housing in Rhode Island. Credits attract private investment.</td></tr>
+            <tr><td>State Low-Income Housing Tax Credit</td><td>Up to $30M a year</td><td>Pilot started by the state in 2023.</td></tr>
+            <tr><td>Rehabilitation revolving loan fund</td><td>Funded by Housing Court fines</td><td>Started in 2023 for code repairs in properties whose owners show financial hardship.</td></tr>
+          </tbody>
+        </table>
+        <p class="note">Source: <a href="https://www.providenceri.gov/comp-plan/">Providence Comprehensive Plan</a>, pp. 40–41. The plan was written before 2025, so whether the Housing Trust reached about 1,000 homes by 2025 should be checked with the Redevelopment Agency.</p>
+      </div>
+
+      <a class="map-cta" href="property-map.html">
+        <span class="map-cta-kicker">Full-screen map</span>
+        <strong>Where could Option 3 happen?</strong>
+        <span>The Council's Task Force asked the city to keep a public list of city-owned sites for housing and shelter (p. 41). This map is a start: every parcel owned by the City, the Redevelopment Agency, the Public Buildings Authority and the Housing Authority, plus 722 vacant buildings. Each category can be shown or hidden. →</span>
+      </a>
+    </section>
+
+    <section id="criteria">
+      <h2><span class="num">4</span> Criteria for judging them</h2>
+      <ul class="criteria">
+        <li><strong>Reduce rent burden.</strong> Minimize the number of renter households paying 30% or more of income on housing.</li>
+        <li><strong>Expand supply.</strong> Maximize the number of high-quality affordable units available.</li>
+        <li><strong>Efficiency.</strong> Minimize the regulatory costs and delays that raise the cost of building.</li>
+        <li><strong>Economies of scale.</strong> Favor approaches whose cost per unit falls as they grow.</li>
+        <li><strong>Equity.</strong> Prioritize benefits for the lowest-income renters and promote inclusive prosperity.</li>
+        <li><strong>Consistency with city plans.</strong> Favor options the city's adopted Comprehensive Plan already supports. Zoning changes must be consistent with the plan under state law, and options the plan does not mention lack its backing even when they are not zoning measures. The Council's 2025 Task Force report shows which options the Council itself has backed (see <a href="#plan-fit">how the options fit</a>).</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <p>Individual policy analysis for MPA 2479. Not affiliated with or endorsed by the Providence City Council, the City of Providence or the State of Rhode Island. Banner photo: downtown Providence from the Providence River, by <a href="https://unsplash.com/photos/a-large-body-of-water-with-a-city-in-the-background-DehbZEShBcc">Mohammed Shonar</a>, used under the <a href="https://unsplash.com/license">Unsplash License</a> (cropped). Rhode Island coat of arms: public domain, via Wikimedia Commons. Code and data: <a href="https://github.com/political-economy-analysis/housingpolicy">github.com/political-economy-analysis/housingpolicy</a></p>
+    </div>
+  </footer>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js"></script>
+  <script src="data/neighborhoods.js"></script>
+  <script src="map.js"></script>
+</body>
+</html>

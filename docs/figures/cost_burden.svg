@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 480" role="img" aria-labelledby="fig-title fig-desc">
+<title id="fig-title">Share of renter households that are cost burdened, 2019-2024</title>
+<desc id="fig-desc">Line chart. Providence city rose from 46.0% in 2019 to 53.4% in 2024; the Providence-Warwick metro area rose from 48.1% to 52.6%.</desc>
+<rect width="760" height="480" fill="#ffffff"/>
+<text x="80" y="34" font-family="Open Sans, Helvetica, Arial, sans-serif" font-size="19" font-weight="bold" fill="#3655AB">More than half of Providence renters are now cost burdened</text>
+<text x="80" y="58" font-family="Open Sans, Helvetica, Arial, sans-serif" font-size="14" fill="#555">Share of renter households paying 30% or more of income on rent and utilities</text>
+<line x1="80" y1="385.0" x2="550" y2="385.0" stroke="#e3e3e3" stroke-width="1"/>
+<text x="70" y="389.0" font-family="Open Sans, Helvetica, Arial, sans-serif" font-size="13" fill="#555" text-anchor="end">35%</text>
+<line x1="80" y1="326.0" x2="550" y2="326.0" stroke="#e3e3e3" stroke-width="1"/>
+<text x="70" y="330.0" font-family="Open Sans, Helvetica, Arial, sans-serif" font-size="13" fill="#555" text-anchor="end">40%</text>
+<line x1="80" y1="267.0" x2="550" y2="267.0" stroke="#e3e3e3" stroke-width="1"/>
+<text x="70" y="271.0" font-family="Open Sans, Helvetica, Arial, sans-serif" font-size="13" fill="#555" text-anchor="end">45%</text>
+<line x1="80" y1="208.0" x2="550" y2="208.0" stroke="#e3e3e3" stroke-width="1"/>
+<text x="70" y="212.0" font-family="Open Sans, Helvetica, Arial, sans-serif" font-size="13" fill="#555" text-anchor="end">50%</text>
+<line x1="80" y1="149.0" x2="550" y2="149.0" stroke="#e3e3e3" stroke-width="1"/>
+<text x="70" y="153.0" font-family="Open Sans, Helvetica, Arial, sans-serif" font-size="13" fill="#555" text-anchor="end">55%</text>
+<line x1="80" y1="90.0" x2="550" y2="90.0" stroke="#e3e3e3" stroke-width="1"/>
+<text x="70" y="94.0" font-family="Open Sans, Helvetica, Arial, sans-serif" font-size="13" fill="#555" text-anchor="end">60%</text>
+<line x1="80" y1="385" x2="550" y2="385" stroke="#888"/>
+<text x="80.0" y="407" font-family="Open Sans, Helvetica, Arial, sans-serif" font-size="13" fill="#555" text-anchor="middle">2019</text>
+<text x="174.0" y="407" font-family="Open Sans, Helvetica, Arial, sans-serif" font-size="13" fill="#555" text-anchor="middle">2020*</text>
+<text x="268.0" y="407" font-family="Open Sans, Helvetica, Arial, sans-serif" font-size="13" fill="#555" text-anchor="middle">2021</text>
+<text x="362.0" y="407" font-family="Open Sans, Helvetica, Arial, sans-serif" font-size="13" fill="#555" text-anchor="middle">2022</text>
+<text x="456.0" y="407" font-family="Open Sans, Helvetica, Arial, sans-serif" font-size="13" fill="#555" text-anchor="middle">2023</text>
+<text x="550.0" y="407" font-family="Open Sans, Helvetica, Arial, sans-serif" font-size="13" fill="#555" text-anchor="middle">2024</text>
+<text x="315.0" y="431" font-family="Open Sans, Helvetica, Arial, sans-serif" font-size="13" fill="#333" text-anchor="middle">Year</text>
+<text transform="translate(22 237.5) rotate(-90)" font-family="Open Sans, Helvetica, Arial, sans-serif" font-size="13" fill="#333" text-anchor="middle">Renter households cost burdened (%)</text>
+<line x1="80.0" y1="255.2" x2="268.0" y2="290.6" stroke="#3655AB" stroke-width="1.5" stroke-dasharray="2 4" opacity="0.7"/>
+<polyline points="268.0,290.6 362.0,213.9 456.0,212.7 550.0,167.9" fill="none" stroke="#3655AB" stroke-width="3"/>
+<circle cx="80.0" cy="255.2" r="4.5" fill="#3655AB"><title>Providence city, 2019: 46.0%</title></circle>
+<circle cx="268.0" cy="290.6" r="4.5" fill="#3655AB"><title>Providence city, 2021: 43.0%</title></circle>
+<circle cx="362.0" cy="213.9" r="4.5" fill="#3655AB"><title>Providence city, 2022: 49.5%</title></circle>
+<circle cx="456.0" cy="212.7" r="4.5" fill="#3655AB"><title>Providence city, 2023: 49.6%</title></circle>
+<circle cx="550.0" cy="167.9" r="4.5" fill="#3655AB"><title>Providence city, 2024: 53.4%</title></circle>
+<text x="560.0" y="143.9" font-family="Open Sans, Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#3655AB">Providence city<tspan x="560.0" dy="16">53.4%</tspan></text>
+<line x1="80.0" y1="230.4" x2="268.0" y2="217.4" stroke="#CB9A18" stroke-width="1.5" stroke-dasharray="2 4" opacity="0.7"/>
+<polyline points="268.0,217.4 362.0,224.5 456.0,209.2 550.0,177.3" fill="none" stroke="#CB9A18" stroke-width="3" stroke-dasharray="6 4"/>
+<circle cx="80.0" cy="230.4" r="4.5" fill="#CB9A18"><title>Providence-Warwick metro area, 2019: 48.1%</title></circle>
+<circle cx="268.0" cy="217.4" r="4.5" fill="#CB9A18"><title>Providence-Warwick metro area, 2021: 49.2%</title></circle>
+<circle cx="362.0" cy="224.5" r="4.5" fill="#CB9A18"><title>Providence-Warwick metro area, 2022: 48.6%</title></circle>
+<circle cx="456.0" cy="209.2" r="4.5" fill="#CB9A18"><title>Providence-Warwick metro area, 2023: 49.9%</title></circle>
+<circle cx="550.0" cy="177.3" r="4.5" fill="#CB9A18"><title>Providence-Warwick metro area, 2024: 52.6%</title></circle>
+<text x="560.0" y="193.3" font-family="Open Sans, Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#8A6408">Providence-Warwick<tspan x="560.0" dy="16">metro area: 52.6%</tspan></text>
+<text x="80" y="456" font-family="Open Sans, Helvetica, Arial, sans-serif" font-size="11.5" fill="#666">Source: U.S. Census Bureau, American Community Survey 1-year estimates, table B25070 (retrieved October 14, 2026).</text>
+<text x="80" y="472" font-family="Open Sans, Helvetica, Arial, sans-serif" font-size="11.5" fill="#666">*No 1-year ACS release for 2020. Excludes households whose rent share could not be computed.</text>
+</svg>
