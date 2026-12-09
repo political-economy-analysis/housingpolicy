@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Open+Sans:wght@400;600;700;800&display=swap">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.css">
-  <link rel="stylesheet" href="style.css?v=20261209i">
+  <link rel="stylesheet" href="style.css?v=20261209j">
 </head>
 <body>
   <header class="masthead">
@@ -55,7 +55,7 @@
       <p class="stats-src">Source: <a href="https://www.housingworksri.org/research-policy/publications-reports/fact-books">HousingWorks RI, 2026 Housing Fact Book</a>, Providence profile, p. 64.</p>
 
       <p>The gap is widest for renters. The average two-bedroom in Providence rents for <strong>$2,396 a month</strong> including utilities. A renter household earning the county's median renter income can spend about $1,219 a month without being cost burdened, roughly half that rent. Even a worker earning the county's average private-sector wage falls short.</p>
-      <figure class="wide">
+      <figure class="bleed">
         <img src="figures/affordability_gap.svg?v=20261209r" alt="Bar chart. The average two-bedroom rent in Providence is $2,396 a month. At 30% of income, a household earning the average private-sector wage can pay $1,751, the median renter household $1,219, and one full-time minimum-wage worker $731.">
         <figcaption>Figure 1. Made by <code>make_affordability_figure.py</code> from <code>hfb2026_providence.csv</code>, figures transcribed from the 2026 Housing Fact Book, p. 64. The rents come from CoStar data on large, professionally managed buildings, which tend to be newer and pricier than the city's many two- to five-family houses, so the gap for a typical rental is probably somewhat smaller than shown. Wage and renter income are for Providence County, not the city alone.</figcaption>
       </figure>
@@ -82,7 +82,7 @@
       <p class="takeaway">Cost burden fell through the 2010s and has climbed since 2021, as rent outran renter incomes.</p>
       <p>The main source is the U.S. Census Bureau's <a href="https://www.census.gov/data/developers/data-sets/acs-1year.html">American Community Survey (ACS) 1-year estimates</a>, table B25070 (gross rent as a percentage of household income), for Providence city and the Providence-Warwick metro area. Figure 2 covers 2019 and 2021–2024; Figure 3 extends Providence back to 2010 and forward to 2025. A household is <em>cost burdened</em> if it pays 30% or more of its income on rent and utilities, and <em>severely</em> burdened at 50% or more.</p>
 
-      <figure class="wide">
+      <figure class="bleed">
         <img src="figures/cost_burden.svg?v=20261209r" alt="Line chart of the share of renter households that are cost burdened, 2019 to 2024. Providence city fell from 46.0% in 2019 to 43.0% in 2021, then rose to 53.4% in 2024. The Providence-Warwick metro area rose from 48.1% to 52.6%.">
         <figcaption>Figure 2. Made by <code>make_figure.py</code> from <code>acs_rent_burden_providence.csv</code>. The ACS did not publish 1-year estimates for 2020.</figcaption>
       </figure>
@@ -90,7 +90,7 @@
 
       <h3>Fifteen years of cost burden</h3>
       <p>Extending the same Census table back to 2010 puts the recent rise in context. In the early 2010s, after the recession, 52% to 58% of Providence renter households were cost burdened, about 18,000 to 22,000 households, and roughly 30% were <em>severely</em> burdened. Both shares fell through the late 2010s: the burdened share reached a low of 43% in 2021, and the severe share dipped to about 22% to 23% between 2018 and 2023. Since then they have climbed back to early-2010s levels: <strong>53.4% in 2024 and 59.1% in 2025</strong>. Median gross rent nearly doubled over the period, from $889 in 2010 to $1,724 in 2025, before adjusting for inflation.</p>
-      <figure class="wide">
+      <figure class="bleed">
         <object data="figures/burden_trend.svg?v=20261209r" type="image/svg+xml" aria-label="Line chart of Providence renter households paying 30% or more, and 50% or more, of income on rent, 2010 to 2025, with margins of error. Both counts fell from the early 2010s to a low around 2018 to 2021, then rose again. In 2025, 19,555 households (59.1%) were cost burdened and 9,050 (27.3%) severely burdened." style="width:100%;display:block"><img src="figures/burden_trend.svg?v=20261209r" alt="Line chart of cost-burdened and severely burdened Providence renter households, 2010 to 2025."></object>
         <figcaption>Figure 3. Made by <code>make_burden_trend_figure.py</code> from <code>acs_rent_burden_providence.csv</code>. Hover a point for its count, margin of error and share. Shaded bands are 90% margins of error.</figcaption>
       </figure>
@@ -124,7 +124,7 @@
 
       <h3>Have renters' incomes kept up with rent?</h3>
       <p>The Census survey also reports the median income of renter households, so rent and renter income can be compared year by year after inflation. The answer depends on the period. <strong>From 2010 to 2019, rent barely moved</strong> (up 1.6% after inflation) while the median renter household's income rose 28%, which is why cost burden fell through the 2010s. <strong>From 2021 to 2025, rent rose 19% after inflation while median renter income fell 6%</strong>, from $54,395 to $51,152 in 2025 dollars. Over the same years, the median owner household's income rose 19%. The median rent took 26.8% of the median renter's income in 2021 and 35.3% in 2025.</p>
-      <figure class="wide">
+      <figure class="bleed">
         <object data="figures/income_vs_rent.svg?v=20261209r" type="image/svg+xml" aria-label="Line chart of median rent and median renter household income in Providence after inflation, indexed to 2010 equals 100. Rent stayed near 100 through 2019, then rose to 131 in 2025. Median renter income rose to about 155 in 2021 to 2023, then slipped to 145 in 2025." style="width:100%;display:block"><img src="figures/income_vs_rent.svg?v=20261209r" alt="Line chart of median rent and median renter income in Providence after inflation, 2010 to 2025."></object>
         <figcaption>Figure 4. Made by <code>make_income_rent_figure.py</code> from <code>acs_income_rent_providence.csv</code> (built by <code>fetch_acs_income.py</code>). Dollar values are converted to 2025 dollars with the BLS consumer price index (CPI-U); hover a point for its dollar value.</figcaption>
       </figure>
@@ -160,7 +160,7 @@
       <p>The city's 2026 property tax roll records every parcel's assessed value, building type and whether the owner lives there. Matching each residential parcel to its neighborhood shows where rental housing is concentrated. In five neighborhoods (Smith Hill, Federal Hill, Downtown, Fox Point and Olneyville), more than half of residential parcels are not owner-occupied. In Blackstone it is under one in five. Hover over a neighborhood for its numbers, and use the menu to change what the shading shows.</p>
       <p>The city's <a href="https://www.providenceri.gov/comp-plan/">Providence Comprehensive Plan</a> offers one reason for the pattern near the universities. It notes that some landlords rent to students by the bedroom rather than to families, and that growing enrollment keeps raising demand for off-campus rentals (pp. 39–40). It calls on colleges and universities to plan more on-campus housing (strategy H2.Q). Fox Point's high share of non-owner-occupied homes fits that account, but this map cannot show who the tenants are.</p>
       <p>The Council's 2025 <a href="https://council.providenceri.gov/housinghub/">Housing Crisis Task Force Report</a> names investor ownership near Providence College in particular. In the 02908 ZIP code, it reports, nine investment firms own at least 258 properties (p. 26). The Council and the Planning Department are preparing a Student Housing Overlay District to steer student housing toward areas next to campuses (p. 28). On the map, Smith Hill is well above the median neighborhood's 38.8% of homes not owner-occupied, at 58.9%. Wanskuck is somewhat above it at 42.8%, and Elmhurst, also named in the report, is below it at 34.1%. Investor ownership near campus may not show up as a high neighborhood-wide share.</p>
-      <figure class="mapfig wide">
+      <figure class="mapfig bleed">
         <div id="nbmap" role="region" aria-label="Interactive map of Providence neighborhoods"></div>
         <figcaption>Figure 5. Residential parcels by neighborhood, Providence, fiscal year 2026. Source: City of Providence 2026 Property Tax Roll (published October 20, 2026; retrieved December 2, 2026) and City of Providence GIS neighborhood boundaries (retrieved December 2, 2026). Made by <code>make_neighborhood_map.py</code>; the numbers are in <code>providence_neighborhood_stats_2026.csv</code>. "Not owner-occupied" means the parcel does not get the owner-occupied tax rate. It is a proxy for rental property, not a count of rented units.</figcaption>
       </figure>
@@ -266,7 +266,7 @@
         </li>
       </ol>
 
-      <div class="previews wide" aria-label="Try Option 3">
+      <div class="previews bleed" aria-label="Try Option 3">
         <a class="preview" href="property-map.html">
           <img src="img/map-preview.svg?v=20261209i" alt="Outline of Providence's 25 neighborhoods with a red dot for each of the city's 722 vacant properties">
           <span class="preview-body">
@@ -436,7 +436,7 @@
       <h2><span class="num">6</span> Confronting the trade-offs</h2>
       <p class="takeaway">No option wins everywhere, but Options 1 and 3 together cover all six criteria.</p>
       <p>The six criteria count equally. The ratings are compared side by side, not added into a score: the question is which option does well where it matters and whose weak spots another option can cover.</p>
-      <div class="table-scroll wide">
+      <div class="table-scroll bleed">
       <table class="matrix">
         <thead>
           <tr><th scope="col">Option</th><th scope="col">Reduce burden</th><th scope="col">Expand supply</th><th scope="col">Efficiency</th><th scope="col">Economies of scale</th><th scope="col">Equity</th><th scope="col">City plans</th></tr>

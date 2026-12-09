@@ -97,8 +97,9 @@ a:hover { color: var(--seal-red); }
   display: flex;
   flex-wrap: wrap;
   gap: 8px 20px;
-  padding-top: 12px;
-  padding-bottom: 12px;
+  padding-top: 16px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--line);
   font-size: 15px;
 }
 .toc a { text-decoration: none; font-weight: 600; }
@@ -151,7 +152,7 @@ th { font-weight: 700; color: var(--navy); border-bottom: 2px solid var(--navy);
 
 code { font-size: 0.9em; }
 
-footer { margin-top: 0; padding: 24px 0; border-top: 1px solid var(--line); font-size: 14px; color: var(--muted); }
+footer { margin-top: 48px; padding: 24px 0; border-top: 1px solid var(--line); font-size: 14px; color: var(--muted); }
 
 /* Neighborhood map */
 .mapfig { padding: 0; }
@@ -347,19 +348,20 @@ h2 { font-weight: 700; letter-spacing: -.01em; }
   -webkit-backdrop-filter: saturate(1.4) blur(8px); backdrop-filter: saturate(1.4) blur(8px);
   border-bottom: 1px solid var(--line);
 }
-.toc a { color: var(--muted); border-bottom: 2px solid transparent; transition: color .15s, border-color .15s; }
-.toc a:hover { color: var(--navy); }
-.toc a.active { color: var(--ink); border-bottom-color: var(--gold); }
-.toc a.toc-map { color: var(--navy); border-bottom: 1px solid var(--sky); }
+.toc-bar .toc a { color: var(--muted); border-bottom: 2px solid transparent; transition: color .15s, border-color .15s; }
+.toc-bar .toc a:hover { color: var(--navy); }
+.toc-bar .toc a.active { color: var(--ink); border-bottom-color: var(--gold); }
+.toc-bar .toc a.toc-map { color: var(--navy); border-bottom: 1px solid var(--sky); }
 .progress { height: 3px; background: transparent; }
 .progress span { display: block; height: 100%; width: 0; background: var(--gold); }
 /* One line: wider than the text column, and scrolls sideways when it cannot fit */
-.toc-bar .toc { max-width: 1012px; flex-wrap: nowrap; overflow-x: auto; white-space: nowrap; scrollbar-width: none; gap: 18px; font-size: 14px; padding-top: 10px; padding-bottom: 10px; }
+.toc-bar .toc { max-width: 1012px; flex-wrap: nowrap; overflow-x: auto; white-space: nowrap; scrollbar-width: none; gap: 18px; font-size: 14px; padding-top: 10px; padding-bottom: 10px; border-bottom: 0; }
 .toc-bar .toc::-webkit-scrollbar { display: none; }
 @media (max-width: 1040px) { .toc-map { margin-left: 0; } }
 #plan-fit, #funding, #state-laws { scroll-margin-top: 72px; }
 
 /* Full-width bands, one per section */
+main:has(> .band) + footer { margin-top: 0; }
 .band { padding: 56px 0 40px; }
 .band-tint { background: var(--tint); }
 .band-paper { background: #fff; }
@@ -383,7 +385,7 @@ h2 { font-weight: 700; letter-spacing: -.01em; }
 .band-dark .barriers td:first-child { color: #fff; }
 
 /* Figures and the comparison table run wider than the text */
-.wide {
+.bleed {
   --wide: min(980px, calc(100vw - 32px));
   width: var(--wide);
   max-width: none;
