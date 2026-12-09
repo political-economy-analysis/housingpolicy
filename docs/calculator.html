@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vacancy Tax Calculator: Providence Rental Market</title>
+  <meta name="description" content="Calculator: how far could a vacancy tax and city partnerships with owners of vacant buildings cut the number of cost-burdened Providence renter households?">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Open+Sans:wght@400;600;700;800&display=swap">
+  <link rel="stylesheet" href="style.css?v=20261209e">
+  <link rel="stylesheet" href="calculator.css?v=20261209e">
+</head>
+<body>
+  <header class="masthead">
+    <div class="wrap masthead-inner">
+      <div class="masthead-text">
+        <p class="eyebrow">Providence Rental Market · Option 3: Vacancy tax and owner partnerships</p>
+        <h1>Vacancy tax calculator</h1>
+        <p class="lede">How far could a tax on vacant property, and partnerships with the owners of those buildings, cut the number of Providence renter households paying 30% or more of their income on housing?</p>
+        <p class="byline">Alexander McAllister · Independent student analysis · Updated December 2026</p>
+      </div>
+      <img class="crest" src="img/ri-coat-of-arms.png" alt="Coat of arms of the State of Rhode Island">
+    </div>
+    <p class="photo-credit">Photo: <a href="https://unsplash.com/photos/a-large-body-of-water-with-a-city-in-the-background-DehbZEShBcc">Mohammed Shonar</a> on <a href="https://unsplash.com/license">Unsplash</a></p>
+  </header>
+
+  <nav class="toc wrap" aria-label="Pages">
+    <a href="index.html">← Project page</a>
+    <a href="index.html#alternatives">Policy alternatives</a>
+    <a href="#data-notes">About the data</a>
+    <a class="toc-map" href="property-map.html">Public land map ↗</a>
+  </nav>
+
+  <main class="wrap">
+    <section>
+      <div class="calc-intro">
+        <p>Option 3 pairs a vacancy tax with city partnerships that help owners turn vacant units into affordable housing: renovation agreements, joint ownership, a tax waiver for owners who convert, and sale to a land bank. The Council's 2025 Housing Crisis Task Force recommends the tax and says its revenue could go to affordable housing (pp. 26–27). This calculator follows the money through three channels:</p>
+      </div>
+      <div class="flow" aria-label="How the vacancy tax works">
+        <div class="flow-step"><b>1. Tax vacant property</b><span>Owners pay a yearly share of assessed value while a property sits empty</span></div>
+        <div class="flow-arrow" aria-hidden="true">→</div>
+        <div class="flow-step"><b>2. Owners respond</b><span>Some rent their empty homes at market rent. Those homes add supply and stop paying the tax</span></div>
+        <div class="flow-arrow" aria-hidden="true">→</div>
+        <div class="flow-step"><b>3. Partner with owners</b><span>The revenue pays the city's share of renovation agreements and joint ownership deals that bring vacant homes back as affordable units, plus rent subsidies in the meantime</span></div>
+      </div>
+      <p class="note">A vacancy tax that raises little because owners filled their homes is working. The calculator reports both the homes returned and the households helped with the money. Every input is illustrative; change them to test the option.</p>
+
+      <div class="calc-panel" id="calculator">
+        <div class="calc-row">
+          <section class="calc-sec">
+            <h2>Step 1: The tax raises money</h2>
+            <div class="calc">
+              <label for="vtRate">Tax rate per year (% of assessed value)</label>
+              <input id="vtRate" type="number" min="0" step="0.5" value="2">
+              <div class="presets wide" aria-label="Rate presets">
+                <button type="button" data-rate="0.5">0.5%</button>
+                <button type="button" data-rate="2">2%</button>
+                <button type="button" data-rate="3">3% (Vancouver)</button>
+                <button type="button" data-rate="5">5% (Washington, D.C.)</button>
+                <button type="button" data-rate="10">10% (Non-Utilization Tax)</button>
+              </div>
+              <label for="vtScope">Applies to</label>
+              <select id="vtScope">
+                <option value="res" selected>Vacant homes only</option>
+                <option value="all">All taxable vacant property</option>
+              </select>
+              <label for="vtCollect">Share of the tax actually collected (%)</label>
+              <input id="vtCollect" type="number" min="0" max="100" step="5" value="100">
+            </div>
+            <div id="vtOut" class="calc-out"></div>
+            <p class="fine">Providence already has a Real Estate Non-Utilization Tax: 10% of assessed value on property that is vacant, under continuous citation or not maintained (Task Force, p. 26). Use the 10% preset and the collection rate to ask what full enforcement of the existing tax would raise. Vancouver's Empty Homes Tax is 3% of assessed value for homes empty more than six months a year; Washington, D.C. taxes vacant property at $5 per $100 of value (Task Force, p. 27).</p>
+          </section>
+
+          <section class="calc-sec">
+            <h2>Step 2: Owners respond</h2>
+            <div class="calc">
+              <label for="ownTake">Share of vacant homes owners rent out at market rent (%)</label>
+              <input id="ownTake" type="number" min="0" max="100" step="5" value="25">
+            </div>
+            <div id="ownOut" class="calc-out"></div>
+            <p class="fine">Returned homes rent at market rates, so they are not counted as lifting anyone out of cost burden. More supply can ease rents, but about 1,000 homes is roughly 2% of the city's 43,560 renter households (ACS 2024), too small to estimate a citywide rent effect with any confidence.</p>
+          </section>
+
+          <section class="calc-sec">
+            <h2>Step 3: Partner with owners and spend the revenue</h2>
+            <div class="calc">
+              <label for="hhType">Households to help</label>
+              <select id="hhType">
+                <option value="minwage">Minimum-wage worker</option>
+                <option value="renter" selected>Median renter</option>
+                <option value="private">Private-sector wage</option>
+                <option value="custom">Custom income</option>
+              </select>
+              <label for="income">Household income ($ per year)</label>
+              <input id="income" type="number" min="0" step="1000" value="48760">
+              <label for="rentType">Rent they pay now</label>
+              <select id="rentType">
+                <option value="avg2br" selected>Avg. 2-bed, $2,396</option>
+                <option value="acsMedian">ACS median, $1,429</option>
+                <option value="custom">Custom rent</option>
+              </select>
+              <label for="rent">Monthly rent with utilities ($)</label>
+              <input id="rent" type="number" min="0" step="50" value="2396">
+              <label for="subShare">Share of revenue for rent subsidies (%; the rest pays for partnerships)</label>
+              <input id="subShare" type="number" min="0" max="100" step="10" value="50">
+              <label for="rehab">Renovation cost per home ($)</label>
+              <input id="rehab" type="number" min="0" step="5000" value="100000">
+              <label for="cityShare">City's share of each renovation (%; the owner pays the rest)</label>
+              <input id="cityShare" type="number" min="1" max="100" step="5" value="50">
+              <label for="covenant">Years a converted home must stay affordable</label>
+              <input id="covenant" type="number" min="1" step="1" value="30">
+            </div>
+            <div id="useOut" class="calc-out"></div>
+            <p class="fine">Incomes are 30% payments from the HousingWorks RI 2026 Housing Fact Book (p. 64), for Providence County: $731, $1,219 and $1,751 a month. The $2,396 rent comes from large, professionally managed buildings and runs high for a typical Providence rental; the ACS median ($1,429, 2024) covers all rentals. The subsidy needed depends heavily on which you pick. In a renovation agreement or joint ownership deal, the city pays its share of the rehab cost and the owner pays the rest; in exchange, the home rents at 30% of the target income for the years set. At 100% the city pays for everything, as in a sale to the land bank. Owners in an agreement stop paying the vacancy tax. $100,000 is a placeholder, not a local estimate.</p>
+          </section>
+        </div>
+
+        <section class="calc-sec">
+          <h2>Effect on rent burden</h2>
+          <div class="calc" style="max-width: 420px">
+            <label for="years">Years to project (up to 30)</label>
+            <input id="years" type="number" min="1" max="30" step="1" value="10">
+          </div>
+          <p id="resHeadline" class="bal-headline"></p>
+          <div id="resOut" class="calc-out" style="max-width: 560px"></div>
+          <table id="yearTable" class="year-table"></table>
+          <p class="fine">Baseline: 22,192 of 41,582 Providence renter households (53.4%) paid 30% or more of income on rent and utilities in 2024 (ACS 1-year, table B25070; households whose rent share could not be computed are left out). Each subsidized household and each home converted through a partnership is assumed to go to a cost-burdened household at the chosen income. Conversion takes a year, and owners in a partnership stop paying the vacancy tax. Revenue falls as vacant homes fill.</p>
+        </section>
+      </div>
+    </section>
+
+    <section id="data-notes">
+      <h2>About the data</h2>
+      <p>Vacant properties come from the City of Providence GIS <em>Vacant_Properties_Layer</em> (last updated August 2023), matched to assessed values on the 2026 Property Tax Roll by <code>make_property_map.py</code>. The list is three years older than the values, so some properties have since been filled and others have become vacant. Which properties the calculator taxes:</p>
+      <ul id="dataNotes" class="data-notes"></ul>
+      <p class="note">Sources: Providence City Council, 2025 <a href="https://council.providenceri.gov/housinghub/">Housing Crisis Task Force Report</a>; <a href="https://www.housingworksri.org/research-policy/publications-reports/fact-books">HousingWorks RI, 2026 Housing Fact Book</a>, p. 64; U.S. Census Bureau, ACS 1-year 2024, table B25070; City of Providence 2026 Property Tax Roll and GIS.</p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <p>Individual policy analysis for MPA 2479. Not affiliated with or endorsed by the Providence City Council, the City of Providence or the State of Rhode Island. Banner photo: downtown Providence from the Providence River, by <a href="https://unsplash.com/photos/a-large-body-of-water-with-a-city-in-the-background-DehbZEShBcc">Mohammed Shonar</a>, used under the <a href="https://unsplash.com/license">Unsplash License</a> (cropped). Rhode Island coat of arms: public domain, via Wikimedia Commons. Code and data: <a href="https://github.com/political-economy-analysis/housingpolicy">github.com/political-economy-analysis/housingpolicy</a></p>
+    </div>
+  </footer>
+  <script src="data/property_layers.js?v=20261209"></script>
+  <script src="calculator.js?v=20261209d"></script>
+</body>
+</html>

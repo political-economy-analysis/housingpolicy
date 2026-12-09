@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Open+Sans:wght@400;600;700;800&display=swap">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.css">
-  <link rel="stylesheet" href="property-map.css">
+  <link rel="stylesheet" href="property-map.css?v=20261209">
 </head>
 <body>
   <header class="pm-top">
@@ -58,7 +58,17 @@
         </select>
         <div id="shadeLegend" class="pm-legend"></div>
         <label class="pm-check"><input type="checkbox" id="hoodLabels" checked> Neighborhood names</label>
-        <label class="pm-check"><input type="checkbox" id="basemap" checked> Street map underneath</label>
+        <label class="pm-select-label" for="basemap">Base map</label>
+        <select id="basemap">
+          <option value="clean" selected>Clean: Providence focus</option>
+          <option value="gray">Light gray (Esri)</option>
+          <option value="positron">Light, minimal (CARTO Positron)</option>
+          <option value="voyager">Streets, soft color (CARTO Voyager)</option>
+          <option value="osm">Streets, detailed (OpenStreetMap)</option>
+          <option value="satellite">Satellite (Esri imagery)</option>
+          <option value="dark">Dark (CARTO Dark Matter)</option>
+          <option value="none">None</option>
+        </select>
       </section>
 
       <section class="pm-about">
@@ -85,6 +95,7 @@
   <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js"></script>
   <script src="data/neighborhoods.js"></script>
   <script src="data/property_layers.js"></script>
-  <script src="property-map.js"></script>
+  <script src="data/basemap.js?v=20261209"></script>
+  <script src="property-map.js?v=20261209"></script>
 </body>
 </html>

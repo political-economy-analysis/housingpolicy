@@ -75,7 +75,7 @@ body {
 .sw.dot.small { width: 10px; height: 10px; margin: 0 3px; border: 1.5px solid #fff; box-shadow: 0 0 0 1px #272727; }
 .pm-fine { margin: 6px 0 0; font-size: 12px; color: var(--muted); line-height: 1.4; }
 .pm-select-label { display: block; font-weight: 600; margin-bottom: 4px; }
-#shade { width: 100%; font: inherit; padding: 6px; border: 1px solid var(--line); border-radius: 6px; margin-bottom: 8px; }
+#shade, #basemap { width: 100%; font: inherit; padding: 6px; border: 1px solid var(--line); border-radius: 6px; margin-bottom: 8px; }
 .pm-legend div { display: flex; align-items: center; gap: 8px; font-size: 12px; margin: 2px 0; }
 .pm-legend i { width: 18px; height: 11px; border-radius: 2px; flex: none; }
 .pm-legend:empty { display: none; }
@@ -138,3 +138,11 @@ body {
 .pm-title h1, .pm-panel h2, .pm-card h3, .pm-actions button, .pm-toggle {
   font-family: "Montserrat", "Open Sans", Arial, sans-serif;
 }
+
+/* Base map choices: labels stay readable on dark backgrounds; the clean map shows water as the background */
+#pmap[data-base="satellite"] .hood-label, #pmap[data-base="dark"] .hood-label { color: #fff; text-shadow: 0 0 3px #000, 0 0 3px #000; }
+#pmap[data-base="clean"] { background: #9EC5E6; }
+.leaflet-tooltip.town-label, .leaflet-tooltip.water-label { background: none; border: none; box-shadow: none; padding: 0; }
+.leaflet-tooltip.town-label::before, .leaflet-tooltip.water-label::before { display: none; }
+.town-label { color: #8A867E; font-size: 11px; font-weight: 600; letter-spacing: .03em; text-transform: uppercase; }
+.water-label { color: #3F6F99; font-size: 13px; font-style: italic; font-weight: 600; letter-spacing: .06em; }

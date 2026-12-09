@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 520" role="img" aria-labelledby="ir-title ir-desc">
+<title id="ir-title">Rent and renter income in Providence after inflation, 2010-2025</title>
+<desc id="ir-desc">Line chart indexed to 2010 = 100, in 2025 dollars. Median rent +31% from 2010 to 2025; Median renter income +45% from 2010 to 2025. Rent was nearly flat through 2019, then rose sharply; median renter income rose through 2021, then slipped.</desc>
+<rect width="760" height="520" fill="#ffffff"/>
+<clipPath id="ir-plot"><rect x="64" y="92" width="496" height="318"/></clipPath>
+<text x="64" y="34" font-family="Open Sans, Helvetica, Arial, sans-serif" font-size="19" font-weight="bold" fill="#3655AB">Rents were flat in the 2010s, then outran renter incomes after 2021</text>
+<text x="64" y="58" font-family="Open Sans, Helvetica, Arial, sans-serif" font-size="14" fill="#555">Providence, after inflation (2025 dollars), indexed so 2010 = 100</text>
+<line x1="64" y1="410.0" x2="560" y2="410.0" stroke="#e8e8ee" stroke-width="1"/>
+<text x="54" y="414.0" font-family="Open Sans, Helvetica, Arial, sans-serif" font-size="12.5" fill="#5B6474" text-anchor="end">80</text>
+<line x1="64" y1="378.2" x2="560" y2="378.2" stroke="#e8e8ee" stroke-width="1"/>
+<text x="54" y="382.2" font-family="Open Sans, Helvetica, Arial, sans-serif" font-size="12.5" fill="#5B6474" text-anchor="end">90</text>
+<line x1="64" y1="346.4" x2="560" y2="346.4" stroke="#b9bfcc" stroke-width="1"/>
+<text x="54" y="350.4" font-family="Open Sans, Helvetica, Arial, sans-serif" font-size="12.5" fill="#5B6474" text-anchor="end">100</text>
+<line x1="64" y1="314.6" x2="560" y2="314.6" stroke="#e8e8ee" stroke-width="1"/>
+<text x="54" y="318.6" font-family="Open Sans, Helvetica, Arial, sans-serif" font-size="12.5" fill="#5B6474" text-anchor="end">110</text>
+<line x1="64" y1="282.8" x2="560" y2="282.8" stroke="#e8e8ee" stroke-width="1"/>
+<text x="54" y="286.8" font-family="Open Sans, Helvetica, Arial, sans-serif" font-size="12.5" fill="#5B6474" text-anchor="end">120</text>
+<line x1="64" y1="251.0" x2="560" y2="251.0" stroke="#e8e8ee" stroke-width="1"/>
+<text x="54" y="255.0" font-family="Open Sans, Helvetica, Arial, sans-serif" font-size="12.5" fill="#5B6474" text-anchor="end">130</text>
+<line x1="64" y1="219.2" x2="560" y2="219.2" stroke="#e8e8ee" stroke-width="1"/>
+<text x="54" y="223.2" font-family="Open Sans, Helvetica, Arial, sans-serif" font-size="12.5" fill="#5B6474" text-anchor="end">140</text>
+<line x1="64" y1="187.4" x2="560" y2="187.4" stroke="#e8e8ee" stroke-width="1"/>
+<text x="54" y="191.4" font-family="Open Sans, Helvetica, Arial, sans-serif" font-size="12.5" fill="#5B6474" text-anchor="end">150</text>
+<line x1="64" y1="155.6" x2="560" y2="155.6" stroke="#e8e8ee" stroke-width="1"/>
+<text x="54" y="159.6" font-family="Open Sans, Helvetica, Arial, sans-serif" font-size="12.5" fill="#5B6474" text-anchor="end">160</text>
+<line x1="64" y1="123.8" x2="560" y2="123.8" stroke="#e8e8ee" stroke-width="1"/>
+<text x="54" y="127.8" font-family="Open Sans, Helvetica, Arial, sans-serif" font-size="12.5" fill="#5B6474" text-anchor="end">170</text>
+<line x1="64" y1="92.0" x2="560" y2="92.0" stroke="#e8e8ee" stroke-width="1"/>
+<text x="54" y="96.0" font-family="Open Sans, Helvetica, Arial, sans-serif" font-size="12.5" fill="#5B6474" text-anchor="end">180</text>
+<text x="556" y="340.4" font-family="Open Sans, Helvetica, Arial, sans-serif" font-size="11.5" fill="#5B6474" text-anchor="end">2010 level</text>
+<text x="64.0" y="432" font-family="Open Sans, Helvetica, Arial, sans-serif" font-size="12.5" fill="#5B6474" text-anchor="middle">2010</text>
+<line x1="64.0" y1="410" x2="64.0" y2="414" stroke="#bbb"/>
+<line x1="97.1" y1="410" x2="97.1" y2="414" stroke="#bbb"/>
+<line x1="130.1" y1="410" x2="130.1" y2="414" stroke="#bbb"/>
+<line x1="163.2" y1="410" x2="163.2" y2="414" stroke="#bbb"/>
+<line x1="196.3" y1="410" x2="196.3" y2="414" stroke="#bbb"/>
+<text x="229.3" y="432" font-family="Open Sans, Helvetica, Arial, sans-serif" font-size="12.5" fill="#5B6474" text-anchor="middle">2015</text>
+<line x1="229.3" y1="410" x2="229.3" y2="414" stroke="#bbb"/>
+<line x1="262.4" y1="410" x2="262.4" y2="414" stroke="#bbb"/>
+<line x1="295.5" y1="410" x2="295.5" y2="414" stroke="#bbb"/>
+<line x1="328.5" y1="410" x2="328.5" y2="414" stroke="#bbb"/>
+<line x1="361.6" y1="410" x2="361.6" y2="414" stroke="#bbb"/>
+<text x="394.7" y="432" font-family="Open Sans, Helvetica, Arial, sans-serif" font-size="12.5" fill="#5B6474" text-anchor="middle">2020*</text>
+<line x1="394.7" y1="410" x2="394.7" y2="414" stroke="#bbb"/>
+<line x1="427.7" y1="410" x2="427.7" y2="414" stroke="#bbb"/>
+<line x1="460.8" y1="410" x2="460.8" y2="414" stroke="#bbb"/>
+<line x1="493.9" y1="410" x2="493.9" y2="414" stroke="#bbb"/>
+<line x1="526.9" y1="410" x2="526.9" y2="414" stroke="#bbb"/>
+<text x="560.0" y="432" font-family="Open Sans, Helvetica, Arial, sans-serif" font-size="12.5" fill="#5B6474" text-anchor="middle">2025</text>
+<line x1="560.0" y1="410" x2="560.0" y2="414" stroke="#bbb"/>
+<polygon points="64.0,300.7 97.1,256.3 130.1,343.1 163.2,326.7 196.3,315.5 229.3,319.8 262.4,277.9 295.5,289.3 328.5,258.5 361.6,226.6 361.6,289.7 328.5,348.1 295.5,404.5 262.4,355.7 229.3,395.7 196.3,358.3 163.2,401.7 130.1,414.5 97.1,373.5 64.0,392.1" fill="#3655AB" fill-opacity="0.10" clip-path="url(#ir-plot)"/>
+<polygon points="427.7,98.6 460.8,87.0 493.9,105.6 526.9,118.4 560.0,114.2 560.0,290.3 526.9,300.0 493.9,233.5 460.8,261.3 427.7,247.3" fill="#3655AB" fill-opacity="0.10" clip-path="url(#ir-plot)"/>
+<line x1="361.6" y1="341.3" x2="427.7" y2="313.9" stroke="#A51E23" stroke-width="1.5" stroke-dasharray="2 4" opacity="0.7"/>
+<polyline points="64.0,346.4 97.1,365.3 130.1,377.2 163.2,365.3 196.3,361.2 229.3,354.2 262.4,367.2 295.5,366.0 328.5,360.9 361.6,341.3" fill="none" stroke="#A51E23" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="427.7,313.9 460.8,296.3 493.9,280.3 526.9,309.1 560.0,246.9" fill="none" stroke="#A51E23" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="361.6" y1="258.2" x2="427.7" y2="172.9" stroke="#3655AB" stroke-width="1.5" stroke-dasharray="2 4" opacity="0.7"/>
+<polyline points="64.0,346.4 97.1,314.9 130.1,378.8 163.2,364.2 196.3,336.9 229.3,357.7 262.4,316.8 295.5,346.9 328.5,303.3 361.6,258.2" fill="none" stroke="#3655AB" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="427.7,172.9 460.8,174.2 493.9,169.6 526.9,209.2 560.0,202.2" fill="none" stroke="#3655AB" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<g><circle cx="64.0" cy="346.4" r="10" fill="transparent"/><circle cx="64.0" cy="346.4" r="4" fill="#A51E23" stroke="#ffffff" stroke-width="2"/><title>Median rent, 2010: $1,313/mo in 2025 dollars; index 100</title></g>
+<g><circle cx="97.1" cy="365.3" r="10" fill="transparent"/><circle cx="97.1" cy="365.3" r="4" fill="#A51E23" stroke="#ffffff" stroke-width="2"/><title>Median rent, 2011: $1,235/mo in 2025 dollars; index 94</title></g>
+<g><circle cx="130.1" cy="377.2" r="10" fill="transparent"/><circle cx="130.1" cy="377.2" r="4" fill="#A51E23" stroke="#ffffff" stroke-width="2"/><title>Median rent, 2012: $1,186/mo in 2025 dollars; index 90</title></g>
+<g><circle cx="163.2" cy="365.3" r="10" fill="transparent"/><circle cx="163.2" cy="365.3" r="4" fill="#A51E23" stroke="#ffffff" stroke-width="2"/><title>Median rent, 2013: $1,235/mo in 2025 dollars; index 94</title></g>
+<g><circle cx="196.3" cy="361.2" r="10" fill="transparent"/><circle cx="196.3" cy="361.2" r="4" fill="#A51E23" stroke="#ffffff" stroke-width="2"/><title>Median rent, 2014: $1,252/mo in 2025 dollars; index 95</title></g>
+<g><circle cx="229.3" cy="354.2" r="10" fill="transparent"/><circle cx="229.3" cy="354.2" r="4" fill="#A51E23" stroke="#ffffff" stroke-width="2"/><title>Median rent, 2015: $1,281/mo in 2025 dollars; index 98</title></g>
+<g><circle cx="262.4" cy="367.2" r="10" fill="transparent"/><circle cx="262.4" cy="367.2" r="4" fill="#A51E23" stroke="#ffffff" stroke-width="2"/><title>Median rent, 2016: $1,227/mo in 2025 dollars; index 93</title></g>
+<g><circle cx="295.5" cy="366.0" r="10" fill="transparent"/><circle cx="295.5" cy="366.0" r="4" fill="#A51E23" stroke="#ffffff" stroke-width="2"/><title>Median rent, 2017: $1,232/mo in 2025 dollars; index 94</title></g>
+<g><circle cx="328.5" cy="360.9" r="10" fill="transparent"/><circle cx="328.5" cy="360.9" r="4" fill="#A51E23" stroke="#ffffff" stroke-width="2"/><title>Median rent, 2018: $1,253/mo in 2025 dollars; index 95</title></g>
+<g><circle cx="361.6" cy="341.3" r="10" fill="transparent"/><circle cx="361.6" cy="341.3" r="4" fill="#A51E23" stroke="#ffffff" stroke-width="2"/><title>Median rent, 2019: $1,334/mo in 2025 dollars; index 102</title></g>
+<g><circle cx="427.7" cy="313.9" r="10" fill="transparent"/><circle cx="427.7" cy="313.9" r="4" fill="#A51E23" stroke="#ffffff" stroke-width="2"/><title>Median rent, 2021: $1,447/mo in 2025 dollars; index 110</title></g>
+<g><circle cx="460.8" cy="296.3" r="10" fill="transparent"/><circle cx="460.8" cy="296.3" r="4" fill="#A51E23" stroke="#ffffff" stroke-width="2"/><title>Median rent, 2022: $1,520/mo in 2025 dollars; index 116</title></g>
+<g><circle cx="493.9" cy="280.3" r="10" fill="transparent"/><circle cx="493.9" cy="280.3" r="4" fill="#A51E23" stroke="#ffffff" stroke-width="2"/><title>Median rent, 2023: $1,586/mo in 2025 dollars; index 121</title></g>
+<g><circle cx="526.9" cy="309.1" r="10" fill="transparent"/><circle cx="526.9" cy="309.1" r="4" fill="#A51E23" stroke="#ffffff" stroke-width="2"/><title>Median rent, 2024: $1,467/mo in 2025 dollars; index 112</title></g>
+<g><circle cx="560.0" cy="246.9" r="10" fill="transparent"/><circle cx="560.0" cy="246.9" r="4" fill="#A51E23" stroke="#ffffff" stroke-width="2"/><title>Median rent, 2025: $1,724/mo in 2025 dollars; index 131</title></g>
+<g><circle cx="64.0" cy="346.4" r="10" fill="transparent"/><circle cx="64.0" cy="346.4" r="4" fill="#3655AB" stroke="#ffffff" stroke-width="2"/><title>Median renter income, 2010: $35,197/yr in 2025 dollars (± $5,063); index 100</title></g>
+<g><circle cx="97.1" cy="314.9" r="10" fill="transparent"/><circle cx="97.1" cy="314.9" r="4" fill="#3655AB" stroke="#ffffff" stroke-width="2"/><title>Median renter income, 2011: $38,688/yr in 2025 dollars (± $6,485); index 110</title></g>
+<g><circle cx="130.1" cy="378.8" r="10" fill="transparent"/><circle cx="130.1" cy="378.8" r="4" fill="#3655AB" stroke="#ffffff" stroke-width="2"/><title>Median renter income, 2012: $31,612/yr in 2025 dollars (± $3,952); index 90</title></g>
+<g><circle cx="163.2" cy="364.2" r="10" fill="transparent"/><circle cx="163.2" cy="364.2" r="4" fill="#3655AB" stroke="#ffffff" stroke-width="2"/><title>Median renter income, 2013: $33,231/yr in 2025 dollars (± $4,151); index 94</title></g>
+<g><circle cx="196.3" cy="336.9" r="10" fill="transparent"/><circle cx="196.3" cy="336.9" r="4" fill="#3655AB" stroke="#ffffff" stroke-width="2"/><title>Median renter income, 2014: $36,251/yr in 2025 dollars (± $2,370); index 103</title></g>
+<g><circle cx="229.3" cy="357.7" r="10" fill="transparent"/><circle cx="229.3" cy="357.7" r="4" fill="#3655AB" stroke="#ffffff" stroke-width="2"/><title>Median renter income, 2015: $33,943/yr in 2025 dollars (± $4,197); index 96</title></g>
+<g><circle cx="262.4" cy="316.8" r="10" fill="transparent"/><circle cx="262.4" cy="316.8" r="4" fill="#3655AB" stroke="#ffffff" stroke-width="2"/><title>Median renter income, 2016: $38,475/yr in 2025 dollars (± $4,302); index 109</title></g>
+<g><circle cx="295.5" cy="346.9" r="10" fill="transparent"/><circle cx="295.5" cy="346.9" r="4" fill="#3655AB" stroke="#ffffff" stroke-width="2"/><title>Median renter income, 2017: $35,140/yr in 2025 dollars (± $6,377); index 100</title></g>
+<g><circle cx="328.5" cy="303.3" r="10" fill="transparent"/><circle cx="328.5" cy="303.3" r="4" fill="#3655AB" stroke="#ffffff" stroke-width="2"/><title>Median renter income, 2018: $39,965/yr in 2025 dollars (± $4,957); index 114</title></g>
+<g><circle cx="361.6" cy="258.2" r="10" fill="transparent"/><circle cx="361.6" cy="258.2" r="4" fill="#3655AB" stroke="#ffffff" stroke-width="2"/><title>Median renter income, 2019: $44,964/yr in 2025 dollars (± $3,489); index 128</title></g>
+<g><circle cx="427.7" cy="172.9" r="10" fill="transparent"/><circle cx="427.7" cy="172.9" r="4" fill="#3655AB" stroke="#ffffff" stroke-width="2"/><title>Median renter income, 2021: $54,395/yr in 2025 dollars (± $8,226); index 155</title></g>
+<g><circle cx="460.8" cy="174.2" r="10" fill="transparent"/><circle cx="460.8" cy="174.2" r="4" fill="#3655AB" stroke="#ffffff" stroke-width="2"/><title>Median renter income, 2022: $54,262/yr in 2025 dollars (± $9,649); index 154</title></g>
+<g><circle cx="493.9" cy="169.6" r="10" fill="transparent"/><circle cx="493.9" cy="169.6" r="4" fill="#3655AB" stroke="#ffffff" stroke-width="2"/><title>Median renter income, 2023: $54,768/yr in 2025 dollars (± $7,077); index 156</title></g>
+<g><circle cx="526.9" cy="209.2" r="10" fill="transparent"/><circle cx="526.9" cy="209.2" r="4" fill="#3655AB" stroke="#ffffff" stroke-width="2"/><title>Median renter income, 2024: $50,385/yr in 2025 dollars (± $10,048); index 143</title></g>
+<g><circle cx="560.0" cy="202.2" r="10" fill="transparent"/><circle cx="560.0" cy="202.2" r="4" fill="#3655AB" stroke="#ffffff" stroke-width="2"/><title>Median renter income, 2025: $51,152/yr in 2025 dollars (± $9,741); index 145</title></g>
+<text x="572.0" y="199.2" font-family="Open Sans, Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#3655AB">Median renter income<tspan x="572.0" dy="16" font-weight="normal" fill="#2F3A4A">145 ($51,152/yr)</tspan></text>
+<text x="572.0" y="243.9" font-family="Open Sans, Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#84161A">Median rent<tspan x="572.0" dy="16" font-weight="normal" fill="#2F3A4A">131 ($1,724/mo)</tspan></text>
+<text x="64" y="456" font-family="Open Sans, Helvetica, Arial, sans-serif" font-size="11.5" fill="#666">Source: U.S. Census Bureau, ACS 1-year estimates for Providence city: median gross rent (B25064) and median</text>
+<text x="64" y="472" font-family="Open Sans, Helvetica, Arial, sans-serif" font-size="11.5" fill="#666">renter household income (B25119); BLS CPI-U, U.S. city average, for inflation. Retrieved Dec. 9, 2026.</text>
+<text x="64" y="488" font-family="Open Sans, Helvetica, Arial, sans-serif" font-size="11.5" fill="#666">*No 1-year ACS release for 2020. The band is the 90% margin of error on renter income. Each year describes whoever</text>
+<text x="64" y="504" font-family="Open Sans, Helvetica, Arial, sans-serif" font-size="11.5" fill="#666">rented that year, not the same households over time. The 2021 survey followed pandemic aid, which raised incomes.</text>
+</svg>

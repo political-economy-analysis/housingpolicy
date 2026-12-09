@@ -16,6 +16,7 @@ IN_FILE = "hfb2026_providence.csv"
 OUT_FILE = os.path.join("docs", "figures", "affordability_gap.svg")
 
 NAVY, CORAL, SKY, INK, MUTED = "#3655AB", "#CB9A18", "#DDE4FA", "#1E2A39", "#5B6474"  # Task Force report palette
+RED, RED_TEXT = "#A51E23", "#84161A"  # City Council seal red: lighter step for marks, seal red for text
 FONT = 'font-family="Open Sans, Helvetica, Arial, sans-serif"'
 
 
@@ -25,7 +26,7 @@ def main():
 
     rent = v["avg_2br_rent_2025"]
     bars = [
-        ("Average 2-bedroom rent, 2025", rent, CORAL, True),
+        ("Average 2-bedroom rent, 2025", rent, RED, True),
         ("Average private-sector wage", v["affordable_payment_private_sector_wage"], NAVY, False),
         ("Median renter household income", v["affordable_payment_median_renter_income"], NAVY, False),
         ("One full-time minimum-wage job", v["affordable_payment_minimum_wage"], NAVY, False),
@@ -62,7 +63,7 @@ def main():
 
     # Rent reference line through all bars
     rx = x(rent)
-    p.append(f'<line x1="{rx:.1f}" y1="{TOP - 14}" x2="{rx:.1f}" y2="{base}" stroke="{CORAL}" '
+    p.append(f'<line x1="{rx:.1f}" y1="{TOP - 14}" x2="{rx:.1f}" y2="{base}" stroke="{RED}" '
              f'stroke-width="2" stroke-dasharray="5 4"/>')
 
     for i, (label, val, color, is_rent) in enumerate(bars):
@@ -71,7 +72,7 @@ def main():
                  f'font-weight="{700 if is_rent else 400}" fill="{INK}" text-anchor="end">{label}</text>')
         p.append(f'<rect x="{LEFT}" y="{y}" width="{x(val) - LEFT:.1f}" height="{BAR_H}" fill="{color}" rx="2"/>')
         p.append(f'<text x="{x(val) + 8:.1f}" y="{y + BAR_H / 2 + 5:.1f}" {FONT} font-size="14" '
-                 f'font-weight="bold" fill="{INK}">${val:,.0f}</text>')
+                 f'font-weight="bold" fill="{RED_TEXT if is_rent else INK}">${val:,.0f}</text>')
         if not is_rent:
             short = rent - val
             gx0 = x(val) + 62

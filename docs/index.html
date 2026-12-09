@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Open+Sans:wght@400;600;700;800&display=swap">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.css">
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css?v=20261209h">
 </head>
 <body>
   <header class="masthead">
@@ -30,17 +30,21 @@
     <a href="#data">2. Data</a>
     <a href="#alternatives">3. Alternatives</a>
     <a href="#criteria">4. Criteria</a>
+    <a href="#outcomes">5. Outcomes</a>
+    <a href="#tradeoffs">6. Trade-offs</a>
+    <a href="#recommendation">7. Recommendation</a>
+    <a href="calculator.html">Vacancy tax calculator</a>
     <a class="toc-map" href="property-map.html">Public land map ↗</a>
   </nav>
 
   <main class="wrap">
     <section id="problem">
       <h2><span class="num">1</span> The problem and its audience</h2>
-      <p>Rent in Providence is taking a growing share of household income. In 2024, <strong>53.4% of Providence renter households</strong> (about 22,200 households) paid 30% or more of their income on rent and utilities, up from 46.0% in 2019. <strong>30.0%</strong> paid <strong>half or more</strong>. Median gross rent in the city rose from $1,059 to $1,429 over the same period.</p>
+      <p>Rent in Providence is taking a growing share of household income. In 2024, <strong class="hl">53.4% of Providence renter households</strong> (about 22,200 households) paid 30% or more of their income on rent and utilities, up from 46.0% in 2019. <strong>30.0%</strong> paid <strong>half or more</strong>. Median gross rent in the city rose from $1,059 to $1,429 over the same period.</p>
       <p>The City Council's own 2025 Housing Crisis Task Force, citing Eviction Lab's eviction tracking, reports more than 24,000 evictions in Providence since March 2020, including more than 5,100 in the past year (p. 6). Eviction Lab counts court filings, and this figure has not been checked against its data here.</p>
       <div class="stats" aria-label="Providence at a glance">
         <div class="stat"><b>59%</b><span>of Providence households rent</span></div>
-        <div class="stat"><b>48%</b><span>of renter households are cost burdened (19,074 households)</span></div>
+        <div class="stat problem"><b>48%</b><span>of renter households are cost burdened (19,074 households)</span></div>
         <div class="stat"><b>$95,823</b><span>yearly income needed to afford the average two-bedroom</span></div>
         <div class="stat"><b>$142,349</b><span>yearly income needed to buy the median home, vs. a median household income of $68,119</span></div>
       </div>
@@ -48,7 +52,7 @@
 
       <p>The gap is widest for renters. The average two-bedroom in Providence rents for <strong>$2,396 a month</strong> including utilities. A renter household earning the county's median renter income can spend about $1,219 a month without being cost burdened, roughly half that rent. Even a worker earning the county's average private-sector wage falls short.</p>
       <figure>
-        <img src="figures/affordability_gap.svg" alt="Bar chart. The average two-bedroom rent in Providence is $2,396 a month. At 30% of income, a household earning the average private-sector wage can pay $1,751, the median renter household $1,219, and one full-time minimum-wage worker $731.">
+        <img src="figures/affordability_gap.svg?v=20261209r" alt="Bar chart. The average two-bedroom rent in Providence is $2,396 a month. At 30% of income, a household earning the average private-sector wage can pay $1,751, the median renter household $1,219, and one full-time minimum-wage worker $731.">
         <figcaption>Figure 1. Made by <code>make_affordability_figure.py</code> from <code>hfb2026_providence.csv</code>, figures transcribed from the 2026 Housing Fact Book, p. 64. The rents come from CoStar data on large, professionally managed buildings, which tend to be newer and pricier than the city's many two- to five-family houses, so the gap for a typical rental is probably somewhat smaller than shown. Wage and renter income are for Providence County, not the city alone.</figcaption>
       </figure>
 
@@ -65,13 +69,81 @@
 
     <section id="data">
       <h2><span class="num">2</span> The data</h2>
-      <p>The main source is the U.S. Census Bureau's <a href="https://www.census.gov/data/developers/data-sets/acs-1year.html">American Community Survey (ACS) 1-year estimates</a>, table B25070 (gross rent as a percentage of household income), for Providence city and the Providence-Warwick metro area, 2019 and 2021–2024. A household is <em>cost burdened</em> if it pays 30% or more of its income on rent and utilities, and <em>severely</em> burdened at 50% or more.</p>
+      <p>The main source is the U.S. Census Bureau's <a href="https://www.census.gov/data/developers/data-sets/acs-1year.html">American Community Survey (ACS) 1-year estimates</a>, table B25070 (gross rent as a percentage of household income), for Providence city and the Providence-Warwick metro area. Figure 2 covers 2019 and 2021–2024; Figure 3 extends Providence back to 2010 and forward to 2025. A household is <em>cost burdened</em> if it pays 30% or more of its income on rent and utilities, and <em>severely</em> burdened at 50% or more.</p>
 
       <figure>
-        <img src="figures/cost_burden.svg" alt="Line chart of the share of renter households that are cost burdened, 2019 to 2024. Providence city fell from 46.0% in 2019 to 43.0% in 2021, then rose to 53.4% in 2024. The Providence-Warwick metro area rose from 48.1% to 52.6%.">
+        <img src="figures/cost_burden.svg?v=20261209r" alt="Line chart of the share of renter households that are cost burdened, 2019 to 2024. Providence city fell from 46.0% in 2019 to 43.0% in 2021, then rose to 53.4% in 2024. The Providence-Warwick metro area rose from 48.1% to 52.6%.">
         <figcaption>Figure 2. Made by <code>make_figure.py</code> from <code>acs_rent_burden_providence.csv</code>. The ACS did not publish 1-year estimates for 2020.</figcaption>
       </figure>
-      <p class="note"><strong>Why 53.4% here and 48% above?</strong> Both come from the same Census survey. Figure 2 uses the 1-year estimate for 2024, which is the most recent but has a wider margin of error. The Housing Fact Book uses the 5-year estimate for 2020–2024, which is more stable but averages in earlier, less burdened years. Either way, about half of Providence renter households are cost burdened.</p>
+      <p class="note caution"><strong>Why 53.4% here and 48% above?</strong> Both come from the same Census survey. Figure 2 uses the 1-year estimate for 2024, which is the most recent but has a wider margin of error. The Housing Fact Book uses the 5-year estimate for 2020–2024, which is more stable but averages in earlier, less burdened years. Either way, about half of Providence renter households are cost burdened.</p>
+
+      <h3>Fifteen years of cost burden</h3>
+      <p>Extending the same Census table back to 2010 puts the recent rise in context. In the early 2010s, after the recession, 52% to 58% of Providence renter households were cost burdened, about 18,000 to 22,000 households, and roughly 30% were <em>severely</em> burdened. Both shares fell through the late 2010s: the burdened share reached a low of 43% in 2021, and the severe share dipped to about 22% to 23% between 2018 and 2023. Since then they have climbed back to early-2010s levels: <strong>53.4% in 2024 and 59.1% in 2025</strong>. Median gross rent nearly doubled over the period, from $889 in 2010 to $1,724 in 2025, before adjusting for inflation.</p>
+      <figure>
+        <object data="figures/burden_trend.svg?v=20261209r" type="image/svg+xml" aria-label="Line chart of Providence renter households paying 30% or more, and 50% or more, of income on rent, 2010 to 2025, with margins of error. Both counts fell from the early 2010s to a low around 2018 to 2021, then rose again. In 2025, 19,555 households (59.1%) were cost burdened and 9,050 (27.3%) severely burdened." style="width:100%;display:block"><img src="figures/burden_trend.svg?v=20261209r" alt="Line chart of cost-burdened and severely burdened Providence renter households, 2010 to 2025."></object>
+        <figcaption>Figure 3. Made by <code>make_burden_trend_figure.py</code> from <code>acs_rent_burden_providence.csv</code>. Hover a point for its count, margin of error and share. Shaded bands are 90% margins of error.</figcaption>
+      </figure>
+      <p class="note caution"><strong>Read 2025 with caution.</strong> The 2025 share rose to 59.1% even though the number of burdened households fell, from 22,192 to 19,555, because the survey counted far fewer renter households in 2025 (37,214, against 43,560 in 2024). A drop of that size in one year is more likely sampling error than a real change. The 2025 severe count, 9,050, is lower than 2024's 12,470, but the two margins of error overlap, so the survey cannot tell whether severe burden rose or fell. The long trend, down in the 2010s and back up since 2021, is clearer than any single year.</p>
+      <details class="data-table">
+        <summary>Show the numbers for every year</summary>
+        <table>
+          <thead>
+            <tr><th scope="col">Year</th><th scope="col">Renter households</th><th scope="col">Cost burdened (30%+), ± margin</th><th scope="col">Share</th><th scope="col">Severely burdened (50%+), ± margin</th><th scope="col">Share</th><th scope="col">Median gross rent</th></tr>
+          </thead>
+          <tbody>
+              <tr><td>2010</td><td>36,146</td><td>18,395 ± 2,233</td><td>54.1%</td><td>10,274 ± 1,620</td><td>30.2%</td><td>$889</td></tr>
+              <tr><td>2011</td><td>40,689</td><td>20,220 ± 2,314</td><td>52.8%</td><td>12,904 ± 1,848</td><td>33.7%</td><td>$863</td></tr>
+              <tr><td>2012</td><td>40,680</td><td>21,841 ± 2,385</td><td>58.1%</td><td>11,916 ± 1,789</td><td>31.7%</td><td>$846</td></tr>
+              <tr><td>2013</td><td>39,080</td><td>19,740 ± 2,256</td><td>53.9%</td><td>11,029 ± 1,633</td><td>30.1%</td><td>$894</td></tr>
+              <tr><td>2014</td><td>42,772</td><td>22,390 ± 2,452</td><td>55.9%</td><td>10,439 ± 1,499</td><td>26.1%</td><td>$921</td></tr>
+              <tr><td>2015</td><td>39,355</td><td>18,598 ± 2,180</td><td>52.4%</td><td>11,047 ± 1,617</td><td>31.1%</td><td>$943</td></tr>
+              <tr><td>2016</td><td>38,929</td><td>18,501 ± 2,203</td><td>51.0%</td><td>9,356 ± 1,634</td><td>25.8%</td><td>$915</td></tr>
+              <tr><td>2017</td><td>39,148</td><td>17,161 ± 2,474</td><td>46.5%</td><td>9,175 ± 1,804</td><td>24.9%</td><td>$938</td></tr>
+              <tr><td>2018</td><td>39,511</td><td>16,857 ± 2,393</td><td>46.4%</td><td>8,187 ± 1,599</td><td>22.5%</td><td>$977</td></tr>
+              <tr><td>2019</td><td>38,475</td><td>16,379 ± 2,843</td><td>46.0%</td><td>8,318 ± 1,915</td><td>23.3%</td><td>$1,059</td></tr>
+              <tr><td>2021</td><td>40,466</td><td>16,053 ± 2,530</td><td>43.0%</td><td>8,517 ± 1,928</td><td>22.8%</td><td>$1,218</td></tr>
+              <tr><td>2022</td><td>42,537</td><td>19,941 ± 3,215</td><td>49.5%</td><td>11,207 ± 2,322</td><td>27.8%</td><td>$1,382</td></tr>
+              <tr><td>2023</td><td>43,369</td><td>20,116 ± 3,312</td><td>49.6%</td><td>8,967 ± 2,126</td><td>22.1%</td><td>$1,501</td></tr>
+              <tr><td>2024</td><td>43,560</td><td>22,192 ± 3,520</td><td>53.4%</td><td>12,470 ± 2,644</td><td>30.0%</td><td>$1,429</td></tr>
+              <tr><td>2025</td><td>37,214</td><td>19,555 ± 3,797</td><td>59.1%</td><td>9,050 ± 2,686</td><td>27.3%</td><td>$1,724</td></tr>
+          </tbody>
+        </table>
+        <p class="note">Source: U.S. Census Bureau, ACS 1-year estimates, tables B25070 and B25064, Providence city, retrieved December 9, 2026. No 1-year estimates were released for 2020. Shares leave out households whose rent share could not be computed. Margins are at the 90% level; the 30%+ margin is the Census approximation for a sum of estimates.</p>
+      </details>
+
+      <h3>Have renters' incomes kept up with rent?</h3>
+      <p>The Census survey also reports the median income of renter households, so rent and renter income can be compared year by year after inflation. The answer depends on the period. <strong>From 2010 to 2019, rent barely moved</strong> (up 1.6% after inflation) while the median renter household's income rose 28%, which is why cost burden fell through the 2010s. <strong>From 2021 to 2025, rent rose 19% after inflation while median renter income fell 6%</strong>, from $54,395 to $51,152 in 2025 dollars. Over the same years, the median owner household's income rose 19%. The median rent took 26.8% of the median renter's income in 2021 and 35.3% in 2025.</p>
+      <figure>
+        <object data="figures/income_vs_rent.svg?v=20261209r" type="image/svg+xml" aria-label="Line chart of median rent and median renter household income in Providence after inflation, indexed to 2010 equals 100. Rent stayed near 100 through 2019, then rose to 131 in 2025. Median renter income rose to about 155 in 2021 to 2023, then slipped to 145 in 2025." style="width:100%;display:block"><img src="figures/income_vs_rent.svg?v=20261209r" alt="Line chart of median rent and median renter income in Providence after inflation, 2010 to 2025."></object>
+        <figcaption>Figure 4. Made by <code>make_income_rent_figure.py</code> from <code>acs_income_rent_providence.csv</code> (built by <code>fetch_acs_income.py</code>). Dollar values are converted to 2025 dollars with the BLS consumer price index (CPI-U); hover a point for its dollar value.</figcaption>
+      </figure>
+      <p class="note caution"><strong>What this can and cannot show.</strong> Each year's figures describe whoever was renting in Providence that year, not the same households followed over time; students, newcomers and households who move between renting and owning all change the mix. Renter income is also measured less precisely than rent (a 90% margin of about ±$9,700 in 2025), so the 6% drop since 2021 is within the margin of error, while the rise in rent is not. Incomes in 2021 were lifted by pandemic aid, which makes the drop after 2021 look larger. What the data does show clearly: since 2021, rent has grown much faster than renter incomes, and the gap between owner and renter incomes has widened.</p>
+      <details class="data-table">
+        <summary>Show income across the spectrum, every year (2025 dollars)</summary>
+        <table>
+          <thead>
+            <tr><th scope="col">Year</th><th scope="col">Median rent (per month)</th><th scope="col">Median renter income</th><th scope="col">Median owner income</th><th scope="col">Top of lowest fifth</th><th scope="col">Top of 2nd fifth</th><th scope="col">Top of middle fifth</th><th scope="col">Top of 4th fifth</th><th scope="col">Median rent as % of renter income</th></tr>
+          </thead>
+          <tbody>
+              <tr><td>2010</td><td>$1,313</td><td>$35,197</td><td>$88,566</td><td>$19,414</td><td>$40,141</td><td>$69,521</td><td>$111,909</td><td>32.3%</td></tr>
+              <tr><td>2011</td><td>$1,235</td><td>$38,688</td><td>$101,132</td><td>$16,919</td><td>$38,599</td><td>$71,438</td><td>$119,280</td><td>31.7%</td></tr>
+              <tr><td>2012</td><td>$1,186</td><td>$31,612</td><td>$88,516</td><td>$15,765</td><td>$34,535</td><td>$62,248</td><td>$106,006</td><td>33.8%</td></tr>
+              <tr><td>2013</td><td>$1,235</td><td>$33,231</td><td>$95,271</td><td>$17,801</td><td>$36,350</td><td>$67,532</td><td>$119,543</td><td>32.2%</td></tr>
+              <tr><td>2014</td><td>$1,252</td><td>$36,251</td><td>$97,789</td><td>$17,400</td><td>$38,045</td><td>$68,554</td><td>$113,714</td><td>32.0%</td></tr>
+              <tr><td>2015</td><td>$1,281</td><td>$33,943</td><td>$96,787</td><td>$17,014</td><td>$39,175</td><td>$70,363</td><td>$121,951</td><td>31.6%</td></tr>
+              <tr><td>2016</td><td>$1,227</td><td>$38,475</td><td>$99,194</td><td>$16,255</td><td>$41,480</td><td>$69,892</td><td>$127,649</td><td>30.7%</td></tr>
+              <tr><td>2017</td><td>$1,232</td><td>$35,140</td><td>$94,654</td><td>$20,890</td><td>$39,603</td><td>$79,569</td><td>$121,861</td><td>28.9%</td></tr>
+              <tr><td>2018</td><td>$1,253</td><td>$39,965</td><td>$94,925</td><td>$17,012</td><td>$40,940</td><td>$72,755</td><td>$116,825</td><td>28.6%</td></tr>
+              <tr><td>2019</td><td>$1,334</td><td>$44,964</td><td>$102,193</td><td>$21,385</td><td>$46,890</td><td>$79,626</td><td>$136,186</td><td>28.4%</td></tr>
+              <tr><td>2021</td><td>$1,447</td><td>$54,395</td><td>$109,690</td><td>$22,619</td><td>$56,710</td><td>$90,578</td><td>$153,822</td><td>26.8%</td></tr>
+              <tr><td>2022</td><td>$1,520</td><td>$54,262</td><td>$102,659</td><td>$21,290</td><td>$55,230</td><td>$91,244</td><td>$143,306</td><td>29.8%</td></tr>
+              <tr><td>2023</td><td>$1,586</td><td>$54,768</td><td>$93,172</td><td>$25,455</td><td>$54,203</td><td>$84,696</td><td>$139,073</td><td>29.8%</td></tr>
+              <tr><td>2024</td><td>$1,467</td><td>$50,385</td><td>$103,015</td><td>$17,046</td><td>$51,798</td><td>$82,452</td><td>$142,445</td><td>31.9%</td></tr>
+              <tr><td>2025</td><td>$1,724</td><td>$51,152</td><td>$130,387</td><td>$22,825</td><td>$58,990</td><td>$96,930</td><td>$159,803</td><td>35.3%</td></tr>
+          </tbody>
+        </table>
+        <p class="note">The "fifths" divide all Providence households, owners and renters, into five equal groups by income; each column is the income at the top of that group. Between 2010 and 2025 the top of the lowest fifth rose 18% after inflation, against 39% to 47% for the next three fifths. Single-year city figures for these limits jump around (the lowest fifth falls to $17,046 in 2024 and rebounds to $22,825 in 2025), so read the long-run change rather than any one year. Source: U.S. Census Bureau, ACS 1-year estimates, tables B25064, B25119, B19080 and B25071, Providence city; BLS CPI-U (U.S. city average, all items; the 2025 average uses 11 months because BLS published no October 2025 index). Retrieved December 9, 2026.</p>
+      </details>
 
       <h3>Housing across Providence's 25 neighborhoods</h3>
       <p>The city's 2026 property tax roll records every parcel's assessed value, building type and whether the owner lives there. Matching each residential parcel to its neighborhood shows where rental housing is concentrated. In five neighborhoods (Smith Hill, Federal Hill, Downtown, Fox Point and Olneyville), more than half of residential parcels are not owner-occupied. In Blackstone it is under one in five. Hover over a neighborhood for its numbers, and use the menu to change what the shading shows.</p>
@@ -79,7 +151,7 @@
       <p>The Council's 2025 <a href="https://council.providenceri.gov/housinghub/">Housing Crisis Task Force Report</a> names investor ownership near Providence College in particular. In the 02908 ZIP code, it reports, nine investment firms own at least 258 properties (p. 26). The Council and the Planning Department are preparing a Student Housing Overlay District to steer student housing toward areas next to campuses (p. 28). On the map, Smith Hill is well above the median neighborhood's 38.8% of homes not owner-occupied, at 58.9%. Wanskuck is somewhat above it at 42.8%, and Elmhurst, also named in the report, is below it at 34.1%. Investor ownership near campus may not show up as a high neighborhood-wide share.</p>
       <figure class="mapfig">
         <div id="nbmap" role="region" aria-label="Interactive map of Providence neighborhoods"></div>
-        <figcaption>Figure 3. Residential parcels by neighborhood, Providence, fiscal year 2026. Source: City of Providence 2026 Property Tax Roll (published October 20, 2026; retrieved December 2, 2026) and City of Providence GIS neighborhood boundaries (retrieved December 2, 2026). Made by <code>make_neighborhood_map.py</code>; the numbers are in <code>providence_neighborhood_stats_2026.csv</code>. "Not owner-occupied" means the parcel does not get the owner-occupied tax rate. It is a proxy for rental property, not a count of rented units.</figcaption>
+        <figcaption>Figure 5. Residential parcels by neighborhood, Providence, fiscal year 2026. Source: City of Providence 2026 Property Tax Roll (published October 20, 2026; retrieved December 2, 2026) and City of Providence GIS neighborhood boundaries (retrieved December 2, 2026). Made by <code>make_neighborhood_map.py</code>; the numbers are in <code>providence_neighborhood_stats_2026.csv</code>. "Not owner-occupied" means the parcel does not get the owner-occupied tax rate. It is a proxy for rental property, not a count of rented units.</figcaption>
       </figure>
 
       <p>Supporting sources, used later in the analysis:</p>
@@ -156,11 +228,21 @@
           <h3>Rent stabilization</h3>
           <p>Pass a local ordinance that limits annual rent increases on existing units.</p>
           <p class="card-note"><strong>Council Task Force:</strong> recommends the Council explore rent stabilization. Its suggested design caps yearly increases at the lower of a set percentage or inflation (CPI), keeps limits in place between tenants, exempts small landlords, allows capped pass-throughs for capital improvements, and requires 90 days' notice. It cites St. Paul, Mount Rainier (MD), Berkeley, Antioch (CA), Kingston (NY) and Portland (ME) (pp. 30–33).</p>
+          <p class="card-note"><strong>Status:</strong> the Council passed a 4% cap on April 16, 2026. Mayor Smiley vetoed it, and the override failed by one vote. Mayor-elect David Morales has pledged to reintroduce it in his first 100 days.</p>
         </li>
         <li>
-          <h3>Convert vacant buildings</h3>
-          <p>Combine public funds and private investment to renovate the city's old industrial and vacant buildings into affordable housing.</p>
-          <p class="card-note"><strong>Council Task Force:</strong> recommends a public land bank to acquire and hold land for affordable housing (p. 17), a city-run developer of permanently affordable, mixed-income "social housing" (pp. 18–20), support for community land trusts (p. 23) and new revenue for the Housing Trust Fund (p. 21).</p>
+          <h3>Tax vacancy and partner with owners to convert vacant buildings</h3>
+          <p>Tax buildings that sit empty, and use the revenue and the city's own tools to work with their owners to turn vacant units into affordable housing. Every owner of a vacant building would have a way out of the tax: rent the units, convert them with the city, or sell to an owner who will.</p>
+          <p class="card-note"><strong>1. A vacancy tax.</strong> Expand the 10% Non-Utilization Tax, which covers vacant, cited or neglected property, to habitable homes that owners leave empty. The Task Force recommends this to discourage holding homes off the market for price gains, cites Vancouver's 3% Empty Homes Tax on homes empty more than six months a year and Washington, D.C.'s rate of $5 per $100 of value, and says the revenue could go to affordable housing (pp. 26–27). Here the revenue goes to the partnerships below.</p>
+          <p class="card-note"><strong>2. Partnerships with owners.</strong> The city would work with each owner on a way to bring the building back as housing:</p>
+          <ul class="card-list">
+            <li><strong>Renovation agreements:</strong> city grants or low-interest loans for rehab in exchange for affordable rents for a set number of years. The Comprehensive Plan already calls for repair funds (H1.B, H1.C) paired with rent restrictions (H1.H, p. 42).</li>
+            <li><strong>Joint ownership:</strong> the Redevelopment Agency, the Housing Trust or a nonprofit partner pays part of the renovation and takes an ownership share, which keeps the units affordable over time. This builds on the Task Force's social housing developer (pp. 18–20) and community land trusts (p. 23).</li>
+            <li><strong>Tax waiver for converting:</strong> owners who sign an agreement and finish the work by a deadline have the vacancy tax waived, so the tax pushes owners toward partnering instead of only penalizing them.</li>
+            <li><strong>Sale to a land bank:</strong> owners who do not want to renovate can sell to the public land bank the Task Force recommends (p. 17), or to a land trust, for conversion (Comprehensive Plan H1.E, p. 42).</li>
+            <li><strong>One point of contact at City Hall</strong> to help owners through permits, code repairs and the city's loan funds, including the revolving loan fund paid for by Housing Court fines (Comprehensive Plan, p. 41).</li>
+          </ul>
+          <p class="card-note"><strong>Scale:</strong> 722 properties are on the city's vacant-property list, about 1,000 of them housing units that can be taxed. The <a href="calculator.html">vacancy tax calculator</a> tests how much the tax could raise, how many homes partnerships could convert, and how far that moves the rent burden.</p>
           <p class="card-note"><strong>Housing quality:</strong> almost 90% of Providence's housing is over 50 years old, and lead paint is a significant hazard for many families (Comprehensive Plan, p. 40). Renovation adds homes and improves the existing stock.</p>
           <p class="card-note"><strong>Funding context:</strong> Rhode Island ranks 4th of 6 New England states in housing and homelessness spending per person. Connecticut invests five times as much and Massachusetts eight times as much. The state has relied on $332.2 million in federal recovery funds since 2021, and a housing bond goes to voters in November (HousingWorks RI, 2026 Housing Fact Book, opening letter and p. 3).</p>
         </li>
@@ -182,13 +264,13 @@
                 <td>Not in the plan. The closest strategies are advocating for "stronger tenant protections" (H2.U), anti-displacement work (H2.R, H2.T, p. 43) and rent restrictions tied to city repair funds (H1.H, p. 42).</td>
                 <td>Recommends the Council "explore rent stabilization," with a CPI-linked cap, limits between tenants, small-landlord exemptions, capped capital pass-throughs and 90 days' notice (pp. 30–33).</td>
                 <td><span class="tag fit-mixed">Task Force only</span></td></tr>
-            <tr><td>3. Convert vacant buildings</td>
-                <td>Redevelopment Agency land banking (H1.E); vacant-lot enforcement (H1.F); buying and deed-restricting lower-rent buildings (H1.G); reuse of mills and offices (H2.D); rehab of blighted multifamily houses (H2.H, all p. 42). Warns that conversions are hard, citing the stalled "Superman Building" (p. 39).</td>
-                <td>A public land bank (p. 17); a city-run social housing developer (pp. 18–20); community land trusts (p. 23); more Housing Trust funding (p. 21); a public list of city-owned sites for shelter and housing (p. 41).</td>
+            <tr><td>3. Vacancy tax and owner partnerships</td>
+                <td>Repair funds and loans for existing buildings (H1.B, H1.C), paired with rent restrictions (H1.H); Redevelopment Agency land banking (H1.E); vacant-lot enforcement (H1.F); reuse of mills and offices (H2.D); rehab of blighted multifamily houses (H2.H, all p. 42). No vacancy tax beyond the existing Non-Utilization Tax. Warns that conversions are hard, citing the stalled "Superman Building" (p. 39).</td>
+                <td>A vacancy tax on habitable empty homes, with revenue for affordable housing (pp. 26–27); a public land bank (p. 17); a city-run social housing developer (pp. 18–20); community land trusts (p. 23); more Housing Trust funding (p. 21); a public list of city-owned sites for shelter and housing (p. 41).</td>
                 <td><span class="tag fit-strong">Strong</span></td></tr>
           </tbody>
         </table>
-        <p class="note">Option 2 has the backing of the Council's own Task Force but is not in the Comprehensive Plan the Council adopted in 2024. A rent ordinance is not a zoning measure, so the state consistency rule may not apply to it directly, but it would go beyond the city's adopted plan. The Task Force also recommends tools outside these three options, including a citywide rental registry, a ban on rent-setting algorithms, a vacancy tax on habitable empty homes and a tenant right of first refusal when buildings are sold (pp. 26–35).</p>
+        <p class="note">Option 2 has the backing of the Council's own Task Force but is not in the Comprehensive Plan the Council adopted in 2024. A rent ordinance is not a zoning measure, so the state consistency rule may not apply to it directly, but it would go beyond the city's adopted plan. The Task Force also recommends tools outside these three options, including a citywide rental registry, a ban on rent-setting algorithms and a tenant right of first refusal when buildings are sold (pp. 26–35).</p>
       </div>
 
       <div class="funding" id="funding">
@@ -198,6 +280,7 @@
             <tr><th scope="col">Tool</th><th scope="col">Size</th><th scope="col">Notes</th></tr>
           </thead>
           <tbody>
+            <tr><td>Vacancy tax (proposed)</td><td>Depends on the rate: about $3.4M a year at 2% of assessed value on the vacant homes in the city's list, before owners respond (<a href="calculator.html">calculator</a>)</td><td>Falls as owners fill or convert their buildings, which is the goal. Best used to pay for renovation agreements and joint ownership deals, alongside the sources below.</td></tr>
             <tr><td>Providence Housing Trust (run by the Redevelopment Agency)</td><td>10% of annual tax-stabilization revenue; first bond of $24.75M closed in 2021</td><td>Gap financing, acquisition and rehab. Also funded with federal recovery funds. Expected to produce close to 1,000 new homes by 2025.</td></tr>
             <tr><td>Community Development Block Grant (CDBG)</td><td>About $5M a year</td><td>Federal grant for housing rehab and construction for low- and moderate-income residents. Declining in recent years.</td></tr>
             <tr><td>HOME Investment Partnerships</td><td>About $1.5M a year</td><td>Federal grant; also declining.</td></tr>
@@ -206,13 +289,19 @@
             <tr><td>Rehabilitation revolving loan fund</td><td>Funded by Housing Court fines</td><td>Started in 2023 for code repairs in properties whose owners show financial hardship.</td></tr>
           </tbody>
         </table>
-        <p class="note">Source: <a href="https://www.providenceri.gov/comp-plan/">Providence Comprehensive Plan</a>, pp. 40–41. The plan was written before 2025, so whether the Housing Trust reached about 1,000 homes by 2025 should be checked with the Redevelopment Agency.</p>
+        <p class="note">Sources: vacancy tax, this site's calculator; others, <a href="https://www.providenceri.gov/comp-plan/">Providence Comprehensive Plan</a>, pp. 40–41. The plan was written before 2025, so whether the Housing Trust reached about 1,000 homes by 2025 should be checked with the Redevelopment Agency.</p>
       </div>
 
       <a class="map-cta" href="property-map.html">
         <span class="map-cta-kicker">Full-screen map</span>
         <strong>Where could Option 3 happen?</strong>
         <span>The Council's Task Force asked the city to keep a public list of city-owned sites for housing and shelter (p. 41). This map is a start: every parcel owned by the City, the Redevelopment Agency, the Public Buildings Authority and the Housing Authority, plus 722 vacant buildings. Each category can be shown or hidden. →</span>
+      </a>
+
+      <a class="map-cta" href="calculator.html">
+        <span class="map-cta-kicker">Calculator</span>
+        <strong>What could the vacancy tax and owner partnerships do?</strong>
+        <span>Set a tax rate on Providence's vacant property, decide how owners respond, how much of each renovation the city pays, and see how many renter households it lifts out of cost burden. →</span>
       </a>
     </section>
 
@@ -226,6 +315,152 @@
         <li><strong>Equity.</strong> Prioritize benefits for the lowest-income renters and promote inclusive prosperity.</li>
         <li><strong>Consistency with city plans.</strong> Favor options the city's adopted Comprehensive Plan already supports. Zoning changes must be consistent with the plan under state law, and options the plan does not mention lack its backing even when they are not zoning measures. The Council's 2025 Task Force report shows which options the Council itself has backed (see <a href="#plan-fit">how the options fit</a>).</li>
       </ul>
+    </section>
+    <section id="outcomes">
+      <h2><span class="num">5</span> Projected outcomes</h2>
+      <p>Each option is rated against the six criteria from Step 4 and compared with a baseline: what happens if the Council adds nothing new. Every rating reads the same way: <strong>High means the option performs well on that criterion</strong>, so a low cost or a small delay rates High. The evidence column gives the reason for each rating, using Providence's own data where it exists and studies of other cities where it does not.</p>
+      <p class="rating-key"><span class="tag r-high">High</span> performs well <span class="tag r-med">Medium</span> mixed or uncertain <span class="tag r-low">Low</span> performs poorly</p>
+
+      <div class="outcome">
+        <h3>Baseline: keep current policy</h3>
+        <p class="how"><strong>How it works.</strong> The city keeps its current tools: the Housing Trust, the Non-Utilization Tax, the 2023 tax cut for apartment buildings, and the 2026 state laws on parking and zoning. Nothing new is added.</p>
+        <p class="proj"><strong>Projected outcome:</strong> the burden rate stays at or above half of renters.</p>
+        <table class="outcome-table">
+          <thead><tr><th scope="col">Criterion</th><th scope="col">Rating</th><th scope="col">Evidence</th></tr></thead>
+          <tbody>
+            <tr><td>Reduce rent burden</td><td><span class="tag r-low">Low</span></td><td>The share of renters paying 30% or more rose from 43.0% in 2021 to 53.4% in 2024 under these same tools. From 2021 to 2025, rent rose 19% after inflation while the median renter income fell 6% (Figures 3 and 4).</td></tr>
+            <tr><td>Expand supply</td><td><span class="tag r-med">Medium</span></td><td>2,920 building permits from 2021 to 2025, close to the Housing 2030 target of 3,010 homes. How many of them will be affordable is not reported.</td></tr>
+            <tr><td>Efficiency</td><td><span class="tag r-med">Medium</span></td><td>The 2026 state laws cap parking requirements and speed up land-use appeals. The city's own permitting rules and fees are unchanged.</td></tr>
+            <tr><td>Economies of scale</td><td><span class="tag r-low">Low</span></td><td>No program grows. The federal block grants the city relies on (CDBG, HOME) are shrinking.</td></tr>
+            <tr><td>Equity</td><td><span class="tag r-low">Low</span></td><td>The income limit of the lowest fifth of Providence households grew 18% after inflation from 2010 to 2025, against 39–47% for the middle fifths. There is about one affordable home for every three eligible households.</td></tr>
+            <tr><td>Consistency with city plans</td><td><span class="tag r-high">High</span></td><td>Current policy follows the adopted Comprehensive Plan.</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="outcome">
+        <h3>Option 1: Cut the cost of building</h3>
+        <p class="how"><strong>How it works.</strong> The Council adopts the Task Force's permitting package (fast-track review and lower fees for affordable projects, pre-approved building designs, a "Bridge" tax stabilization agreement) and the Comprehensive Plan's zoning changes: accessory dwelling units, "missing middle" housing and denser building along transit. It builds on the 2026 state parking and zoning laws.</p>
+        <p class="proj"><strong>Projected outcome:</strong> more homes and lower rent growth, arriving over several years.</p>
+        <table class="outcome-table">
+          <thead><tr><th scope="col">Criterion</th><th scope="col">Rating</th><th scope="col">Evidence</th></tr></thead>
+          <tbody>
+            <tr><td>Reduce rent burden</td><td><span class="tag r-med">Medium</span></td><td>New large buildings lower rents in nearby buildings by 5–7% (Asquith, Mast and Reed 2023). Six years after Auckland's 2016 upzoning, rents for three-bedroom homes were 22–35% below what they would otherwise have been (Greenaway-McGrevy, working paper). The effect is real but takes years to arrive.</td></tr>
+            <tr><td>Expand supply</td><td><span class="tag r-high">High</span></td><td>Auckland's permits per person roughly doubled within five years. Scale matters: a narrow upzoning in Chicago produced no extra permits in five years (<a href="https://urbanaffairsreview.squarespace.com/uar-archive/2019/03/29/upzoning-chicago-impacts-of-a-zoning-reform-on-property-values-and-housing-construction">Freemark 2020</a>), so the changes should cover large parts of the city.</td></tr>
+            <tr><td>Efficiency</td><td><span class="tag r-high">High</span></td><td>Cutting regulatory cost and delay is the option's purpose.</td></tr>
+            <tr><td>Economies of scale</td><td><span class="tag r-high">High</span></td><td>A rule change costs little to run and applies to every project. A pattern book of designs is drawn once and reused.</td></tr>
+            <tr><td>Equity</td><td><span class="tag r-low">Low</span></td><td>New market-rate homes reach the lowest-income renters last, as higher-income renters move up and free older units. Inclusionary zoning (Plan H2.M) can set aside a share of new homes for them.</td></tr>
+            <tr><td>Consistency with city plans</td><td><span class="tag r-high">High</span></td><td>Comprehensive Plan H2.F, H2.N, H2.S, H4.F and H5.A; Task Force p. 16.</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="outcome">
+        <h3>Option 2: Rent stabilization</h3>
+        <p class="how"><strong>How it works.</strong> The ordinance the Council passed in April 2026 caps yearly increases at 4% on covered units, lets owners pass through half of any property tax increase above 5% (up to 10% in total) and lets them petition for up to 10%. It exempts new construction and conversions of nonresidential buildings for 15 years, and buildings of one to three units where the owner lives (Sec. 13-73, 13-78).</p>
+        <p class="proj"><strong>Projected outcome:</strong> immediate protection for current tenants, at some cost to supply.</p>
+        <table class="outcome-table">
+          <thead><tr><th scope="col">Criterion</th><th scope="col">Rating</th><th scope="col">Evidence</th></tr></thead>
+          <tbody>
+            <tr><td>Reduce rent burden</td><td><span class="tag r-med">Medium</span></td><td>Tenants in covered units are protected from large increases in the first year, but rents that are already too high are not lowered. In San Francisco, rent control kept covered tenants in their homes, but rents across the city rose about 5% (<a href="https://www.aeaweb.org/articles?id=10.1257/aer.20181289">Diamond, McQuade and Qian 2019</a>).</td></tr>
+            <tr><td>Expand supply</td><td><span class="tag r-low">Low</span></td><td>San Francisco landlords cut the supply of covered rentals by 15% by converting them to condos and other uses (same study). In St. Paul, property values fell 6–8% (<a href="https://www.nber.org/papers/w30083">Ahern and Giacoletti</a>), and the city exempted new construction permanently in May 2025. Providence's 15-year exemption limits this risk but does not remove it.</td></tr>
+            <tr><td>Efficiency</td><td><span class="tag r-low">Low</span></td><td>Adds a rent board, petitions and compliance work, and raises the risk builders price in.</td></tr>
+            <tr><td>Economies of scale</td><td><span class="tag r-high">High</span></td><td>One office's fixed cost is spread over tens of thousands of covered units, with little public spending per household protected.</td></tr>
+            <tr><td>Equity</td><td><span class="tag r-med">Medium</span></td><td>Protects long-time low-income tenants from displacement, but it is not targeted by income, and renters looking for a new home face the higher rents on uncovered units.</td></tr>
+            <tr><td>Consistency with city plans</td><td><span class="tag r-low">Low</span></td><td>Not in the Comprehensive Plan; backed by the Task Force only. Whether state law allows local rent control is unsettled.</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="outcome">
+        <h3>Option 3: Vacancy tax and owner partnerships</h3>
+        <p class="how"><strong>How it works.</strong> The city expands the Non-Utilization Tax to habitable homes left empty and spends the revenue on rent subsidies and on renovation agreements and joint ownership with owners of vacant buildings. Owners who convert have the tax waived.</p>
+        <p class="proj"><strong>Projected outcome:</strong> targeted help for a few hundred households.</p>
+        <table class="outcome-table">
+          <thead><tr><th scope="col">Criterion</th><th scope="col">Rating</th><th scope="col">Evidence</th></tr></thead>
+          <tbody>
+            <tr><td>Reduce rent burden</td><td><span class="tag r-low">Low</span></td><td>With the <a href="calculator.html">calculator</a>'s default settings (a 2% tax, revenue split between subsidies and partnerships), 90 households are lifted out of cost burden in year 1 and 267 by year 10, out of 22,192. The burden rate moves from 53.4% to 52.7%.</td></tr>
+            <tr><td>Expand supply</td><td><span class="tag r-med">Medium</span></td><td>About 1,000 taxable vacant homes are on the city's list. Vancouver's empty homes fell 36% in the tax's first four years and below 1,000 by 2025 (<a href="https://vancouver.ca/files/cov/2026-empty-homes-tax-annual-report.pdf">City of Vancouver</a>). Renovated homes also improve an old housing stock.</td></tr>
+            <tr><td>Efficiency</td><td><span class="tag r-med">Medium</span></td><td>One point of contact and the tax waiver ease conversion, but each deal is negotiated and conversions are costly: the Comprehensive Plan cites the stalled Superman Building (p. 39). Owner declarations and audits need staff.</td></tr>
+            <tr><td>Economies of scale</td><td><span class="tag r-low">Low</span></td><td>Deals are made one building at a time, and revenue falls as owners fill their buildings, which is the goal.</td></tr>
+            <tr><td>Equity</td><td><span class="tag r-high">High</span></td><td>Subsidies and affordable-rent agreements go to the income levels the Council chooses.</td></tr>
+            <tr><td>Consistency with city plans</td><td><span class="tag r-high">High</span></td><td>Comprehensive Plan H1.B, H1.C, H1.E, H1.H, H2.D and H2.H; Task Force pp. 17–27.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="note">Studies of other cities are cited by author and year. Auckland and Asquith, Mast and Reed figures are from working-paper versions. The calculator's results depend on its settings; open it to test other tax rates and owner responses.</p>
+    </section>
+
+    <section id="tradeoffs">
+      <h2><span class="num">6</span> Confronting the trade-offs</h2>
+      <p>The six criteria count equally. The ratings are compared side by side, not added into a score: the question is which option does well where it matters and whose weak spots another option can cover.</p>
+      <div class="table-scroll">
+      <table class="matrix">
+        <thead>
+          <tr><th scope="col">Option</th><th scope="col">Reduce burden</th><th scope="col">Expand supply</th><th scope="col">Efficiency</th><th scope="col">Economies of scale</th><th scope="col">Equity</th><th scope="col">City plans</th></tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row">Baseline</th><td><span class="tag r-low">Low</span></td><td><span class="tag r-med">Medium</span></td><td><span class="tag r-med">Medium</span></td><td><span class="tag r-low">Low</span></td><td><span class="tag r-low">Low</span></td><td><span class="tag r-high">High</span></td></tr>
+          <tr class="rec"><th scope="row">1. Cut the cost of building <span class="rec-label">Primary</span></th><td><span class="tag r-med">Medium</span></td><td><span class="tag r-high">High</span></td><td><span class="tag r-high">High</span></td><td><span class="tag r-high">High</span></td><td><span class="tag r-low">Low</span></td><td><span class="tag r-high">High</span></td></tr>
+          <tr><th scope="row">2. Rent stabilization</th><td><span class="tag r-med">Medium</span></td><td><span class="tag r-low">Low</span></td><td><span class="tag r-low">Low</span></td><td><span class="tag r-high">High</span></td><td><span class="tag r-med">Medium</span></td><td><span class="tag r-low">Low</span></td></tr>
+          <tr class="rec supp"><th scope="row">3. Vacancy tax and owner partnerships <span class="rec-label">Supplemental</span></th><td><span class="tag r-low">Low</span></td><td><span class="tag r-med">Medium</span></td><td><span class="tag r-med">Medium</span></td><td><span class="tag r-low">Low</span></td><td><span class="tag r-high">High</span></td><td><span class="tag r-high">High</span></td></tr>
+        </tbody>
+      </table>
+      </div>
+      <p class="note">Shaded rows are recommended. High means the option performs well on that criterion.</p>
+
+      <h3>What the Council gives up with each choice</h3>
+      <ul class="tradeoffs">
+        <li><strong>Speed against lasting effect.</strong> Rent stabilization protects tenants in its first year. New supply takes three to six years to lower rents, but its effect lasts and does not depend on enforcement. A Council that wants relief before the next election would lean to Option 2; one that wants the burden rate lower in 2032 would lean to Option 1.</li>
+        <li><strong>Protecting current tenants against adding homes.</strong> Option 2 keeps tenants in place but, on the evidence from San Francisco and St. Paul, slows the supply that Option 1 is trying to grow. The two pull in opposite directions unless the new-construction exemption is kept.</li>
+        <li><strong>Reach against targeting.</strong> Option 1 reaches the whole market but helps the lowest-income renters last. Option 3 helps exactly the households the Council chooses but only a few hundred of them. Each option's weakness is the other's strength, which is why they work as a pair.</li>
+        <li><strong>A tax meant to shrink.</strong> The vacancy tax works best when owners stop paying it. Its revenue falls each year, so the partnerships need other money from the <a href="#funding">funding table</a> as well.</li>
+      </ul>
+
+      <h3>Why Option 1 leads</h3>
+      <p>Option 1 is the only option rated High on supply, efficiency, economies of scale and city plans, and it is never Low on reducing burden. Its one Low is equity, which is exactly where Option 3 is High, so the two together leave no criterion uncovered. Rent stabilization is High only on economies of scale and Low on supply, efficiency and city plans; it does better than the other options only on speed, which is not one of the six criteria.</p>
+    </section>
+
+    <section id="recommendation">
+      <h2><span class="num">7</span> Recommendation</h2>
+      <p class="rec-lede">Cut the cost of building as the primary strategy, and add the vacancy tax with owner partnerships to reach the lowest-income renters.</p>
+      <div class="rec-grid">
+        <div class="rec-box primary">
+          <p class="rec-kicker">Primary: Option 1</p>
+          <h3>Cut the cost of building</h3>
+          <ul>
+            <li>Adopt the Task Force's permitting package: fast-track review and lower fees for affordable projects, a pattern book of pre-approved designs, and the "Bridge" tax stabilization agreement (p. 16).</li>
+            <li>Allow accessory dwelling units and "missing middle" housing citywide and denser building along transit (Plan H2.F, H5.A), building on the 2026 state laws.</li>
+            <li>Pair it with inclusionary zoning (Plan H2.M) so a share of the new homes is affordable, which answers Option 1's weakness on equity.</li>
+          </ul>
+        </div>
+        <div class="rec-box">
+          <p class="rec-kicker">Supplemental: Option 3</p>
+          <h3>Vacancy tax and owner partnerships</h3>
+          <ul>
+            <li>Expand the Non-Utilization Tax to habitable homes left empty, at a rate tested in the <a href="calculator.html">calculator</a>.</li>
+            <li>Spend the revenue on renovation agreements and joint ownership, and waive the tax for owners who convert.</li>
+            <li>Set the income levels for subsidies and affordable-rent agreements low, so the help reaches the renters Option 1 reaches last.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="note rs-note">
+        <p><strong>If rent stabilization returns.</strong> The Council passed a 4% rent stabilization ordinance on April 16, 2026. Mayor Smiley vetoed it the next day, and the override failed by one vote. David Morales, elected mayor on November 3, 2026, has pledged to reintroduce it in his first 100 days (<a href="https://www.bostonglobe.com/2026/11/03/metro/ri-general-election-results-providence-mayor-david-morales/">Boston Globe</a>). Option 2 rated no better than the baseline on most criteria, so it is not recommended. If the Council passes it anyway, keeping the 15-year exemption for new construction and conversions (Sec. 13-78(m)) keeps it from working against Options 1 and 3.</p>
+      </div>
+
+      <h3>Implementation barriers and how to get past them</h3>
+      <table class="barriers">
+        <thead><tr><th scope="col">Barrier</th><th scope="col">How to get past it</th></tr></thead>
+        <tbody>
+          <tr><td>Time</td><td>New homes take years. Start with the changes that act fastest (fees and permit review), and track the burden rate each year with the ACS figures in Figure 3.</td></tr>
+          <tr><td>Neighborhood opposition</td><td>Pre-approved designs and approval by right reduce the case-by-case hearings where projects stall. Start along transit corridors, where the Comprehensive Plan already calls for density.</td></tr>
+          <tr><td>Legal authority</td><td>Ask the City Solicitor whether the Non-Utilization Tax can be expanded by ordinance or needs approval from the General Assembly.</td></tr>
+          <tr><td>Enforcement</td><td>Use owner declarations with audits, as Vancouver does, starting from the city's list of 722 vacant properties.</td></tr>
+          <tr><td>Funding</td><td>Vacancy tax revenue falls as it works. Combine it with the Housing Trust, CDBG, HOME and tax credits from the <a href="#funding">funding table</a>.</td></tr>
+          <tr><td>Conversion cost</td><td>Start with smaller residential buildings, where renovation costs less per home, before attempting large office conversions like the Superman Building.</td></tr>
+        </tbody>
+      </table>
     </section>
   </main>
 

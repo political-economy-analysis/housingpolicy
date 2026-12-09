@@ -6,7 +6,7 @@
 
 # Providence Rental Market
 
-**Project website:** https://political-economy-analysis.github.io/housingpolicy/ presents this proposal (problem and audience, data with figures and an interactive neighborhood map, policy alternatives, and criteria), plus a [full-screen map of publicly owned land](https://political-economy-analysis.github.io/housingpolicy/property-map.html) and a [list of 2026 Rhode Island housing laws](https://political-economy-analysis.github.io/housingpolicy/laws.html). The site's files are in `docs/`. The text below summarizes the website; the site has the figures, sources and page citations.
+**Project website:** https://political-economy-analysis.github.io/housingpolicy/ presents this proposal (problem and audience, data with figures and an interactive neighborhood map, policy alternatives, and criteria), plus a [vacancy tax calculator](https://political-economy-analysis.github.io/housingpolicy/calculator.html) for Option 3, a [full-screen map of publicly owned land](https://political-economy-analysis.github.io/housingpolicy/property-map.html) and a [list of 2026 Rhode Island housing laws](https://political-economy-analysis.github.io/housingpolicy/laws.html). The site's files are in `docs/`. The text below summarizes the website; the site has the figures, sources and page citations.
 
 **Policy question:** What should the Providence City Council do to reduce the share of renter households that spend more than 30% of their income on housing?
 
@@ -23,8 +23,9 @@ Rent in Providence takes a growing share of household income. In 2024, 53.4% of 
 
 ## Step 2: The data
 
-- **Main source:** U.S. Census Bureau, American Community Survey 1-year estimates, table B25070, for Providence city and the Providence-Warwick metro area, 2019 and 2021–2024 (`acs_rent_burden_providence.csv`). Figure 2 on the website, made by `make_figure.py`.
-- **Providence 2026 Property Tax Roll:** owner-occupancy, building type and assessed value for 44,090 parcels, summarized for the 25 neighborhoods (Figure 3, `make_neighborhood_map.py`) and used to find publicly owned land (`find_public_parcels.py`).
+- **Main source:** U.S. Census Bureau, American Community Survey 1-year estimates, table B25070, for Providence city and the Providence-Warwick metro area, 2010–2025 except 2020 (`acs_rent_burden_providence.csv`). Figure 2 on the website (share burdened, city vs. metro, 2019–2024) is made by `make_figure.py`; Figure 3 (counts of cost-burdened and severely burdened Providence renters, 2010–2025, with margins of error) by `make_burden_trend_figure.py`. The 2025 estimate counts far fewer renter households than 2024 (37,214 vs. 43,560), so its 59.1% share should be read with caution.
+- **Renter income vs. rent:** ACS 1-year median renter household income (B25119), household income fifths (B19080), median gross rent (B25064) and rent as a share of renter income (B25071) for Providence city, 2010–2025, in 2025 dollars using the BLS CPI-U (`acs_income_rent_providence.csv`, from `fetch_acs_income.py`). Figure 4, made by `make_income_rent_figure.py`. After inflation, rent rose 1.6% from 2010 to 2019 while median renter income rose 28%; from 2021 to 2025 rent rose 19% while median renter income fell 6% (within its margin of error). These are yearly snapshots of whoever rented, not the same households over time.
+- **Providence 2026 Property Tax Roll:** owner-occupancy, building type and assessed value for 44,090 parcels, summarized for the 25 neighborhoods (Figure 5, `make_neighborhood_map.py`) and used to find publicly owned land (`find_public_parcels.py`).
 - **HousingWorks RI, 2026 Housing Fact Book:** incomes needed to rent and buy, cost burden, affordable housing stock and permits (`hfb2026_providence.csv`; Figure 1, `make_affordability_figure.py`).
 - **RIHousing Annual Rent Survey:** average two-bedroom rent, $2,184 in 2020 (in 2025 dollars) to $2,396 in 2025.
 - **Providence Comprehensive Plan** (adopted November 22, 2024), housing chapter, and the **City Council's 2025 Housing Crisis Task Force Report:** used to check each option against existing city policy.
@@ -57,8 +58,8 @@ Background sources from the original proposal:
 The state already acted in 2026: it capped parking requirements near transit and revised zoning rules for multifamily housing, but passed no law on rent levels and barred cities from banning short-term rentals on compliant platforms.
 
 - **Option 1: Cut the cost of building.** Work with the state to remove zoning and permitting rules that raise the cost of multifamily housing and slow its construction. *Fit:* strong. The Comprehensive Plan calls for ADUs, "missing middle" housing, faster permitting and transit zoning; the Task Force adds fast-track permitting and lower fees for affordable projects.
-- **Option 2: Rent stabilization.** Pass a local ordinance that limits annual rent increases on existing units. *Fit:* recommended for exploration by the Council's Task Force (a CPI-linked cap, small-landlord exemptions, 90 days' notice), but not in the Comprehensive Plan.
-- **Option 3: Convert vacant buildings.** Combine public funds and private investment to renovate the city's old industrial and vacant buildings into affordable housing. *Fit:* strong. The plan calls for Redevelopment Agency land banking and reuse of old buildings; the Task Force recommends a public land bank and a public list of city-owned sites. Funding tools include the Providence Housing Trust, CDBG and HOME grants and housing tax credits.
+- **Option 2: Rent stabilization.** Pass a local ordinance that limits annual rent increases on existing units. *Fit:* recommended for exploration by the Council's Task Force (a CPI-linked cap, small-landlord exemptions, 90 days' notice), but not in the Comprehensive Plan. The Council passed a 4% cap on April 16, 2026; Mayor Smiley vetoed it and the override failed by one vote. Mayor-elect David Morales has pledged to reintroduce it in his first 100 days.
+- **Option 3: Vacancy tax and owner partnerships.** Expand the 10% Non-Utilization Tax to habitable homes left empty, as the Council's Task Force recommends (pp. 26–27, citing Vancouver's 3% Empty Homes Tax and Washington, D.C.'s $5 per $100), and use the revenue to work with owners of vacant buildings to turn them into affordable housing: renovation agreements (city grants or loans for rehab in exchange for affordable rents), joint ownership with the Redevelopment Agency, the Housing Trust or nonprofit partners, a tax waiver for owners who convert by a deadline, sale to a public land bank or land trust, and one point of contact at City Hall for permits and repairs. *Fit:* strong. The Comprehensive Plan calls for repair funds paired with rent restrictions (H1.B, H1.C, H1.H), Redevelopment Agency land banking (H1.E) and reuse of old buildings; the Task Force recommends the vacancy tax, a public land bank, social housing and community land trusts. Other funding includes the Providence Housing Trust, CDBG and HOME grants and housing tax credits. The website's [vacancy tax calculator](https://political-economy-analysis.github.io/housingpolicy/calculator.html) estimates the revenue, the homes converted and the effect on rent burden.
 
 ## Step 4: Criteria
 
@@ -69,9 +70,46 @@ The state already acted in 2026: it capped parking requirements near transit and
 - **Equity.** Prioritize benefits for the lowest-income renters and promote inclusive prosperity.
 - **Consistency with city plans.** Favor options the Comprehensive Plan already supports; the Task Force report shows which options the Council itself has backed.
 
-## Steps 5–8 (final project)
+## Step 5: Projected outcomes
 
-Project the outcomes, confront the trade-offs, decide, and tell the story. To be completed for the final project.
+Each option and a baseline (no new policy) is rated High, Medium or Low on each criterion. High always means the option performs well, so a low cost or a short delay rates High. The website gives the evidence behind every rating.
+
+- **Baseline.** The burden rate stays at or above half of renters: it rose from 43.0% (2021) to 53.4% (2024) under current tools, while rent rose 19% after inflation and the median renter income fell 6% (2021–2025). Permits are near the Housing 2030 target, but their affordability is unknown.
+- **Option 1: Cut the cost of building.** More homes and slower rent growth, over several years. New large buildings lower nearby rents 5–7% (Asquith, Mast and Reed 2023); Auckland's 2016 upzoning roughly doubled permits per person within five years and left three-bedroom rents 22–35% lower six years later (Greenaway-McGrevy, working paper). A narrow upzoning in Chicago added no permits in five years (Freemark 2020). Weak on equity unless paired with inclusionary zoning.
+- **Option 2: Rent stabilization.** Immediate protection for current tenants, at some cost to supply. In San Francisco, rent control kept covered tenants in place but landlords cut covered rental supply 15% and rents across the city rose about 5% (Diamond, McQuade and Qian 2019); St. Paul's property values fell 6–8% (Ahern and Giacoletti). Providence's ordinance exempts new construction and conversions for 15 years. Not in the Comprehensive Plan.
+- **Option 3: Vacancy tax and owner partnerships.** Targeted help for a few hundred households. With the calculator's defaults, 90 households leave cost burden in year 1 and 267 by year 10; the burden rate moves from 53.4% to 52.7%. Vancouver's empty homes fell 36% in the tax's first four years.
+
+## Step 6: Trade-offs
+
+The six criteria count equally. Ratings are compared side by side, not added into a score.
+
+| Option | Reduce burden | Expand supply | Efficiency | Economies of scale | Equity | City plans |
+|---|---|---|---|---|---|---|
+| Baseline | Low | Medium | Medium | Low | Low | High |
+| **1. Cut the cost of building** (primary) | Medium | High | High | High | Low | High |
+| 2. Rent stabilization | Medium | Low | Low | High | Medium | Low |
+| **3. Vacancy tax and owner partnerships** (supplemental) | Low | Medium | Medium | Low | High | High |
+
+- **Speed against lasting effect.** Rent stabilization acts in year one; new supply takes three to six years but does not depend on enforcement.
+- **Protecting tenants against adding homes.** Option 2 slows the supply Option 1 is trying to grow, unless the new-construction exemption is kept.
+- **Reach against targeting.** Option 1 reaches the whole market but helps the lowest-income renters last; Option 3 helps exactly the households the Council chooses, but few of them. Each covers the other's weakness.
+- **A tax meant to shrink.** Vacancy tax revenue falls as owners fill their buildings, so the partnerships need other funding too.
+
+Option 1 is the only option rated High on supply, efficiency, economies of scale and city plans, and its one Low (equity) is where Option 3 is High, so together they leave no criterion uncovered. Rent stabilization does better only on speed, which is not one of the six criteria.
+
+## Step 7: Recommendation
+
+**Primary: cut the cost of building (Option 1).** Adopt the Task Force's permitting package (fast-track review, lower fees for affordable projects, pre-approved designs, the "Bridge" tax stabilization agreement), allow ADUs and "missing middle" housing citywide with denser building along transit, and pair it with inclusionary zoning so a share of new homes is affordable.
+
+**Supplemental: vacancy tax and owner partnerships (Option 3).** Expand the Non-Utilization Tax to habitable empty homes, spend the revenue on renovation agreements and joint ownership, waive the tax for owners who convert, and set income levels low so the help reaches the renters Option 1 reaches last.
+
+**If rent stabilization returns.** Option 2 rated no better than the baseline on most criteria, so it is not recommended. If the Council passes it under Mayor-elect Morales, keeping the 15-year exemption for new construction and conversions (Sec. 13-78(m)) keeps it from working against Options 1 and 3.
+
+**Implementation barriers:** time (start with fees and permit review; track the burden rate yearly), neighborhood opposition (pre-approved designs and approval by right, starting on transit corridors), legal authority (ask the City Solicitor whether the Non-Utilization Tax can be expanded by ordinance), enforcement (owner declarations with audits, as in Vancouver), funding (combine the tax with the Housing Trust, CDBG, HOME and tax credits) and conversion cost (start with smaller residential buildings).
+
+## Step 8: Tell the story
+
+To be completed for the final project.
 
 ## Data sources and collection dates
 
@@ -84,13 +122,15 @@ Most data was collected between September 30 and October 15, 2026; the 2026 tax 
 | Providence 2020 Property Tax Roll | [Providence Open Data](https://data.providenceri.gov/Neighborhoods/2020-Property-Tax-Roll/y9h5-fefu) | September 30, 2026 | not in this repo (13.7 MB) |
 | Providence 2026 Property Tax Roll (44,090 rows; fiscal year 2026, published October 20, 2026). **Used by all current scripts.** | [Providence Open Data](https://data.providenceri.gov/Finance/2026-Property-Tax-Roll/p9dd-mw2m/about_data) | December 2, 2026 | `2026_Property_Tax_Roll.csv` |
 | Providence 2025 Property Tax Roll (44,372 rows; earlier version, kept for reference) | [Providence Open Data](https://data.providenceri.gov/Finance/2025-Property-Tax-Roll/6ub4-iebe/about_data) | October 14, 2026 | `2025_Property_Tax_Roll.csv` |
-| Census ACS 1-year: rent burden (B25070), median gross rent (B25064) and renter households (B25003) for Providence city and the Providence-Warwick MSA; 2019 and 2021-2024 | [Census API, ACS 1-year](https://www.census.gov/data/developers/data-sets/acs-1year.html) | October 14, 2026 | `acs_rent_burden_providence.csv` |
+| Census ACS 1-year: rent burden (B25070), median gross rent (B25064) and renter households (B25003) for Providence city and the Providence-Warwick MSA; 2010-2025 (no 2020 release), with 90% margins of error for the burdened counts | [Census API, ACS 1-year](https://www.census.gov/data/developers/data-sets/acs-1year.html) | October 14, 2026 (2019, 2021-2024); December 9, 2026 (2010-2018, 2025, margins of error; earlier rows unchanged) | `acs_rent_burden_providence.csv` |
 | RIHousing Annual Rent Survey: average rent by municipality, 2025 vs. 2020 (39 municipalities) | [RIHousing Rent Survey](https://www.rihousing.com/public-information/rihousing-reports/ri-housing-rent-survey/) | October 14, 2026 | `rihousing_rent_survey_municipal.csv` |
 | RI General Assembly: 2026 Public Laws list (427 chapters), coded Housing or Other per `CODEBOOK_RI_LEGISLATURE.md` | [RI Law Revision Office](https://webserver.rilegislature.gov/Lawrevision/plshort/pl2026sub.htm) | October 15, 2026 | `ri_legislature_public_laws_2026.csv` |
 | Full text of the 32 RI 2026 public laws coded Housing (16 House/Senate pairs), from each chapter's page | `chapter_url` values in `ri_legislature_public_laws_2026.csv` (e.g. [chapter 242](http://webserver.rilegislature.gov/PublicLaws/law26/law26242.htm)) | October 15, 2026 | `ri_housing_laws_2026.csv` |
 | HousingWorks RI at RWU, 2026 Housing Fact Book (July 2026), Providence profile p. 64 and regional page p. 25 | [HousingWorks RI Fact Books](https://www.housingworksri.org/research-policy/publications-reports/fact-books) | December 2, 2026 | `hfb2026_providence.csv` (figures transcribed by hand, with page numbers) |
 | City of Providence Comprehensive Plan, chapter 4 Housing (printed pp. 36–45; PDF pages 38–47). Adopted by the City November 22, 2024; approved by the State January 29, 2026. Cited on the website by strategy code (H1–H6) and printed page. | [City of Providence](https://www.providenceri.gov/comp-plan/) | December 2, 2026 | not in this repo (36 MB PDF) |
 | Providence City Council, 2025 Housing Crisis Task Force Report (46 pages). Cited on the website by printed page. Its eviction figure (24,000+ since March 2020, citing Eviction Lab) was not checked against Eviction Lab's data, which blocks automated access. The Council seal on the website is cropped from this report's cover. | [City Council Housing Hub](https://council.providenceri.gov/housinghub/) | December 2, 2026 | not in this repo |
+| Census ACS 1-year, Providence city, 2010-2025: median household income by tenure (B25119, with margin for renters), household income quintile limits (B19080), median gross rent (B25064, with margin), median gross rent as a share of renter income (B25071); BLS CPI-U, U.S. city average, all items (CUUR0000SA0) | [Census API](https://www.census.gov/data/developers/data-sets/acs-1year.html); [BLS API](https://www.bls.gov/developers/) | December 9, 2026 | `acs_income_rent_providence.csv` |
+| U.S. Census Bureau 2024 cartographic boundary county subdivisions (1:500k, RI and MA) and 2024 TIGER/Line area water (Providence, Bristol and Kent counties in RI; Bristol County in MA), for the clean base map | [Census TIGER/Line and cartographic boundary files](https://www2.census.gov/geo/tiger/) | December 6, 2026 | `docs/data/basemap.js` (built by `make_basemap.py`) |
 | City of Providence neighborhood boundaries (25 neighborhoods) | [City of Providence GIS layer](https://services6.arcgis.com/wv9mHoqblhTsnqdG/arcgis/rest/services/Providence_Neighborhoods_Basic_Demographics/FeatureServer/0) | December 2, 2026 | `providence_neighborhoods.geojson` |
 
 The Census Rental Housing Finance Survey (RHFS) API was tried and not used: it only publishes national tables (nothing for Providence, Rhode Island or the MSA), and one table alone has about 2.1 million rows.
@@ -99,7 +139,7 @@ The Census Rental Housing Finance Survey (RHFS) API was tried and not used: it o
 
 ### Requirements
 
-- Python 3.8 or later. Every script uses only the standard library, so there is nothing to install.
+- Python 3.8 or later. Every script except `make_basemap.py` uses only the standard library, so there is nothing to install for them.
 - `curl` (preinstalled on macOS and Linux).
 - A free [Census API key](https://api.census.gov/data/key_signup.html), only for the ACS step. Census emails an activation link, and the key does not work until you click it. Pass the key as an environment variable so it never goes into the repo.
 
@@ -144,7 +184,7 @@ The other years' IDs are in the dataset links on the portal (search "Property Ta
 
 ### 3. ACS rent burden
 
-`fetch_acs_rent_burden.py` queries the ACS 1-year API for Providence city (place 59000 in Rhode Island) and the Providence-Warwick MSA (CBSA 39300), for 2019 and 2021-2024, and writes `acs_rent_burden_providence.csv`:
+`fetch_acs_rent_burden.py` queries the ACS 1-year API for Providence city (place 59000 in Rhode Island) and the Providence-Warwick MSA (CBSA 39300), for 2010-2025, and writes `acs_rent_burden_providence.csv`:
 
 ```bash
 CENSUS_API_KEY=your_key python3 fetch_acs_rent_burden.py
@@ -156,9 +196,20 @@ How the columns are computed:
 - `pct_severely_burdened` is the share paying 50% or more (band 10).
 - Both exclude households where the rent share could not be computed (band 11), so the denominator is the total (band 1) minus band 11.
 - There is no 2020 1-year release, so 2020 is skipped.
+- `moe_cost_burdened_30plus` and `moe_severely_burdened_50plus` are 90% margins of error. The 30%+ margin is the Census approximation for a sum: the square root of the sum of the squared margins of bands 7 to 10.
+- The metro area was called Providence-New Bedford-Fall River until 2012, so its `geography` name differs in 2010-2012.
 - The 2023 MSA figure is 49.9%, the number used in Step 1 above. The 2024 estimate is 52.6%.
 
 To add a year or a place, edit `YEARS` or `GEOS` at the top of the script.
+
+### 3a. Renter income and rent after inflation
+
+```bash
+CENSUS_API_KEY=your_key python3 fetch_acs_income.py
+python3 make_income_rent_figure.py
+```
+
+`fetch_acs_income.py` pulls the income and rent tables above for Providence city, 2010-2025, plus the BLS consumer price index (no key needed for BLS), and writes `acs_income_rent_providence.csv`. Every dollar column has a `_2025usd` twin converted with the annual average CPI-U. BLS published no October 2025 index (federal shutdown), so the 2025 average uses the other 11 months. `make_income_rent_figure.py` writes `docs/figures/income_vs_rent.svg` (Figure 4): median rent and median renter income indexed to 2010 = 100, with the renter income margin of error as a band.
 
 ### 4. RIHousing rent survey (manual download, then a script)
 
@@ -200,6 +251,12 @@ python3 make_figure.py
 
 This writes `docs/figures/cost_burden.svg` from `acs_rent_burden_providence.csv`.
 
+```bash
+python3 make_burden_trend_figure.py
+```
+
+This writes `docs/figures/burden_trend.svg` (Figure 3): the counts of Providence renter households paying 30% or more and 50% or more of income on rent, 2010-2025, with margin-of-error bands. The table under the figure on the website was filled in from the same CSV.
+
 ### 7. Website copy of the bills page
 
 `docs/laws.html` is a copy of `ri_rental_housing_bills.html`, with the website's colors and a link back to the proposal, so GitHub Pages can serve it. If you change the original, copy it into `docs/` again.
@@ -240,7 +297,21 @@ curl -o vacant_properties.geojson "$BASE/Vacant_Properties_Layer/FeatureServer/0
 python3 make_property_map.py
 ```
 
-This combines `public_parcels_2026.csv`, `public_parcel_shapes.geojson`, `pra_properties.geojson` and `vacant_properties.geojson` into `docs/data/property_layers.js`, the data for `docs/property-map.html`. Owners and values come from the 2026 tax roll. Parcels with no outline are drawn as dots. Four Redevelopment Agency sites (168 and 170 Rugby St, 33 and 41 Portland St) are placed outside Providence in the city's layer, so the script moves them to the 2026 tax roll location for the same address. Owner names of the vacant buildings are left out of the website on purpose. The basemap is Esri's Light Gray Canvas, which needs no API key.
+This combines `public_parcels_2026.csv`, `public_parcel_shapes.geojson`, `pra_properties.geojson` and `vacant_properties.geojson` into `docs/data/property_layers.js`, the data for `docs/property-map.html`. Owners and values come from the 2026 tax roll. Parcels with no outline are drawn as dots. Four Redevelopment Agency sites (168 and 170 Rugby St, 33 and 41 Portland St) are placed outside Providence in the city's layer, so the script moves them to the 2026 tax roll location for the same address. Owner names of the vacant buildings are left out of the website on purpose. The default base map is the clean map from step 9a; the map's Base map menu also offers Esri, CARTO, OpenStreetMap and satellite tiles, none of which need an API key.
+
+### 9a. Clean base map
+
+`docs/data/basemap.js` draws land, water and town outlines around Providence from U.S. Census Bureau files, so the property map's default base map needs no outside tile server. Providence is white, other towns gray, and water blue. The file was built for the team homelessness project on December 6, 2026 and copied here. To rebuild it, download these files from https://www2.census.gov/geo/tiger/ into one folder, keeping them zipped:
+
+- `GENZ2024/shp/cb_2024_44_cousub_500k.zip` and `cb_2024_25_cousub_500k.zip` (Rhode Island and Massachusetts towns)
+- `TIGER2024/AREAWATER/tl_2024_44007_areawater.zip`, `tl_2024_44001_areawater.zip`, `tl_2024_44003_areawater.zip` and `tl_2024_25005_areawater.zip` (water areas)
+
+```bash
+pip install pyshp shapely
+python3 make_basemap.py path/to/census_zips
+```
+
+Unlike the other scripts, this one needs those two packages.
 
 ### 10. Affordability gap figure (Housing Fact Book)
 
@@ -250,7 +321,7 @@ python3 make_affordability_figure.py
 
 This writes `docs/figures/affordability_gap.svg` from `hfb2026_providence.csv`. The figures in that CSV were typed in by hand from the 2026 Housing Fact Book, and each row gives the page number, so check against the PDF if the report is revised. The report's rents come from the RIHousing rent survey (CoStar data on large, professionally managed buildings) and include utilities. The 2020 rent is in 2025 dollars. Renter income and wages are Providence County figures.
 
-**Full rebuild, in order:** `make_neighborhood_map.py`, `find_public_parcels.py`, `fetch_parcel_shapes.py`, `make_property_map.py`, `make_figure.py`, `make_affordability_figure.py`.
+**Full rebuild, in order:** `make_neighborhood_map.py`, `find_public_parcels.py`, `fetch_parcel_shapes.py`, `make_property_map.py`, `make_figure.py`, `make_burden_trend_figure.py`, `make_income_rent_figure.py`, `make_affordability_figure.py`.
 
 ### After refreshing any file
 

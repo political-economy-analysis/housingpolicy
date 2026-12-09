@@ -19,6 +19,7 @@
   --card: #ffffff;
   --accent: var(--navy);
   --accent-2: var(--navy);
+  --seal-red: #84161A;  /* crimson of the shield on the City Council seal: used sparingly, for the core problem and caveats */
 }
 
 * { box-sizing: border-box; }
@@ -38,6 +39,7 @@ h1, h2, h3 { color: var(--navy); }
 strong { color: var(--ink); }
 
 a { color: var(--accent-2); }
+a:hover { color: var(--seal-red); }
 
 /* Banner: skyline photo under a navy tint. The tint is strongest behind the
    text (left) and lighter on the right so the skyline still shows. */
@@ -279,3 +281,60 @@ h1, h2, h3, .eyebrow, .toc, .num, .stat b, .map-cta strong, .tag, th {
 h2 { font-weight: 700; letter-spacing: -.01em; }
 .masthead h1 { font-weight: 800; letter-spacing: -.015em; font-size: clamp(30px, 5vw, 40px); }
 .masthead .eyebrow { color: var(--gold); }
+
+/* Bulleted sub-list inside an option card */
+.card-list { margin: 6px 0 0; padding-left: 20px; font-size: 14px; color: var(--muted); }
+.cards .card-list li { background: none; border: 0; padding: 0; margin-bottom: 4px; counter-increment: none; list-style: disc; }
+
+/* Collapsible data table under a figure */
+.data-table { margin: 0 0 24px; }
+.data-table summary { cursor: pointer; font-weight: 600; color: var(--navy); }
+.data-table td, .data-table th { white-space: nowrap; }
+
+/* Seal red, used sparingly: the headline problem figure, its stat card, and caveat notes */
+.hl { color: var(--seal-red); }
+.stat.problem { border-top-color: var(--seal-red); }
+.stat.problem b { color: var(--seal-red); }
+.note.caution { border-left: 3px solid var(--seal-red); padding-left: 12px; }
+.note.caution > strong:first-child { color: var(--seal-red); }
+
+/* Steps 5–7: ratings, outcome tables, comparison matrix, recommendation */
+/* Ratings: High blue, Medium yellow, Low red (the seal red family) */
+.tag.r-high { background: var(--navy); color: #fff; }
+.tag.r-med { background: var(--gold); color: var(--ink); }
+.tag.r-low { background: #A51E23; color: #fff; }
+.rating-key { font-size: 14px; color: var(--muted); }
+.rating-key .tag { margin: 0 4px 0 10px; }
+.rating-key .tag:first-child { margin-left: 0; }
+.outcome { background: var(--card); border: 1px solid var(--line); border-top: 4px solid var(--navy); padding: 16px 20px 6px; margin: 20px 0; }
+.outcome h3 { margin-top: 0; }
+.outcome .proj { font-size: 17px; }
+.outcome-table { font-size: 14px; }
+.outcome-table td:first-child { font-weight: 700; color: var(--navy); min-width: 140px; }
+.outcome-table td:nth-child(2) { width: 90px; }
+.table-scroll { overflow-x: auto; }
+.matrix { font-size: 14px; min-width: 720px; }
+.matrix th[scope="row"] { color: var(--navy); min-width: 170px; }
+.matrix td.score { font-family: "Montserrat", sans-serif; font-weight: 800; font-size: 18px; color: var(--ink); text-align: center; }
+.matrix tr.rec > * { background: var(--tint); }
+.matrix tr.rec > th { box-shadow: inset 5px 0 0 var(--gold); }
+.matrix tr.rec.supp > * { background: #F8F9FE; }
+.rec-label { display: block; font-size: 11px; text-transform: uppercase; letter-spacing: .06em; color: var(--gold-text); margin-top: 2px; }
+.tradeoffs { padding-left: 20px; }
+.tradeoffs li { margin-bottom: 10px; }
+.rec-lede { font-size: 19px; font-weight: 600; color: var(--ink); }
+.rec-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin: 16px 0; }
+@media (max-width: 680px) { .rec-grid { grid-template-columns: 1fr; } }
+.rec-box { background: var(--card); border: 1px solid var(--line); border-top: 4px solid var(--periwinkle); padding: 14px 18px; }
+.rec-box.primary { border-top-color: var(--gold); background: var(--tint); }
+.rec-box h3 { margin: 2px 0 8px; }
+.rec-box ul { padding-left: 18px; margin: 0; font-size: 15px; }
+.rec-box li { margin-bottom: 6px; }
+.rec-kicker { margin: 0; font-size: 12px; text-transform: uppercase; letter-spacing: .08em; font-weight: 700; color: var(--gold-text); }
+.rs-note { background: var(--card); border: 1px solid var(--line); padding: 4px 16px; margin: 16px 0 24px; }
+.barriers { font-size: 14px; }
+.barriers td:first-child { font-weight: 700; color: var(--navy); min-width: 150px; }
+.matrix tbody th { border-bottom: 1px solid var(--line); font-weight: 700; }
+.matrix td.score, .matrix thead th:last-child { white-space: nowrap; }
+/* Rating labels are rectangles, not pills */
+.tag.r-high, .tag.r-med, .tag.r-low { border-radius: 2px; min-width: 64px; text-align: center; }

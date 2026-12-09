@@ -31,8 +31,8 @@
 <circle cx="268.0" cy="290.6" r="4.5" fill="#3655AB"><title>Providence city, 2021: 43.0%</title></circle>
 <circle cx="362.0" cy="213.9" r="4.5" fill="#3655AB"><title>Providence city, 2022: 49.5%</title></circle>
 <circle cx="456.0" cy="212.7" r="4.5" fill="#3655AB"><title>Providence city, 2023: 49.6%</title></circle>
-<circle cx="550.0" cy="167.9" r="4.5" fill="#3655AB"><title>Providence city, 2024: 53.4%</title></circle>
-<text x="560.0" y="143.9" font-family="Open Sans, Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#3655AB">Providence city<tspan x="560.0" dy="16">53.4%</tspan></text>
+<circle cx="550.0" cy="167.9" r="6" fill="#A51E23" stroke="#ffffff" stroke-width="2"><title>Providence city, 2024: 53.4%</title></circle>
+<text x="560.0" y="143.9" font-family="Open Sans, Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#3655AB">Providence city<tspan x="560.0" dy="16" fill="#84161A">53.4%</tspan></text>
 <line x1="80.0" y1="230.4" x2="268.0" y2="217.4" stroke="#CB9A18" stroke-width="1.5" stroke-dasharray="2 4" opacity="0.7"/>
 <polyline points="268.0,217.4 362.0,224.5 456.0,209.2 550.0,177.3" fill="none" stroke="#CB9A18" stroke-width="3" stroke-dasharray="6 4"/>
 <circle cx="80.0" cy="230.4" r="4.5" fill="#CB9A18"><title>Providence-Warwick metro area, 2019: 48.1%</title></circle>

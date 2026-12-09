@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 500" role="img" aria-labelledby="bt-title bt-desc">
+<title id="bt-title">Cost-burdened renter households in Providence, 2010-2025</title>
+<desc id="bt-desc">Line chart of Providence renter households paying 30% or more of income on rent (18,395 in 2010, 19,555 in 2025) and 50% or more (10,274 in 2010, 9,050 in 2025), with 90% margins of error. Both fell from the early 2010s to a low around 2018-2021, then rose again.</desc>
+<rect width="760" height="500" fill="#ffffff"/>
+<text x="70" y="34" font-family="Open Sans, Helvetica, Arial, sans-serif" font-size="19" font-weight="bold" fill="#3655AB">Cost burden fell in the 2010s and has climbed back since 2021</text>
+<text x="70" y="58" font-family="Open Sans, Helvetica, Arial, sans-serif" font-size="14" fill="#555">Providence renter households paying 30%+ and 50%+ of income on rent; bands show the 90% margin of error</text>
+<line x1="70" y1="408.0" x2="570" y2="408.0" stroke="#e8e8ee" stroke-width="1"/>
+<text x="60" y="412.0" font-family="Open Sans, Helvetica, Arial, sans-serif" font-size="12.5" fill="#5B6474" text-anchor="end">0</text>
+<line x1="70" y1="355.3" x2="570" y2="355.3" stroke="#e8e8ee" stroke-width="1"/>
+<text x="60" y="359.3" font-family="Open Sans, Helvetica, Arial, sans-serif" font-size="12.5" fill="#5B6474" text-anchor="end">5K</text>
+<line x1="70" y1="302.7" x2="570" y2="302.7" stroke="#e8e8ee" stroke-width="1"/>
+<text x="60" y="306.7" font-family="Open Sans, Helvetica, Arial, sans-serif" font-size="12.5" fill="#5B6474" text-anchor="end">10K</text>
+<line x1="70" y1="250.0" x2="570" y2="250.0" stroke="#e8e8ee" stroke-width="1"/>
+<text x="60" y="254.0" font-family="Open Sans, Helvetica, Arial, sans-serif" font-size="12.5" fill="#5B6474" text-anchor="end">15K</text>
+<line x1="70" y1="197.3" x2="570" y2="197.3" stroke="#e8e8ee" stroke-width="1"/>
+<text x="60" y="201.3" font-family="Open Sans, Helvetica, Arial, sans-serif" font-size="12.5" fill="#5B6474" text-anchor="end">20K</text>
+<line x1="70" y1="144.7" x2="570" y2="144.7" stroke="#e8e8ee" stroke-width="1"/>
+<text x="60" y="148.7" font-family="Open Sans, Helvetica, Arial, sans-serif" font-size="12.5" fill="#5B6474" text-anchor="end">25K</text>
+<line x1="70" y1="92.0" x2="570" y2="92.0" stroke="#e8e8ee" stroke-width="1"/>
+<text x="60" y="96.0" font-family="Open Sans, Helvetica, Arial, sans-serif" font-size="12.5" fill="#5B6474" text-anchor="end">30K</text>
+<text transform="translate(20 250.0) rotate(-90)" font-family="Open Sans, Helvetica, Arial, sans-serif" font-size="12.5" fill="#333" text-anchor="middle">Renter households</text>
+<text x="70.0" y="430" font-family="Open Sans, Helvetica, Arial, sans-serif" font-size="12.5" fill="#5B6474" text-anchor="middle">2010</text>
+<line x1="70.0" y1="408" x2="70.0" y2="412" stroke="#bbb"/>
+<line x1="103.3" y1="408" x2="103.3" y2="412" stroke="#bbb"/>
+<line x1="136.7" y1="408" x2="136.7" y2="412" stroke="#bbb"/>
+<line x1="170.0" y1="408" x2="170.0" y2="412" stroke="#bbb"/>
+<line x1="203.3" y1="408" x2="203.3" y2="412" stroke="#bbb"/>
+<text x="236.7" y="430" font-family="Open Sans, Helvetica, Arial, sans-serif" font-size="12.5" fill="#5B6474" text-anchor="middle">2015</text>
+<line x1="236.7" y1="408" x2="236.7" y2="412" stroke="#bbb"/>
+<line x1="270.0" y1="408" x2="270.0" y2="412" stroke="#bbb"/>
+<line x1="303.3" y1="408" x2="303.3" y2="412" stroke="#bbb"/>
+<line x1="336.7" y1="408" x2="336.7" y2="412" stroke="#bbb"/>
+<line x1="370.0" y1="408" x2="370.0" y2="412" stroke="#bbb"/>
+<text x="403.3" y="430" font-family="Open Sans, Helvetica, Arial, sans-serif" font-size="12.5" fill="#5B6474" text-anchor="middle">2020*</text>
+<line x1="403.3" y1="408" x2="403.3" y2="412" stroke="#bbb"/>
+<line x1="436.7" y1="408" x2="436.7" y2="412" stroke="#bbb"/>
+<line x1="470.0" y1="408" x2="470.0" y2="412" stroke="#bbb"/>
+<line x1="503.3" y1="408" x2="503.3" y2="412" stroke="#bbb"/>
+<line x1="536.7" y1="408" x2="536.7" y2="412" stroke="#bbb"/>
+<text x="570.0" y="430" font-family="Open Sans, Helvetica, Arial, sans-serif" font-size="12.5" fill="#5B6474" text-anchor="middle">2025</text>
+<line x1="570.0" y1="408" x2="570.0" y2="412" stroke="#bbb"/>
+<polygon points="70.0,190.7 103.3,170.6 136.7,152.8 170.0,176.3 203.3,146.3 236.7,189.1 270.0,189.9 303.3,201.2 336.7,205.2 370.0,205.5 370.0,265.4 336.7,255.6 303.3,253.3 270.0,236.3 236.7,235.1 203.3,198.0 170.0,223.8 136.7,203.1 103.3,219.4 70.0,237.8" fill="#3655AB" fill-opacity="0.12" stroke="none"/>
+<polygon points="436.7,212.3 470.0,164.1 503.3,161.2 536.7,137.2 570.0,162.0 570.0,242.0 536.7,211.3 503.3,231.0 470.0,231.8 436.7,265.6" fill="#3655AB" fill-opacity="0.12" stroke="none"/>
+<polygon points="70.0,282.7 103.3,252.6 136.7,263.6 170.0,274.6 203.3,282.3 236.7,274.6 270.0,292.2 303.3,292.4 336.7,304.9 370.0,300.2 370.0,340.6 336.7,338.6 303.3,330.4 270.0,326.7 236.7,308.7 203.3,313.8 170.0,309.0 136.7,301.3 103.3,291.5 70.0,316.8" fill="#A51E23" fill-opacity="0.12" stroke="none"/>
+<polygon points="436.7,298.0 470.0,265.5 503.3,291.2 536.7,248.8 570.0,284.4 570.0,341.0 536.7,304.5 503.3,335.9 470.0,314.4 436.7,338.6" fill="#A51E23" fill-opacity="0.12" stroke="none"/>
+<line x1="370.0" y1="235.5" x2="436.7" y2="238.9" stroke="#3655AB" stroke-width="1.5" stroke-dasharray="2 4" opacity="0.7"/>
+<polyline points="70.0,214.2 103.3,195.0 136.7,177.9 170.0,200.1 203.3,172.2 236.7,212.1 270.0,213.1 303.3,227.2 336.7,230.4 370.0,235.5" fill="none" stroke="#3655AB" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="436.7,238.9 470.0,198.0 503.3,196.1 536.7,174.2 570.0,202.0" fill="none" stroke="#3655AB" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="370.0" y1="320.4" x2="436.7" y2="318.3" stroke="#A51E23" stroke-width="1.5" stroke-dasharray="2 4" opacity="0.7"/>
+<polyline points="70.0,299.8 103.3,272.1 136.7,282.5 170.0,291.8 203.3,298.0 236.7,291.6 270.0,309.5 303.3,311.4 336.7,321.8 370.0,320.4" fill="none" stroke="#A51E23" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="436.7,318.3 470.0,290.0 503.3,313.5 536.7,276.6 570.0,312.7" fill="none" stroke="#A51E23" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<g><circle cx="70.0" cy="214.2" r="10" fill="transparent"/><circle cx="70.0" cy="214.2" r="4" fill="#3655AB" stroke="#ffffff" stroke-width="2"/><title>Cost burdened (30%+), 2010: 18,395 households (± 2,233), 54.1% of renter households</title></g>
+<g><circle cx="103.3" cy="195.0" r="10" fill="transparent"/><circle cx="103.3" cy="195.0" r="4" fill="#3655AB" stroke="#ffffff" stroke-width="2"/><title>Cost burdened (30%+), 2011: 20,220 households (± 2,314), 52.8% of renter households</title></g>
+<g><circle cx="136.7" cy="177.9" r="10" fill="transparent"/><circle cx="136.7" cy="177.9" r="4" fill="#3655AB" stroke="#ffffff" stroke-width="2"/><title>Cost burdened (30%+), 2012: 21,841 households (± 2,385), 58.1% of renter households</title></g>
+<g><circle cx="170.0" cy="200.1" r="10" fill="transparent"/><circle cx="170.0" cy="200.1" r="4" fill="#3655AB" stroke="#ffffff" stroke-width="2"/><title>Cost burdened (30%+), 2013: 19,740 households (± 2,256), 53.9% of renter households</title></g>
+<g><circle cx="203.3" cy="172.2" r="10" fill="transparent"/><circle cx="203.3" cy="172.2" r="4" fill="#3655AB" stroke="#ffffff" stroke-width="2"/><title>Cost burdened (30%+), 2014: 22,390 households (± 2,452), 55.9% of renter households</title></g>
+<g><circle cx="236.7" cy="212.1" r="10" fill="transparent"/><circle cx="236.7" cy="212.1" r="4" fill="#3655AB" stroke="#ffffff" stroke-width="2"/><title>Cost burdened (30%+), 2015: 18,598 households (± 2,180), 52.4% of renter households</title></g>
+<g><circle cx="270.0" cy="213.1" r="10" fill="transparent"/><circle cx="270.0" cy="213.1" r="4" fill="#3655AB" stroke="#ffffff" stroke-width="2"/><title>Cost burdened (30%+), 2016: 18,501 households (± 2,203), 51.0% of renter households</title></g>
+<g><circle cx="303.3" cy="227.2" r="10" fill="transparent"/><circle cx="303.3" cy="227.2" r="4" fill="#3655AB" stroke="#ffffff" stroke-width="2"/><title>Cost burdened (30%+), 2017: 17,161 households (± 2,474), 46.5% of renter households</title></g>
+<g><circle cx="336.7" cy="230.4" r="10" fill="transparent"/><circle cx="336.7" cy="230.4" r="4" fill="#3655AB" stroke="#ffffff" stroke-width="2"/><title>Cost burdened (30%+), 2018: 16,857 households (± 2,393), 46.4% of renter households</title></g>
+<g><circle cx="370.0" cy="235.5" r="10" fill="transparent"/><circle cx="370.0" cy="235.5" r="4" fill="#3655AB" stroke="#ffffff" stroke-width="2"/><title>Cost burdened (30%+), 2019: 16,379 households (± 2,843), 46.0% of renter households</title></g>
+<g><circle cx="436.7" cy="238.9" r="10" fill="transparent"/><circle cx="436.7" cy="238.9" r="4" fill="#3655AB" stroke="#ffffff" stroke-width="2"/><title>Cost burdened (30%+), 2021: 16,053 households (± 2,530), 43.0% of renter households</title></g>
+<g><circle cx="470.0" cy="198.0" r="10" fill="transparent"/><circle cx="470.0" cy="198.0" r="4" fill="#3655AB" stroke="#ffffff" stroke-width="2"/><title>Cost burdened (30%+), 2022: 19,941 households (± 3,215), 49.5% of renter households</title></g>
+<g><circle cx="503.3" cy="196.1" r="10" fill="transparent"/><circle cx="503.3" cy="196.1" r="4" fill="#3655AB" stroke="#ffffff" stroke-width="2"/><title>Cost burdened (30%+), 2023: 20,116 households (± 3,312), 49.6% of renter households</title></g>
+<g><circle cx="536.7" cy="174.2" r="10" fill="transparent"/><circle cx="536.7" cy="174.2" r="4" fill="#3655AB" stroke="#ffffff" stroke-width="2"/><title>Cost burdened (30%+), 2024: 22,192 households (± 3,520), 53.4% of renter households</title></g>
+<g><circle cx="570.0" cy="202.0" r="10" fill="transparent"/><circle cx="570.0" cy="202.0" r="4" fill="#3655AB" stroke="#ffffff" stroke-width="2"/><title>Cost burdened (30%+), 2025: 19,555 households (± 3,797), 59.1% of renter households</title></g>
+<g><circle cx="70.0" cy="299.8" r="10" fill="transparent"/><circle cx="70.0" cy="299.8" r="4" fill="#A51E23" stroke="#ffffff" stroke-width="2"/><title>Severely burdened (50%+), 2010: 10,274 households (± 1,620), 30.2% of renter households</title></g>
+<g><circle cx="103.3" cy="272.1" r="10" fill="transparent"/><circle cx="103.3" cy="272.1" r="4" fill="#A51E23" stroke="#ffffff" stroke-width="2"/><title>Severely burdened (50%+), 2011: 12,904 households (± 1,848), 33.7% of renter households</title></g>
+<g><circle cx="136.7" cy="282.5" r="10" fill="transparent"/><circle cx="136.7" cy="282.5" r="4" fill="#A51E23" stroke="#ffffff" stroke-width="2"/><title>Severely burdened (50%+), 2012: 11,916 households (± 1,789), 31.7% of renter households</title></g>
+<g><circle cx="170.0" cy="291.8" r="10" fill="transparent"/><circle cx="170.0" cy="291.8" r="4" fill="#A51E23" stroke="#ffffff" stroke-width="2"/><title>Severely burdened (50%+), 2013: 11,029 households (± 1,633), 30.1% of renter households</title></g>
+<g><circle cx="203.3" cy="298.0" r="10" fill="transparent"/><circle cx="203.3" cy="298.0" r="4" fill="#A51E23" stroke="#ffffff" stroke-width="2"/><title>Severely burdened (50%+), 2014: 10,439 households (± 1,499), 26.1% of renter households</title></g>
+<g><circle cx="236.7" cy="291.6" r="10" fill="transparent"/><circle cx="236.7" cy="291.6" r="4" fill="#A51E23" stroke="#ffffff" stroke-width="2"/><title>Severely burdened (50%+), 2015: 11,047 households (± 1,617), 31.1% of renter households</title></g>
+<g><circle cx="270.0" cy="309.5" r="10" fill="transparent"/><circle cx="270.0" cy="309.5" r="4" fill="#A51E23" stroke="#ffffff" stroke-width="2"/><title>Severely burdened (50%+), 2016: 9,356 households (± 1,634), 25.8% of renter households</title></g>
+<g><circle cx="303.3" cy="311.4" r="10" fill="transparent"/><circle cx="303.3" cy="311.4" r="4" fill="#A51E23" stroke="#ffffff" stroke-width="2"/><title>Severely burdened (50%+), 2017: 9,175 households (± 1,804), 24.9% of renter households</title></g>
+<g><circle cx="336.7" cy="321.8" r="10" fill="transparent"/><circle cx="336.7" cy="321.8" r="4" fill="#A51E23" stroke="#ffffff" stroke-width="2"/><title>Severely burdened (50%+), 2018: 8,187 households (± 1,599), 22.5% of renter households</title></g>
+<g><circle cx="370.0" cy="320.4" r="10" fill="transparent"/><circle cx="370.0" cy="320.4" r="4" fill="#A51E23" stroke="#ffffff" stroke-width="2"/><title>Severely burdened (50%+), 2019: 8,318 households (± 1,915), 23.3% of renter households</title></g>
+<g><circle cx="436.7" cy="318.3" r="10" fill="transparent"/><circle cx="436.7" cy="318.3" r="4" fill="#A51E23" stroke="#ffffff" stroke-width="2"/><title>Severely burdened (50%+), 2021: 8,517 households (± 1,928), 22.8% of renter households</title></g>
+<g><circle cx="470.0" cy="290.0" r="10" fill="transparent"/><circle cx="470.0" cy="290.0" r="4" fill="#A51E23" stroke="#ffffff" stroke-width="2"/><title>Severely burdened (50%+), 2022: 11,207 households (± 2,322), 27.8% of renter households</title></g>
+<g><circle cx="503.3" cy="313.5" r="10" fill="transparent"/><circle cx="503.3" cy="313.5" r="4" fill="#A51E23" stroke="#ffffff" stroke-width="2"/><title>Severely burdened (50%+), 2023: 8,967 households (± 2,126), 22.1% of renter households</title></g>
+<g><circle cx="536.7" cy="276.6" r="10" fill="transparent"/><circle cx="536.7" cy="276.6" r="4" fill="#A51E23" stroke="#ffffff" stroke-width="2"/><title>Severely burdened (50%+), 2024: 12,470 households (± 2,644), 30.0% of renter households</title></g>
+<g><circle cx="570.0" cy="312.7" r="10" fill="transparent"/><circle cx="570.0" cy="312.7" r="4" fill="#A51E23" stroke="#ffffff" stroke-width="2"/><title>Severely burdened (50%+), 2025: 9,050 households (± 2,686), 27.3% of renter households</title></g>
+<text x="582.0" y="198.0" font-family="Open Sans, Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#3655AB">Cost burdened (30%+)<tspan x="582.0" dy="17" font-weight="normal" fill="#2F3A4A">19,555 in 2025 (59.1%)</tspan></text>
+<text x="582.0" y="308.7" font-family="Open Sans, Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#84161A">Severely burdened (50%+)<tspan x="582.0" dy="17" font-weight="normal" fill="#2F3A4A">9,050 in 2025 (27.3%)</tspan></text>
+<text x="70" y="460" font-family="Open Sans, Helvetica, Arial, sans-serif" font-size="11.5" fill="#666">Source: U.S. Census Bureau, ACS 1-year estimates, table B25070, Providence city (retrieved Dec. 9, 2026).</text>
+<text x="70" y="476" font-family="Open Sans, Helvetica, Arial, sans-serif" font-size="11.5" fill="#666">*No 1-year ACS release for 2020. Shares exclude households whose rent share could not be computed.</text>
+<text x="70" y="492" font-family="Open Sans, Helvetica, Arial, sans-serif" font-size="11.5" fill="#666">Overlapping bands mean a year-to-year change may be sampling noise rather than a real change.</text>
+</svg>

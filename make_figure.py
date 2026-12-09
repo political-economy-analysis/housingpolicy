@@ -22,6 +22,8 @@ SERIES = [
     ("Providence-Warwick, RI-MA Metro Area", "Providence-Warwick metro area", "#CB9A18", "6 4", "#8A6408"),
 ]
 
+RED, RED_TEXT = "#A51E23", "#84161A"  # City Council seal red: lighter step for marks, seal red for text
+
 YEARS = [2019, 2020, 2021, 2022, 2023, 2024]  # 2020 has no ACS 1-year release
 Y_MIN, Y_MAX, Y_STEP = 35, 60, 5
 
@@ -47,7 +49,8 @@ def main():
     data = {geo: {} for geo, *_ in SERIES}
     with open(IN_FILE, newline="", encoding="utf-8") as f:
         for row in csv.DictReader(f):
-            if row["geography"] in data:
+            # Only the years on this chart's axis (the CSV also holds 2010-2018 and 2025)
+            if row["geography"] in data and int(row["year"]) in YEARS:
                 data[row["geography"]][int(row["year"])] = float(row["pct_cost_burdened"])
 
     font = 'font-family="Open Sans, Helvetica, Arial, sans-serif"'
@@ -112,9 +115,13 @@ def main():
                 pts = " ".join(f"{x:.1f},{y:.1f}" for x, y in seg)
                 parts.append(f'<polyline points="{pts}" fill="none" stroke="{color}" '
                              f'stroke-width="3"{dash_attr}/>')
+        is_city = geo.startswith("Providence city")
         for year, pct in sorted(values.items()):
-            parts.append(f'<circle cx="{x_pos(year):.1f}" cy="{y_pos(pct):.1f}" r="4.5" '
-                         f'fill="{color}"><title>{esc(label)}, {year}: {pct:.1f}%</title></circle>')
+            # The latest city value is the headline problem: one seal-red marker, nothing else red
+            hot = is_city and year == max(values)
+            fill, r, ring = (RED, 6, ' stroke="#ffffff" stroke-width="2"') if hot else (color, 4.5, "")
+            parts.append(f'<circle cx="{x_pos(year):.1f}" cy="{y_pos(pct):.1f}" r="{r}" '
+                         f'fill="{fill}"{ring}><title>{esc(label)}, {year}: {pct:.1f}%</title></circle>')
 
         # Direct label at the end of each line
         last_year = max(values)
@@ -129,7 +136,8 @@ def main():
             line1, line2 = label, ""
         line2 = f"{line2}: {last:.1f}%" if line2 else f"{last:.1f}%"
         parts.append(f'<text x="{lx:.1f}" y="{ly:.1f}" {font} font-size="13" font-weight="bold" '
-                     f'fill="{text_color}">{esc(line1)}<tspan x="{lx:.1f}" dy="16">{esc(line2)}</tspan></text>')
+                     f'fill="{text_color}">{esc(line1)}<tspan x="{lx:.1f}" dy="16"'
+                     f'{f' fill="{RED_TEXT}"' if geo.startswith("Providence city") else ""}>{esc(line2)}</tspan></text>')
 
     # Footnote with source and date
     parts.append(f'<text x="{LEFT}" y="{H - 24}" {font} font-size="11.5" fill="#666">'

@@ -25,19 +25,61 @@
 
   // ---------- Map, panes, basemap ----------
   const map = L.map("pmap", { zoomSnap: 0.25, minZoom: 11, maxZoom: 19 });
-  [["hoodPane", 350], ["parcelPane", 420], ["vacantPane", 440], ["praPane", 460]].forEach(([n, z]) => {
+  [["basePane", 150], ["hoodPane", 350], ["parcelPane", 420], ["vacantPane", 440], ["praPane", 460]].forEach(([n, z]) => {
     map.createPane(n).style.zIndex = z;
   });
-  // Esri light gray canvas: no API key needed; attribution required
-  const basemap = L.layerGroup([
-    L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}", {
-      attribution: "Basemap &copy; Esri, HERE, Garmin, &copy; OpenStreetMap contributors, and the GIS user community",
-      maxNativeZoom: 16, maxZoom: 19,
-    }),
-    L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Reference/MapServer/tile/{z}/{y}/{x}", {
-      maxNativeZoom: 16, maxZoom: 19, opacity: 0.8,
-    }),
-  ]).addTo(map);
+  // Basemaps: all free, no API key; each carries its required attribution
+  const ESRI = "https://server.arcgisonline.com/ArcGIS/rest/services/";
+  const esriAttr = "Basemap &copy; Esri, HERE, Garmin, &copy; OpenStreetMap contributors, and the GIS user community";
+  const cartoAttr = "&copy; OpenStreetMap contributors &copy; CARTO";
+  const carto = style => L.tileLayer(`https://{s}.basemaps.cartocdn.com/${style}/{z}/{x}/{y}{r}.png`,
+    { attribution: cartoAttr, subdomains: "abcd", maxZoom: 19 });
+  // "Clean" basemap drawn from data/basemap.js (make_basemap.py): water shows through as the
+  // map background, other towns are muted, Providence is white so it stands out.
+  const cleanBase = () => {
+    if (typeof BASEMAP === "undefined") return L.layerGroup();
+    const towns = L.geoJSON(BASEMAP.towns, {
+      pane: "basePane", interactive: false,
+      style: f => f.properties.name === "Providence"
+        ? { fillColor: "#FFFFFF", fillOpacity: 1, color: "#1E2A39", weight: 2.2 }
+        : { fillColor: "#E3E1DB", fillOpacity: 1, color: "#C4C0B8", weight: 0.8 },
+    });
+    const water = L.geoJSON(BASEMAP.water, {
+      pane: "basePane", interactive: false,
+      style: { fillColor: "#9EC5E6", fillOpacity: 1, stroke: false },
+    });
+    const names = BASEMAP.towns.features.filter(f => f.properties.name !== "Providence").map(f =>
+      L.tooltip({ permanent: true, direction: "center", className: "town-label", interactive: false })
+        .setLatLng([f.properties.lat, f.properties.lon])
+        .setContent(esc(f.properties.name.replace(/ Town$/, ""))));
+    const waterName = (latlng, text) => L.tooltip({ permanent: true, direction: "center", className: "water-label", interactive: false })
+      .setLatLng(latlng).setContent(text);
+    return L.layerGroup([towns, water, ...names,
+      waterName([41.703, -71.345], "Narragansett Bay"), waterName([41.765, -71.379], "Providence River")]);
+  };
+  const BASEMAPS = {
+    clean: cleanBase,
+    gray: () => L.layerGroup([
+      L.tileLayer(ESRI + "Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}", { attribution: esriAttr, maxNativeZoom: 16, maxZoom: 19 }),
+      L.tileLayer(ESRI + "Canvas/World_Light_Gray_Reference/MapServer/tile/{z}/{y}/{x}", { maxNativeZoom: 16, maxZoom: 19, opacity: 0.8 }),
+    ]),
+    positron: () => carto("light_all"),
+    voyager: () => carto("rastertiles/voyager"),
+    osm: () => L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", { attribution: "&copy; OpenStreetMap contributors", maxZoom: 19 }),
+    satellite: () => L.layerGroup([
+      L.tileLayer(ESRI + "World_Imagery/MapServer/tile/{z}/{y}/{x}", { attribution: "Imagery &copy; Esri, Maxar, Earthstar Geographics, and the GIS user community", maxZoom: 19 }),
+      L.tileLayer(ESRI + "Reference/World_Boundaries_and_Places/MapServer/tile/{z}/{y}/{x}", { maxZoom: 19 }),
+    ]),
+    dark: () => carto("dark_all"),
+    none: () => L.layerGroup(),
+  };
+  let basemap = null;
+  function setBasemap(key) {
+    if (basemap) map.removeLayer(basemap);
+    basemap = (BASEMAPS[key] || BASEMAPS.clean)().addTo(map);
+    document.getElementById("pmap").dataset.base = key;
+  }
+  setBasemap(document.getElementById("basemap").value);
 
   // ---------- Details card ----------
   const card = document.getElementById("pmCard");
@@ -118,9 +160,7 @@
   document.getElementById("hoodLabels").addEventListener("change", e => {
     e.target.checked ? labels.addTo(map) : map.removeLayer(labels);
   });
-  document.getElementById("basemap").addEventListener("change", e => {
-    e.target.checked ? basemap.addTo(map) : map.removeLayer(basemap);
-  });
+  document.getElementById("basemap").addEventListener("change", e => setBasemap(e.target.value));
 
   // ---------- Parcels ----------
   const parcelLayers = {};
@@ -249,7 +289,7 @@
 
   const S = PROPERTY.sources;
   document.getElementById("sources").innerHTML =
-    `Parcels: ${esc(S.parcels)}. PRA sites: ${esc(S.pra)}. Vacant buildings: ${esc(S.vacant)}. All retrieved ${esc(S.retrieved)}. Neighborhood figures from the 2026 tax roll.`;
+    `Parcels: ${esc(S.parcels)}. PRA sites: ${esc(S.pra)}. Vacant buildings: ${esc(S.vacant)}. All retrieved ${esc(S.retrieved)}. Neighborhood figures from the 2026 tax roll.${typeof BASEMAP !== "undefined" ? ` Clean base map: ${esc(BASEMAP.source)}, built by <code>make_basemap.py</code>.` : ""}`;
 
   // ---------- Mobile drawer ----------
   const tbtn = document.getElementById("pmToggle");
@@ -260,5 +300,5 @@
   });
 
   map.fitBounds(hoods.getBounds(), { padding: [10, 10] });
-  map.setMaxBounds(hoods.getBounds().pad(0.5));
+  map.setMaxBounds(hoods.getBounds().pad(0.5).extend([41.68, -71.30]));
 })();
