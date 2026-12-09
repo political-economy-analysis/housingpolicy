@@ -8,7 +8,7 @@
 
 **Project website:** https://political-economy-analysis.github.io/housingpolicy/ presents this proposal (problem and audience, data with figures and an interactive neighborhood map, policy alternatives, and criteria), plus a [vacancy tax calculator](https://political-economy-analysis.github.io/housingpolicy/calculator.html) for Option 3, a [full-screen map of publicly owned land](https://political-economy-analysis.github.io/housingpolicy/property-map.html) and a [list of 2026 Rhode Island housing laws](https://political-economy-analysis.github.io/housingpolicy/laws.html). The site's files are in `docs/`. The text below summarizes the website; the site has the figures, sources and page citations.
 
-**Policy question:** What should the Providence City Council do to reduce the share of renter households that spend more than 30% of their income on housing?
+**Policy question:** What should the Providence City Council do to reduce the share of renter households that spend 30% or more of their income on housing?
 
 ## Step 1: The problem and its audience
 

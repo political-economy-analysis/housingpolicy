@@ -156,7 +156,7 @@
     const head = $("resHeadline");
     if (!r.burdened) {
       head.className = "bal-headline short";
-      head.innerHTML = `At ${usd(p.rent)} a month, a household earning ${usd(p.income)} a year pays no more than 30% of its income, so it is not cost burdened and the program has no one to lift. Raise the rent or lower the income.`;
+      head.innerHTML = `At ${usd(p.rent)} a month, a household earning ${usd(p.income)} a year can afford this rent at 30% of its income or less, so the program has no one to lift. Raise the rent or lower the income.`;
     } else {
       head.className = "bal-headline";
       head.innerHTML = `In year 1 the tax raises <b>${usd(y1.revenue)}</b> and lifts about <b>${int(y1.lifted)}</b> of Providence's ${int(ACS.burdened)} cost-burdened renter households out of cost burden. ` +
