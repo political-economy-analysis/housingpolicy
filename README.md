@@ -1,14 +1,59 @@
 **Prof. Zhang—Individual Policy Analysis**
 
-**Last updated: December 2, 2026**
+**Last updated: December 9, 2026**
 
 **Alexander McAllister**
 
 # Providence Rental Market
 
-**Project website:** https://political-economy-analysis.github.io/housingpolicy/ presents this proposal (problem and audience, data with figures and an interactive neighborhood map, policy alternatives, and criteria), plus a [vacancy tax calculator](https://political-economy-analysis.github.io/housingpolicy/calculator.html) for Option 3, a [full-screen map of publicly owned land](https://political-economy-analysis.github.io/housingpolicy/property-map.html) and a [list of 2026 Rhode Island housing laws](https://political-economy-analysis.github.io/housingpolicy/laws.html). The site's files are in `docs/`. The text below summarizes the website; the site has the figures, sources and page citations.
+**Policy product (website):** https://political-economy-analysis.github.io/housingpolicy/ presents the full analysis, Steps 1–8 for the Providence City Council, plus a [vacancy tax calculator](https://political-economy-analysis.github.io/housingpolicy/calculator.html) for Option 3, a [full-screen map of publicly owned land](https://political-economy-analysis.github.io/housingpolicy/property-map.html) and a [list of 2026 Rhode Island housing laws](https://political-economy-analysis.github.io/housingpolicy/laws.html). The site's files are in `docs/`. The text below summarizes the website; the site has the figures, sources and page citations.
 
 **Policy question:** What should the Providence City Council do to reduce the share of renter households that spend 30% or more of their income on housing?
+
+**Audience:** the Providence City Council.
+
+## Start here
+
+| You want to… | Go to |
+|---|---|
+| Read the policy product | The [website](https://political-economy-analysis.github.io/housingpolicy/) (source in `docs/`) |
+| See every data source, its link and the date collected | [Data sources and collection dates](#data-sources-and-collection-dates) |
+| Find which file or script produced a number in the product | [Where each result comes from](#where-each-result-comes-from) |
+| Rebuild the figures, maps and calculator results | [Quick rebuild](#quick-rebuild), then [How to replicate the data collection](#how-to-replicate-the-data-collection) for the downloads |
+| See how AI was used | [Step 9: The AI agent](#step-9-the-ai-agent) |
+
+### Repo map
+
+| Path | What it is |
+|---|---|
+| `docs/` | The website (GitHub Pages): `index.html` (Steps 1–8), `calculator.html`, `property-map.html`, `laws.html`, figures in `docs/figures/`, map data in `docs/data/` |
+| `fetch_*.py` | Download data from the Census, BLS, Federal Register and city GIS APIs |
+| `make_*.py`, `find_public_parcels.py` | Build statistics, figures and map data from the downloaded files |
+| `reproduce_calculator.py` | Prints the vacancy tax calculator's results (Step 5) without a browser |
+| `convert_rihousing_export.py` | Cleans the hand-exported RIHousing rent survey |
+| `*.csv`, `*.geojson` | Data snapshots used by the scripts (see the sources table for dates) |
+| `CODEBOOK_RI_LEGISLATURE.md`, `ri_*` files | 2026 RI public laws: list, full text, housing and rentals coding, the bills page |
+| `text-coding/` | Affordability coding of 19 Senate bills (codebook, bill texts, coded spreadsheet) |
+| `prompt_history.txt` | Partial log of prompts given to the AI agent |
+
+### Quick rebuild
+
+With the data snapshots in this repo, no downloads, keys or packages are needed. From the repo's root folder:
+
+```bash
+python3 make_neighborhood_map.py      # neighborhood stats + docs/data/neighborhoods.js (Figure 5)
+python3 find_public_parcels.py        # public_parcels_2026.csv
+python3 make_property_map.py          # docs/data/property_layers.js (property map, calculator data)
+python3 make_map_preview.py           # docs/img/map-preview.svg
+python3 make_figure.py                # Figure 2
+python3 make_burden_trend_figure.py   # Figure 3
+python3 make_income_rent_figure.py    # Figure 4
+python3 make_affordability_figure.py  # Figure 1
+python3 reproduce_calculator.py       # Step 5 calculator results
+git status                            # should show no changed files
+```
+
+On December 9, 2026, running these in a fresh clone reproduced every output file byte for byte, and `reproduce_calculator.py` printed the Step 5 figures (90 households in year 1, 267 in year 10, burden rate 53.4% to 52.7%). `fetch_parcel_shapes.py` is left out because it downloads from the city's GIS.
 
 ## Step 1: The problem and its audience
 
@@ -31,7 +76,7 @@ Rent in Providence takes a growing share of household income. In 2024, 53.4% of 
 - **Providence Comprehensive Plan** (adopted November 22, 2024), housing chapter, and the **City Council's 2025 Housing Crisis Task Force Report:** used to check each option against existing city policy.
 - **RI General Assembly 2026 Public Laws:** the 32 housing laws (16 policies), coded for relevance to rentals.
 
-Background sources from the original proposal:
+Background reading from the original proposal. These informed the framing but no number in the analysis depends on them, and the rates below were current when the proposal was written in September 2026:
 
 - Home price costs per month compound with the higher sale price to lead to an 84% increase in monthly homeownership expenses. JCHS State of the Nation’s Housing 2026 [link](https://www.jchs.harvard.edu/state-nations-housing-2026)
 
@@ -105,11 +150,55 @@ Option 1 is the only option rated High on supply, efficiency, economies of scale
 
 **If rent stabilization returns.** Option 2 rated no better than the baseline on most criteria, so it is not recommended. If the Council passes it under Mayor-elect Morales, keeping the 15-year exemption for new construction and conversions (Sec. 13-78(m)) keeps it from working against Options 1 and 3.
 
+**What this analysis cannot answer:** how much Option 1 would lower Providence rents (the effect sizes come from other cities); how many habitable vacant homes there are (the city's list dates from August 2023); how owners would respond to a vacancy tax (the calculator's 25% take-up and targeting are illustrative); which parcels are rentals ("not owner-occupied" is a stand-in); whether new permits are affordable; whether the 2025 jump to 59.1% is real (small sample); and whether the city can expand the tax without the General Assembly (a legal question). The website's Step 7 explains each.
+
 **Implementation barriers:** time (start with fees and permit review; track the burden rate yearly), neighborhood opposition (pre-approved designs and approval by right, starting on transit corridors), legal authority (ask the City Solicitor whether the Non-Utilization Tax can be expanded by ordinance), enforcement (owner declarations with audits, as in Vancouver), funding (combine the tax with the Housing Trust, CDBG, HOME and tax credits) and conversion cost (start with smaller residential buildings).
 
 ## Step 8: Tell the story
 
-To be completed for the final project.
+The website's Step 8 tells the story to the City Council. Half of Providence's renters (22,192 households in 2024) spend 30% or more of their income on housing, and since 2021 rent has risen 19% after inflation while the median renter's income fell. The cause is a shortage, so the main fix is to make homes cheaper and quicker to build, with a share of them affordable. New supply reaches the lowest-income renters last, so a tax on habitable empty homes pays for turning vacant buildings into affordable homes: about 90 households helped in year 1 and 270 by year 10 at the calculator's defaults. That is small next to 22,000, which is why it is the supplement. If rent stabilization returns, keep its exemption for new construction.
+
+The ask for 2027: introduce fast-track permitting and fee cuts for affordable projects; ask the City Solicitor whether the Non-Utilization Tax can cover habitable empty homes; direct Planning to draft citywide zoning for accessory units and "missing middle" housing with inclusionary requirements; and report the renter burden rate every year.
+
+## Step 9: The AI agent
+
+To be added before the final submission (December 17, 2026): which steps were given to the AI agent, one concrete example of its contribution or limit, what was checked, and what was done next. A partial log of prompts is in `prompt_history.txt`.
+
+## Where each result comes from
+
+| Result in the product | Value | Produced by | From |
+|---|---|---|---|
+| Renter households paying 30%+ of income, Providence, 2024 | 53.4% (22,192) | `fetch_acs_rent_burden.py` | `acs_rent_burden_providence.csv` |
+| Same, 2019 | 46.0% | `fetch_acs_rent_burden.py` | `acs_rent_burden_providence.csv` |
+| Paying 50%+, 2024 | 30.0% | `fetch_acs_rent_burden.py` | `acs_rent_burden_providence.csv` |
+| Rent +19% and median renter income −6% after inflation, 2021–2025 | | `fetch_acs_income.py` | `acs_income_rent_providence.csv` |
+| Figure 1, affordability gap ($2,396 rent; $95,823 income needed; $1,219 affordable) | | `make_affordability_figure.py` | `hfb2026_providence.csv` (Housing Fact Book p. 64, typed in by hand) |
+| Figure 2, share burdened, city vs. metro | | `make_figure.py` | `acs_rent_burden_providence.csv` |
+| Figure 3, counts burdened 2010–2025 | | `make_burden_trend_figure.py` | `acs_rent_burden_providence.csv` |
+| Figure 4, rent vs. renter income | | `make_income_rent_figure.py` | `acs_income_rent_providence.csv` |
+| Figure 5, neighborhood map and statistics | | `make_neighborhood_map.py` | `2026_Property_Tax_Roll.csv`, `providence_neighborhoods.geojson` |
+| Publicly owned parcels (636) and property map | | `find_public_parcels.py`, `fetch_parcel_shapes.py`, `make_property_map.py` | 2026 tax roll, city GIS layers |
+| Vacancy tax calculator results (90 households in year 1, 267 in year 10, 53.4% to 52.7%) | | `docs/calculator.js`; check with `reproduce_calculator.py` | `docs/data/property_layers.js` (722 vacant properties, 1,016 taxable vacant housing units) |
+| 16 housing policies (32 laws) from the 2026 session | | see step 11 below | `ri_legislature_public_laws_2026.csv`, `ri_housing_laws_rentals_coding.csv` |
+| Literature effect sizes (Asquith et al., Diamond et al., Greenaway-McGrevy, Freemark, Ahern and Giacoletti), Vancouver and D.C. tax rates | | Cited on the website; not computed here | Published studies; Task Force report pp. 26–27 |
+| Comprehensive Plan and Task Force references | | Cited by page on the website | PDFs linked in the sources table |
+
+### Calculator default inputs
+
+| Input | Default | Source |
+|---|---|---|
+| Tax rate | 2% of assessed value per year | Illustrative, between Vancouver's 3% and lower rates; presets for 0.5%, 3% (Vancouver), 5% (D.C.) and 10% (Providence's existing Non-Utilization Tax), Task Force pp. 26–27 |
+| Scope | Vacant homes only | Task Force proposes taxing habitable empty homes |
+| Collection rate | 100% | Illustrative |
+| Owners who rent their empty homes | 25% | Illustrative |
+| Household income | $48,760 ($1,219/month affordable × 40) | Housing Fact Book p. 64, median renter |
+| Rent | $2,396/month | RIHousing average two-bedroom, 2025 (Fact Book p. 64) |
+| Revenue to rent subsidies | 50% | Illustrative |
+| Renovation cost per home | $100,000 | Illustrative |
+| City share of renovation | 50% | Illustrative |
+| Affordability term | 30 years | Illustrative |
+| Years projected | 10 | |
+| Baseline renters | 43,560 renter households, 1,978 not computed, 22,192 burdened | ACS 2024 B25070 |
 
 ## Data sources and collection dates
 
@@ -321,7 +410,26 @@ python3 make_affordability_figure.py
 
 This writes `docs/figures/affordability_gap.svg` from `hfb2026_providence.csv`. The figures in that CSV were typed in by hand from the 2026 Housing Fact Book, and each row gives the page number, so check against the PDF if the report is revised. The report's rents come from the RIHousing rent survey (CoStar data on large, professionally managed buildings) and include utilities. The 2020 rent is in 2025 dollars. Renter income and wages are Providence County figures.
 
-**Full rebuild, in order:** `make_neighborhood_map.py`, `find_public_parcels.py`, `fetch_parcel_shapes.py`, `make_property_map.py`, `make_figure.py`, `make_burden_trend_figure.py`, `make_income_rent_figure.py`, `make_affordability_figure.py`.
+**Full rebuild, in order:** `make_neighborhood_map.py`, `find_public_parcels.py`, `fetch_parcel_shapes.py`, `make_property_map.py`, `make_map_preview.py`, `make_figure.py`, `make_burden_trend_figure.py`, `make_income_rent_figure.py`, `make_affordability_figure.py`, `reproduce_calculator.py`. Install the packages in `requirements.txt` only to rebuild the base map (step 9a).
+
+### 10a. Homepage map preview
+
+```bash
+python3 make_map_preview.py
+```
+
+This draws `docs/img/map-preview.svg`, the small map on the homepage card that links to the property map, from `docs/data/neighborhoods.js` and `docs/data/property_layers.js`. Run it after steps 5 and 9.
+
+### 10b. Vacancy tax calculator results
+
+The calculator runs in the browser (`docs/calculator.js`), so its numbers are reproduced by opening `docs/calculator.html` and leaving the inputs at their defaults, or without a browser:
+
+```bash
+python3 reproduce_calculator.py             # defaults: the Step 5 numbers
+python3 reproduce_calculator.py --rate 3    # any input can be changed; see --help
+```
+
+`reproduce_calculator.py` is a line-by-line port of the calculator's model and reads the same data file. If you change one, change the other. The default inputs and their sources are in [Calculator default inputs](#calculator-default-inputs).
 
 ### After refreshing any file
 

@@ -1,0 +1,3 @@
+# Only make_basemap.py needs these. Every other script uses the Python standard library.
+pyshp>=2.3
+shapely>=2.0
