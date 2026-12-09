@@ -35,6 +35,7 @@
     <a href="#tradeoffs">6. Trade-offs</a>
     <a href="#recommendation">7. Recommendation</a>
     <a href="#story">8. Story</a>
+    <a href="#agent">AI use</a>
     <a href="calculator.html">Calculator</a>
     <a class="toc-map" href="property-map.html">Public land map ↗</a>
   </nav>
@@ -534,6 +535,14 @@
         <li>Direct the Planning Department to draft citywide zoning for accessory units and "missing middle" housing, with inclusionary requirements.</li>
         <li>Report the renter cost burden rate each year, using the ACS figures in Figure 3, so the Council can see whether it is falling.</li>
       </ol>
+    </div></section>
+
+    <section id="agent" class="band band-paper"><div class="wrap">
+      <h2>How I used an AI agent</h2>
+      <p><strong>What I gave it.</strong> I used Claude Code (Anthropic) for data collection and the replication instructions, first-pass coding of the 2026 Rhode Island laws, the figures, maps, website and calculator code, and drafts of Steps 5–7, which I revised. I chose the question, the audience, the options and the criteria.</p>
+      <p><strong>One limit, what I checked, what I did next.</strong> For the trade-offs, the agent proposed scoring each option from 1 to 3 on each criterion and adding the scores out of 18. A total treats the six criteria as interchangeable and makes a close call look precise, so I had it drop the numbers. Step 6 compares the ratings side by side instead.</p>
+      <p><strong>A check of its coding.</strong> In a class exercise I scored 19 Senate bills for their effect on affordability before seeing the agent's scores. We agreed on 14; on the other 5 the agent was stricter than I was about indirect effects. Its codes for the state laws on this site were not hand-checked, so the <a href="laws.html">bills page</a> labels its summaries as AI-generated and links the full text of each law.</p>
+      <p class="note">More detail, including what the agent could not reach (the Council website and Eviction Lab blocked automated access), is in the <a href="https://github.com/political-economy-analysis/housingpolicy#step-9-the-ai-agent">README</a>.</p>
     </div></section>
   </main>
 
