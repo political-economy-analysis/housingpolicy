@@ -191,5 +191,8 @@
     $(id).addEventListener("input", draw);
     $(id).addEventListener("change", draw);
   });
+  // A rate passed from the homepage preview card, e.g. calculator.html?rate=3
+  const startRate = parseFloat(new URLSearchParams(location.search).get("rate"));
+  if (startRate >= 0 && startRate <= 100) $("vtRate").value = startRate;
   draw();
 })();
